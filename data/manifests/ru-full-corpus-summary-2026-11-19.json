@@ -1,0 +1,375 @@
+{
+  "created_at": "2026-11-19T18:34:15.958723+03:00",
+  "archive": {
+    "url": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/raw/ru.zip",
+    "size": 3810347559,
+    "etag": "\"88dbf9ae14047e7916b858fa249be389\""
+  },
+  "reference_sources": [
+    {
+      "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+      "etag": "\"0343902f4df78d85afb5363d317223a9-28\"",
+      "last_modified": "Thu, 19 Nov 2026 00:46:30 GMT",
+      "retrieved_at": "2026-11-19T18:23:47.727555+03:00",
+      "bytes": 230645402,
+      "sha256": "b726a2e5b70db896886e90d5d741ca4f18bebe071ab9a1b2ea74303a0a84123f"
+    },
+    {
+      "url": "https://datasets.imdbws.com/title.episode.tsv.gz",
+      "etag": "\"a3d9928c268f8b53566848f3b2b7c6d9-7\"",
+      "last_modified": "Thu, 19 Nov 2026 00:46:50 GMT",
+      "retrieved_at": "2026-11-19T18:23:47.729674+03:00",
+      "bytes": 55546895,
+      "sha256": "c97cd9ae9c243ce8135858f5acfef2665fb7dcf3defa320980b1203211095519"
+    }
+  ],
+  "candidate_selection_sha256": "a6e2a58ccafd9ed4f0f21a955328c8485520e7963405d0b82d59a0dad6eee2e5",
+  "policy": {
+    "allowed_title_types": [
+      "movie",
+      "tvMovie",
+      "tvEpisode",
+      "short",
+      "tvShort"
+    ],
+    "minimum_end_runtime_ratio": 0.9,
+    "maximum_end_runtime_ratio": 1.15,
+    "maximum_start_ms": 180000,
+    "maximum_start_runtime_ratio": 0.08,
+    "minimum_timed_sentence_ratio": 0.95,
+    "minimum_cyrillic_letter_ratio": 0.6,
+    "minimum_words_per_runtime_minute": 12,
+    "minimum_occupied_runtime_bins": 13,
+    "runtime_bins": 20
+  },
+  "candidate_works": 6018,
+  "accepted_works": 4886,
+  "rejected_works": 1132,
+  "accepted_title_types": {
+    "movie": 907,
+    "short": 36,
+    "tvMovie": 50,
+    "tvEpisode": 3889,
+    "tvShort": 4
+  },
+  "rejection_reasons": {
+    "unsupported_title_type": 73,
+    "reference_runtime_missing": 455,
+    "reference_title_missing": 20,
+    "no_runtime_screened_variant": 584
+  },
+  "variant_rejection_reasons": {
+    "early_end": 613,
+    "sparse_temporal_distribution": 276,
+    "too_many_untimed_sentences": 107,
+    "runtime_version_mismatch": 130,
+    "late_start": 234,
+    "insufficient_russian_text": 27,
+    "sparse_text_for_runtime": 143,
+    "unreadable_document": 1
+  },
+  "source_sentences": 3680687,
+  "fragments": 917124,
+  "unique_fragment_texts": 915189,
+  "window": {
+    "sentences": 8,
+    "stride": 4
+  },
+  "minimum_unique_texts": 500000,
+  "target_reached": true,
+  "elapsed_seconds": 146.93,
+  "fragments_gzip_bytes": 140678810,
+  "limitations": [
+    "Runtime screening estimates subtitle completeness and cannot prove agreement with all spoken dialogue.",
+    "All nonempty text in each selected XML is retained, including short, non-Russian and untimed sentences.",
+    "Repeated texts retain their separate media occurrences; distinct text count is reported separately.",
+    "Selected translation or cut may differ from the user's clip."
+  ],
+  "validation": {
+    "fragments_with_untimed_sentences": 21197,
+    "fragments": 917124,
+    "source_sentences": 3680687,
+    "covered_sentences": 3680687,
+    "short_sequences": 3661143,
+    "covered_short_sequences": 3661143,
+    "validated_works": 4886,
+    "unique_fragment_texts": 915189,
+    "source_text_coverage": 1.0,
+    "short_sequence_size": 5,
+    "short_sequence_coverage": 1.0,
+    "source_sentence_timing_status": {
+      "explicit": 2280363,
+      "shared": 1387725,
+      "missing": 12599
+    },
+    "median_fragment_duration_ms": 23391,
+    "p95_fragment_duration_ms": 66751,
+    "fragments_uncompressed_sha256": "3b0dbe29185c1d39c8e607ac5b4e85f57cfd091a67ab7c353e7b2d2f0874ea66",
+    "sentences_uncompressed_sha256": "3180033483fd59c1ea222a4355a449315c5fe98818232aeeba940dc27d826623"
+  },
+  "title_checks": [
+    {
+      "imdb_id": "tt0111161",
+      "label": "Побег из Шоушенка",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0137523",
+      "label": "Бойцовский клуб",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0133093",
+      "label": "Матрица",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt1375666",
+      "label": "Начало",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0816692",
+      "label": "Интерстеллар",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0120338",
+      "label": "Титаник",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0110912",
+      "label": "Криминальное чтиво",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0241527",
+      "label": "Гарри Поттер и философский камень",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt4154796",
+      "label": "Мстители. Финал",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt1160419",
+      "label": "Дюна (2021)",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0903747",
+      "label": "Во все тяжкие",
+      "kind": "series",
+      "candidate_episodes": 62,
+      "selected_episodes": 62,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt0944947",
+      "label": "Игра престолов",
+      "kind": "series",
+      "candidate_episodes": 73,
+      "selected_episodes": 72,
+      "review_reasons": {
+        "no_runtime_screened_variant": 1
+      }
+    },
+    {
+      "imdb_id": "tt0108778",
+      "label": "Друзья",
+      "kind": "series",
+      "candidate_episodes": 234,
+      "selected_episodes": 222,
+      "review_reasons": {
+        "no_runtime_screened_variant": 12
+      }
+    },
+    {
+      "imdb_id": "tt0898266",
+      "label": "Теория большого взрыва",
+      "kind": "series",
+      "candidate_episodes": 277,
+      "selected_episodes": 271,
+      "review_reasons": {
+        "no_runtime_screened_variant": 6
+      }
+    },
+    {
+      "imdb_id": "tt0386676",
+      "label": "Офис (США)",
+      "kind": "series",
+      "candidate_episodes": 176,
+      "selected_episodes": 167,
+      "review_reasons": {
+        "no_runtime_screened_variant": 9
+      }
+    },
+    {
+      "imdb_id": "tt4574334",
+      "label": "Очень странные дела",
+      "kind": "series",
+      "candidate_episodes": 34,
+      "selected_episodes": 34,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt3032476",
+      "label": "Лучше звоните Солу",
+      "kind": "series",
+      "candidate_episodes": 63,
+      "selected_episodes": 61,
+      "review_reasons": {
+        "no_runtime_screened_variant": 2
+      }
+    },
+    {
+      "imdb_id": "tt1475582",
+      "label": "Шерлок",
+      "kind": "series",
+      "candidate_episodes": 15,
+      "selected_episodes": 15,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt2861424",
+      "label": "Рик и Морти",
+      "kind": "series",
+      "candidate_episodes": 71,
+      "selected_episodes": 70,
+      "review_reasons": {
+        "no_runtime_screened_variant": 1
+      }
+    },
+    {
+      "imdb_id": "tt13443470",
+      "label": "Уэнсдей",
+      "kind": "series",
+      "candidate_episodes": 8,
+      "selected_episodes": 8,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt0118767",
+      "label": "Брат",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt0238883",
+      "label": "Брат 2",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt15239678",
+      "label": "Дюна. Часть вторая (2024)",
+      "kind": "film",
+      "selected": false,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt15398776",
+      "label": "Оппенгеймер (2023)",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt1517268",
+      "label": "Барби (2023)",
+      "kind": "film",
+      "selected": true,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt12637874",
+      "label": "Фоллаут (2024)",
+      "kind": "film",
+      "selected": false,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt3581920",
+      "label": "Одни из нас (2023)",
+      "kind": "series",
+      "candidate_episodes": 9,
+      "selected_episodes": 9,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt10919420",
+      "label": "Игра в кальмара",
+      "kind": "series",
+      "candidate_episodes": 9,
+      "selected_episodes": 9,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt11280740",
+      "label": "Разделение",
+      "kind": "series",
+      "candidate_episodes": 9,
+      "selected_episodes": 9,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt11198330",
+      "label": "Дом Дракона",
+      "kind": "series",
+      "candidate_episodes": 10,
+      "selected_episodes": 10,
+      "review_reasons": {}
+    },
+    {
+      "imdb_id": "tt28607951",
+      "label": "Анора (2024)",
+      "kind": "film",
+      "selected": false,
+      "review_reason": null
+    },
+    {
+      "imdb_id": "tt12299608",
+      "label": "Микки 17 (2025)",
+      "kind": "film",
+      "selected": false,
+      "review_reason": null
+    }
+  ],
+  "selection_manifest": "data/manifests/ru-full-corpus-selection-2026-11-19.jsonl",
+  "selection_manifest_sha256": "c67bc3fb67a7850dd81e8b19f642dce6f52206da767cfa96a1aebf469753e95e",
+  "scripts": {
+    "prepare_imdb_metadata.py": "ef12dc1b071e607ccf0ac82b9e2d5b2fb5473b9cda38c98a3a299ddae35f8546",
+    "build_subtitle_corpus.py": "2f2cbe55e431df8772a0240a6211048b0b1479d183d44501b8aad347fdbb8082",
+    "validate_subtitle_corpus.py": "5559f21b7f92baed09465c887263aa152fb690a7eebddb0777362c4d8a93bf17"
+  },
+  "initial_attempt_before_shared_timestamp_fix": {
+    "accepted_works": 34,
+    "fragments": 4560,
+    "unique_fragment_texts": 4560,
+    "target_reached": false
+  }
+}

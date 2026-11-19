@@ -1,0 +1,229 @@
+{
+  "created_at": "2026-11-19T16:17:50.902007+00:00",
+  "seed": 20261119,
+  "input_sentences_sha256": "37a3b5563a736c21dfb39e202151a2ec6ed9b0da1cb3e7eba611de8fdb2f28d3",
+  "input_fragments_sha256": "cb61662df1ec167589a4d7d568f0a5423eb4de86fadaf93326e25c8f9b5e2814",
+  "sources": 5086,
+  "input_selection_sha256": "59c4dc80ffc5e5534bd28c4da70b9e834310353635ffe992c87c75b23152247b",
+  "single_sentences": {
+    "total": 3918197,
+    "no_alphanumeric_words": 12419,
+    "gaps_over_30s": 37693,
+    "gaps_over_60s": 12015,
+    "minority_cyrillic_sentences": 11326,
+    "gaps_over_300s": 223,
+    "service_marker_sentences": 1528,
+    "backward_start_transitions": 87,
+    "untimed_sentences": 13408,
+    "unique_normalized_texts": 2622036,
+    "ambiguous_across_media": 142677,
+    "ambiguous_across_series_or_films": 127014,
+    "occurrences_with_cross_media_match": 1381936,
+    "word_length_groups": [
+      {
+        "words": "1",
+        "unique_texts": 47030,
+        "ambiguous_unique_texts": 16660,
+        "occurrences": 618171,
+        "ambiguous_occurrences": 577379
+      },
+      {
+        "words": "2-4",
+        "unique_texts": 1040677,
+        "ambiguous_unique_texts": 107495,
+        "occurrences": 1708024,
+        "ambiguous_occurrences": 749403
+      },
+      {
+        "words": "5-8",
+        "unique_texts": 1048654,
+        "ambiguous_unique_texts": 16595,
+        "occurrences": 1089792,
+        "ambiguous_occurrences": 50477
+      },
+      {
+        "words": "9-15",
+        "unique_texts": 412630,
+        "ambiguous_unique_texts": 1666,
+        "occurrences": 416366,
+        "ambiguous_occurrences": 4143
+      },
+      {
+        "words": "16+",
+        "unique_texts": 73045,
+        "ambiguous_unique_texts": 261,
+        "occurrences": 73425,
+        "ambiguous_occurrences": 534
+      }
+    ]
+  },
+  "multi_sentence_sample": {
+    "method": "one seeded uniformly positioned span per eligible media, for each length",
+    "results": {
+      "3": {
+        "queries": 5086,
+        "ambiguous_across_media": 58,
+        "ambiguous_across_series_or_films": 14
+      },
+      "5": {
+        "queries": 5086,
+        "ambiguous_across_media": 33,
+        "ambiguous_across_series_or_films": 1
+      }
+    }
+  },
+  "fragments": {
+    "total": 976374,
+    "under_5_words": 22,
+    "over_200_words": 38,
+    "service_marker": 2166,
+    "has_untimed_sentences": 22643,
+    "over_60s": 65646,
+    "over_120s": 13181,
+    "over_300s": 938,
+    "unique_texts": 974689,
+    "ambiguous_unique_texts": 1145,
+    "ambiguous_occurrences": 2573,
+    "ambiguous_across_series_or_films": 8,
+    "words": {
+      "count": 976374,
+      "min": 0,
+      "max": 607,
+      "p50": 35,
+      "p95": 64,
+      "p99": 82
+    },
+    "duration_ms": {
+      "count": 976364,
+      "min": 1148,
+      "max": 7997230,
+      "p50": 23549,
+      "p95": 68419,
+      "p99": 134398
+    }
+  },
+  "disjoint_four_sentence_windows": {
+    "occurrences": 981460,
+    "unique_normalized_texts": 978508,
+    "size": 4,
+    "stride": 4,
+    "tail_kept": true,
+    "alternative_count_only_corpus_unchanged": true
+  },
+  "full_normalized_source_duplicates": [],
+  "fragment_title_types": {
+    "movie": 362315,
+    "short": 1937,
+    "tvMovie": 17032,
+    "tvEpisode": 594923,
+    "tvShort": 167
+  },
+  "series_count": 853,
+  "top_series": [
+    {
+      "series_imdb_id": "tt0898266",
+      "title": "The Big Bang Theory",
+      "episodes": 271,
+      "fragments": 26781
+    },
+    {
+      "series_imdb_id": "tt0108778",
+      "title": "Friends",
+      "episodes": 222,
+      "fragments": 24941
+    },
+    {
+      "series_imdb_id": "tt0386676",
+      "title": "The Office",
+      "episodes": 167,
+      "fragments": 22957
+    },
+    {
+      "series_imdb_id": "tt0944947",
+      "title": "Game of Thrones",
+      "episodes": 72,
+      "fragments": 12484
+    },
+    {
+      "series_imdb_id": "tt3032476",
+      "title": "Better Call Saul",
+      "episodes": 61,
+      "fragments": 10508
+    },
+    {
+      "series_imdb_id": "tt0903747",
+      "title": "Breaking Bad",
+      "episodes": 62,
+      "fragments": 9949
+    },
+    {
+      "series_imdb_id": "tt2861424",
+      "title": "Rick and Morty",
+      "episodes": 70,
+      "fragments": 9561
+    },
+    {
+      "series_imdb_id": "tt4574334",
+      "title": "Stranger Things",
+      "episodes": 34,
+      "fragments": 7464
+    },
+    {
+      "series_imdb_id": "tt1475582",
+      "title": "Sherlock",
+      "episodes": 15,
+      "fragments": 5782
+    },
+    {
+      "series_imdb_id": "tt4971144",
+      "title": "Greenleaf",
+      "episodes": 32,
+      "fragments": 5509
+    }
+  ],
+  "top_10_series_fragment_share": 0.13922533783160962,
+  "population_comparison": {
+    "resolved_available_media": 105305,
+    "available_decades": {
+      "1890": 2,
+      "1900": 1,
+      "1910": 59,
+      "1920": 154,
+      "1930": 385,
+      "1940": 514,
+      "1950": 1296,
+      "1960": 1760,
+      "1970": 2704,
+      "1980": 3898,
+      "1990": 6013,
+      "2000": 15907,
+      "2010": 51952,
+      "2020": 18778,
+      "unknown": 1882
+    },
+    "selected_decades": {
+      "1940": 104,
+      "1950": 128,
+      "1960": 100,
+      "1970": 100,
+      "1980": 279,
+      "1990": 280,
+      "2000": 550,
+      "2010": 2778,
+      "2020": 767
+    },
+    "available_types": {
+      "tvEpisode": 80848,
+      "tvMovie": 1461,
+      "movie": 21813,
+      "short": 1088,
+      "tvShort": 95
+    }
+  },
+  "limitations": [
+    "Exact normalized text ambiguity is not retrieval accuracy.",
+    "Service markers are a heuristic that requires manual review.",
+    "Multi-sentence queries come from indexed subtitles, not independent audio.",
+    "Available population includes only resolved allowed IMDb types, without runtime screening."
+  ]
+}

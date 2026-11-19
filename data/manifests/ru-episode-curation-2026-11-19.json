@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-19",
+  "scope": "Four conflicting episode IDs. This is scene-level identification, not a full audio alignment.",
+  "overrides": [
+    {
+      "imdb_id": "tt0583455",
+      "title": "The One Where Joey Loses His Insurance",
+      "season": 6,
+      "episode": 4,
+      "source_path": "OpenSubtitles/raw/ru/1999/583455_108778_6_4/1954042785.xml",
+      "source_crc32": 2111501733,
+      "source_text_sha256": "c5565461384ca792911daae7d2e0761e1320b88c1b005b6f014fe9ef25a5388d",
+      "review_status": "content_spot_checks_matched_to_independent_episode_transcripts",
+      "evidence_urls": [
+        "https://www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s6/e2-one-where-ross-hugs-rachel/4e3a9c47-5117-4684-8d1c-b1a7cd66962b",
+        "https://www.friends-tv.org/transcripts/604extended.htm"
+      ],
+      "content_checks": [
+        {
+          "description": "Рэйчел разбирает кухонные вещи перед переездом",
+          "source_sentence_ordinals": [
+            1
+          ]
+        },
+        {
+          "description": "Джоуи теряет и затем восстанавливает страховку",
+          "source_sentence_ordinals": [
+            118,
+            122,
+            127,
+            182,
+            192,
+            251,
+            416
+          ]
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0583483",
+      "title": "The One Where Ross Hugs Rachel",
+      "season": 6,
+      "episode": 2,
+      "source_path": "OpenSubtitles/raw/ru/1999/583483_108778_6_2/1953777995.xml",
+      "source_crc32": 2976991526,
+      "source_text_sha256": "9f4396d07d645f710e7de9fd2dafca82516ac1cbe634a2860adbef0b433d07b8",
+      "review_status": "content_spot_checks_matched_to_independent_episode_transcripts",
+      "evidence_urls": [
+        "https://www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s6/e2-one-where-ross-hugs-rachel/4e3a9c47-5117-4684-8d1c-b1a7cd66962b",
+        "https://www.friends-tv.org/transcripts/602extended.htm"
+      ],
+      "content_checks": [
+        {
+          "description": "Обсуждение аннулирования брака в начальной сцене",
+          "source_sentence_ordinals": [
+            0
+          ]
+        },
+        {
+          "description": "Чендлер и Моника планируют жить вместе",
+          "source_sentence_ordinals": [
+            67,
+            86,
+            88,
+            117,
+            122,
+            168,
+            187,
+            194,
+            271,
+            371,
+            387,
+            408
+          ]
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1615187",
+      "title": "I.F.T.",
+      "season": 3,
+      "episode": 3,
+      "source_path": "OpenSubtitles/raw/ru/2010/1615187_903747_3_3/1954145137.xml",
+      "source_crc32": 3547806118,
+      "source_text_sha256": "d858f64974b773ba383d4c9a65aa8452cc17932d9ca6c5eabd1ab16fc60c6b4b",
+      "review_status": "content_spot_checks_matched_to_independent_episode_transcripts",
+      "evidence_urls": [
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=10067"
+      ],
+      "content_checks": [
+        {
+          "description": "Начальная сцена с Тортугой в баре",
+          "source_sentence_ordinals": [
+            6
+          ]
+        },
+        {
+          "description": "Скайлер вызывает полицию из-за возвращения Уолта",
+          "source_sentence_ordinals": [
+            114
+          ]
+        },
+        {
+          "description": "Признание Скайлер о Теде ближе к концу",
+          "source_sentence_ordinals": [
+            543
+          ]
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1615556",
+      "title": "Sunset",
+      "season": 3,
+      "episode": 6,
+      "source_path": "OpenSubtitles/raw/ru/2010/1615556_903747_3_6/1954145817.xml",
+      "source_crc32": 1507122370,
+      "source_text_sha256": "f518eafbc530851606f8e7da9e362b90672d256b10e9d211a84563eff0ce2599",
+      "review_status": "content_spot_checks_matched_to_independent_episode_transcripts",
+      "evidence_urls": [
+        "https://transcripts.simpleremix.com/script.php/breaking-bad-2008-3n6Z/s3/e6",
+        "https://transcripts.foreverdreaming.org/viewtopic.php?t=10070"
+      ],
+      "content_checks": [
+        {
+          "description": "Начальная проверка дома миссис Пэйкатиуа",
+          "source_sentence_ordinals": [
+            3
+          ]
+        },
+        {
+          "description": "Ложный вызов Хэнку о происшествии с Мари",
+          "source_sentence_ordinals": [
+            546
+          ]
+        },
+        {
+          "description": "Включён финальный разговор Гуса с назначением новой цели",
+          "source_sentence_ordinals": [
+            576,
+            578
+          ]
+        }
+      ]
+    }
+  ],
+  "excluded_variants": [
+    {
+      "source_path": "OpenSubtitles/raw/ru/1999/583455_108778_6_4/1955571199.xml",
+      "claimed_imdb_id": "tt0583455",
+      "identified_imdb_id": "tt0583483",
+      "reason": "S06E02 content is mislabeled as S06E04."
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2010/1615187_903747_3_3/1956519280.xml",
+      "claimed_imdb_id": "tt1615187",
+      "identified_imdb_id": "tt1615556",
+      "reason": "S03E06 content is mislabeled as S03E03."
+    }
+  ]
+}

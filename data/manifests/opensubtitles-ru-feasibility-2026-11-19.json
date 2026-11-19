@@ -1,0 +1,386 @@
+{
+  "checked_at": "2026-11-19T18:10:26.903013+03:00",
+  "archive": {
+    "url": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/raw/ru.zip",
+    "size": 3810347559,
+    "etag": "\"88dbf9ae14047e7916b858fa249be389\""
+  },
+  "inventory_subtitle_files": 137048,
+  "inventory_media_keys": 107574,
+  "inventory_episode_keys": 81085,
+  "seed": 20260605,
+  "selection": "Manually selected target-title examples, then seeded shuffled archive blocks of 100 unique media keys.",
+  "window": {
+    "sentences": 4,
+    "stride": 4,
+    "min_words": 8,
+    "min_chars": 40,
+    "min_duration_ms": 1000,
+    "max_duration_ms": 60000,
+    "max_gap_ms": 15000,
+    "min_cyrillic_letter_ratio": 0.65
+  },
+  "target_fragments": 500000,
+  "max_media": 8000,
+  "inspected_files": 5025,
+  "inspected_file_types": {
+    "standalone_files": 1301,
+    "episode_files": 3724
+  },
+  "unique_fragments": 502186,
+  "duplicate_fragments_removed": 1472,
+  "target_reached": true,
+  "elapsed_seconds": 26.56,
+  "output_gzip_bytes": 74255417,
+  "failures": [
+    {
+      "path": "OpenSubtitles/raw/ru/2022/11909878/1957860204.xml",
+      "error": "not enough values to unpack (expected 4, got 3)"
+    }
+  ],
+  "limitations": [
+    "Largest variant for target-title examples; lexicographically first variant for other media keys. Full variant quality ranking remains open.",
+    "Target titles are manually selected examples; this is not a popularity-weighted coverage survey.",
+    "Corpus presence does not establish translation equivalence or complete series coverage.",
+    "Fragments pass automatic checks; manual content quality and usage rights still need review.",
+    "Stopping at the target produces a feasibility sample, not the final representative corpus."
+  ],
+  "coverage": [
+    {
+      "imdb_id": "tt0111161",
+      "title": "Побег из Шоушенка",
+      "subtitle_files": 8,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/1994/111161/1954365887.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1327,
+      "sample_candidate_fragments": 277
+    },
+    {
+      "imdb_id": "tt0137523",
+      "title": "Бойцовский клуб",
+      "subtitle_files": 18,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/1999/137523/1957683844.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1040,
+      "sample_candidate_fragments": 220
+    },
+    {
+      "imdb_id": "tt0133093",
+      "title": "Матрица",
+      "subtitle_files": 15,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/1999/133093/194690.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1094,
+      "sample_candidate_fragments": 218
+    },
+    {
+      "imdb_id": "tt1375666",
+      "title": "Начало",
+      "subtitle_files": 11,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2010/1375666/1957763937.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1085,
+      "sample_candidate_fragments": 202
+    },
+    {
+      "imdb_id": "tt0816692",
+      "title": "Интерстеллар",
+      "subtitle_files": 6,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2014/816692/1954665315.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1467,
+      "sample_candidate_fragments": 306
+    },
+    {
+      "imdb_id": "tt0120338",
+      "title": "Титаник",
+      "subtitle_files": 8,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/1997/120338/1961488563.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1360,
+      "sample_candidate_fragments": 228
+    },
+    {
+      "imdb_id": "tt0110912",
+      "title": "Криминальное чтиво",
+      "subtitle_files": 11,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/1994/110912/31092.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1254,
+      "sample_candidate_fragments": 260
+    },
+    {
+      "imdb_id": "tt0241527",
+      "title": "Гарри Поттер и философский камень",
+      "subtitle_files": 11,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2001/241527/34333.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 2804,
+      "sample_candidate_fragments": 408
+    },
+    {
+      "imdb_id": "tt4154796",
+      "title": "Мстители. Финал",
+      "subtitle_files": 3,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2019/4154796/1956429262.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1729,
+      "sample_candidate_fragments": 353
+    },
+    {
+      "imdb_id": "tt1160419",
+      "title": "Дюна (2021)",
+      "subtitle_files": 9,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2021/1160419/1957415938.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1080,
+      "sample_candidate_fragments": 203
+    },
+    {
+      "imdb_id": "tt0903747",
+      "title": "Во все тяжкие",
+      "subtitle_files": 204,
+      "media_keys": 62,
+      "example_path": "OpenSubtitles/raw/ru/2008/959621_903747_1_1/1955851496.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 505,
+      "sample_candidate_fragments": 106
+    },
+    {
+      "imdb_id": "tt0944947",
+      "title": "Игра престолов",
+      "subtitle_files": 591,
+      "media_keys": 74,
+      "example_path": "OpenSubtitles/raw/ru/2011/1480055_944947_1_1/1952844982.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 516,
+      "sample_candidate_fragments": 98
+    },
+    {
+      "imdb_id": "tt0108778",
+      "title": "Друзья",
+      "subtitle_files": 599,
+      "media_keys": 235,
+      "example_path": "OpenSubtitles/raw/ru/1994/583459_108778_1_1/1956363601.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 605,
+      "sample_candidate_fragments": 139
+    },
+    {
+      "imdb_id": "tt0898266",
+      "title": "Теория большого взрыва",
+      "subtitle_files": 462,
+      "media_keys": 278,
+      "example_path": "OpenSubtitles/raw/ru/2006/2176186_898266_0_0/1955698394.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 250,
+      "sample_candidate_fragments": 58
+    },
+    {
+      "imdb_id": "tt0386676",
+      "title": "Офис (США)",
+      "subtitle_files": 280,
+      "media_keys": 177,
+      "example_path": "OpenSubtitles/raw/ru/2005/664525_386676_2_1/1956401919.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 301,
+      "sample_candidate_fragments": 45
+    },
+    {
+      "imdb_id": "tt4574334",
+      "title": "Очень странные дела",
+      "subtitle_files": 62,
+      "media_keys": 34,
+      "example_path": "OpenSubtitles/raw/ru/2016/4593118_4574334_1_1/1955269468.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 369,
+      "sample_candidate_fragments": 71
+    },
+    {
+      "imdb_id": "tt3032476",
+      "title": "Лучше звоните Солу",
+      "subtitle_files": 116,
+      "media_keys": 63,
+      "example_path": "OpenSubtitles/raw/ru/2015/3464768_3032476_1_1/1954925427.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 448,
+      "sample_candidate_fragments": 96
+    },
+    {
+      "imdb_id": "tt1475582",
+      "title": "Шерлок",
+      "subtitle_files": 63,
+      "media_keys": 16,
+      "example_path": "OpenSubtitles/raw/ru/2010/1475582/1959222426.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 577,
+      "sample_candidate_fragments": 132
+    },
+    {
+      "imdb_id": "tt2861424",
+      "title": "Рик и Морти",
+      "subtitle_files": 87,
+      "media_keys": 71,
+      "example_path": "OpenSubtitles/raw/ru/2013/2169080_2861424_1_1/1954208092.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 455,
+      "sample_candidate_fragments": 110
+    },
+    {
+      "imdb_id": "tt13443470",
+      "title": "Уэнсдей",
+      "subtitle_files": 9,
+      "media_keys": 8,
+      "example_path": "OpenSubtitles/raw/ru/2022/14077386_13443470_1_1/1957894997.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 551,
+      "sample_candidate_fragments": 119
+    },
+    {
+      "imdb_id": "tt0118767",
+      "title": "Брат",
+      "subtitle_files": 3,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/1997/118767/1957259037.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 592,
+      "sample_candidate_fragments": 91
+    },
+    {
+      "imdb_id": "tt0238883",
+      "title": "Брат 2",
+      "subtitle_files": 5,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2000/238883/1957259042.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 788,
+      "sample_candidate_fragments": 132
+    },
+    {
+      "imdb_id": "tt15239678",
+      "title": "Дюна. Часть вторая (2024)",
+      "subtitle_files": 0,
+      "media_keys": 0,
+      "example_path": null,
+      "sample_content_checked": false,
+      "sample_timed_sentences": null,
+      "sample_candidate_fragments": null
+    },
+    {
+      "imdb_id": "tt15398776",
+      "title": "Оппенгеймер (2023)",
+      "subtitle_files": 2,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2023/15398776/1958346391.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 2086,
+      "sample_candidate_fragments": 487
+    },
+    {
+      "imdb_id": "tt1517268",
+      "title": "Барби (2023)",
+      "subtitle_files": 4,
+      "media_keys": 1,
+      "example_path": "OpenSubtitles/raw/ru/2023/1517268/1958390279.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 1258,
+      "sample_candidate_fragments": 280
+    },
+    {
+      "imdb_id": "tt12637874",
+      "title": "Фоллаут (2024)",
+      "subtitle_files": 0,
+      "media_keys": 0,
+      "example_path": null,
+      "sample_content_checked": false,
+      "sample_timed_sentences": null,
+      "sample_candidate_fragments": null
+    },
+    {
+      "imdb_id": "tt3581920",
+      "title": "Одни из нас (2023)",
+      "subtitle_files": 25,
+      "media_keys": 9,
+      "example_path": "OpenSubtitles/raw/ru/2023/11957006_3581920_1_1/1957976461.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 696,
+      "sample_candidate_fragments": 131
+    },
+    {
+      "imdb_id": "tt10919420",
+      "title": "Игра в кальмара",
+      "subtitle_files": 9,
+      "media_keys": 9,
+      "example_path": "OpenSubtitles/raw/ru/2021/11979940_10919420_1_1/1957376993.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 474,
+      "sample_candidate_fragments": 95
+    },
+    {
+      "imdb_id": "tt11280740",
+      "title": "Разделение",
+      "subtitle_files": 9,
+      "media_keys": 9,
+      "example_path": "OpenSubtitles/raw/ru/2022/11650328_11280740_1_1/1957655455.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 412,
+      "sample_candidate_fragments": 74
+    },
+    {
+      "imdb_id": "tt11198330",
+      "title": "Дом Дракона",
+      "subtitle_files": 12,
+      "media_keys": 10,
+      "example_path": "OpenSubtitles/raw/ru/2022/11198334_11198330_1_1/1957786251.xml",
+      "sample_content_checked": true,
+      "sample_timed_sentences": 440,
+      "sample_candidate_fragments": 84
+    },
+    {
+      "imdb_id": "tt28607951",
+      "title": "Анора (2024)",
+      "subtitle_files": 0,
+      "media_keys": 0,
+      "example_path": null,
+      "sample_content_checked": false,
+      "sample_timed_sentences": null,
+      "sample_candidate_fragments": null
+    },
+    {
+      "imdb_id": "tt12299608",
+      "title": "Микки 17 (2025)",
+      "subtitle_files": 0,
+      "media_keys": 0,
+      "example_path": null,
+      "sample_content_checked": false,
+      "sample_timed_sentences": null,
+      "sample_candidate_fragments": null
+    }
+  ],
+  "validation": {
+    "rows": 502186,
+    "distinct_normalized_hashes": 502186,
+    "media_keys_with_kept_fragments": 4992,
+    "source_files_with_kept_fragments": 4992,
+    "uncompressed_jsonl_sha256": "bbf7017e5ec422b75af7b4697a8df417104887409f47764671ce8c5a01aa9688",
+    "uncompressed_jsonl_bytes": 302907730,
+    "median_duration_ms": 14799,
+    "p95_duration_ms": 29080,
+    "median_words": 21
+  },
+  "inventory_unique_episode_imdb_ids": 81037,
+  "inventory_unique_series_imdb_ids": 4896,
+  "inventory_standalone_media_keys": 26489,
+  "audit_script_sha256": "17382aabb455034bd873cad79cd684aa02f2b1dc0039b0e9dd7b236e0db15928",
+  "validation_script_sha256": "dbcba3ab1cd78edbac9cc2eefc241fd3b014171ff6151f28cb894c4f00735ffc"
+}

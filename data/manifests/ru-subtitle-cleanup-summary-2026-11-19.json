@@ -1,0 +1,354 @@
+{
+  "created_at": "2026-11-19T16:37:49.723567+00:00",
+  "archive": {
+    "url": "https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2024/raw/ru.zip",
+    "size": 3810347559,
+    "etag": "\"88dbf9ae14047e7916b858fa249be389\""
+  },
+  "reference_sources": [
+    {
+      "url": "https://datasets.imdbws.com/title.basics.tsv.gz",
+      "etag": "\"0343902f4df78d85afb5363d317223a9-28\"",
+      "last_modified": "Thu, 19 Nov 2026 00:46:30 GMT",
+      "retrieved_at": "2026-11-19T18:23:47.727555+03:00",
+      "bytes": 230645402,
+      "sha256": "b726a2e5b70db896886e90d5d741ca4f18bebe071ab9a1b2ea74303a0a84123f"
+    },
+    {
+      "url": "https://datasets.imdbws.com/title.episode.tsv.gz",
+      "etag": "\"a3d9928c268f8b53566848f3b2b7c6d9-7\"",
+      "last_modified": "Thu, 19 Nov 2026 00:46:50 GMT",
+      "retrieved_at": "2026-11-19T18:23:47.729674+03:00",
+      "bytes": 55546895,
+      "sha256": "c97cd9ae9c243ce8135858f5acfef2665fb7dcf3defa320980b1203211095519"
+    }
+  ],
+  "candidate_selection_sha256": "fee33c74c3259d552b366d8003767ac848952c16d62a93aec733f41f3d3e2ffb",
+  "curation_manifest_sha256": "0ceb3fe218e43d5be124cbc8eaa76168234ae519858978382deee0219019b3aa",
+  "reviewed_media_ids": [
+    "tt0583455",
+    "tt0583483",
+    "tt1615187",
+    "tt1615556"
+  ],
+  "policy": {
+    "allowed_title_types": [
+      "movie",
+      "tvMovie",
+      "tvEpisode",
+      "short",
+      "tvShort"
+    ],
+    "minimum_end_runtime_ratio": 0.9,
+    "maximum_end_runtime_ratio": 1.15,
+    "maximum_start_ms": 180000,
+    "maximum_start_runtime_ratio": 0.08,
+    "minimum_timed_sentence_ratio": 0.95,
+    "minimum_cyrillic_letter_ratio": 0.6,
+    "minimum_words_per_runtime_minute": 12,
+    "minimum_occupied_runtime_bins": 13,
+    "runtime_bins": 20
+  },
+  "candidate_works": 6218,
+  "accepted_works": 5086,
+  "rejected_works": 1132,
+  "accepted_title_types": {
+    "movie": 1107,
+    "short": 36,
+    "tvMovie": 50,
+    "tvEpisode": 3889,
+    "tvShort": 4
+  },
+  "rejection_reasons": {
+    "unsupported_title_type": 73,
+    "reference_runtime_missing": 455,
+    "reference_title_missing": 20,
+    "no_runtime_screened_variant": 584
+  },
+  "variant_rejection_reasons": {
+    "early_end": 625,
+    "sparse_temporal_distribution": 285,
+    "too_many_untimed_sentences": 107,
+    "runtime_version_mismatch": 132,
+    "late_start": 241,
+    "insufficient_russian_text": 28,
+    "sparse_text_for_runtime": 146,
+    "reviewed_mislabeled_variant": 2,
+    "unreadable_document": 1
+  },
+  "source_sentences": 3918197,
+  "fragments": 976374,
+  "unique_fragment_texts": 974689,
+  "window": {
+    "sentences": 8,
+    "stride": 4
+  },
+  "minimum_unique_texts": 500000,
+  "target_reached": true,
+  "fragments_gzip_bytes": 187389818,
+  "limitations": [
+    "Runtime screening estimates subtitle completeness and cannot prove agreement with all spoken dialogue.",
+    "All nonempty text in each selected XML is retained, including short, non-Russian and untimed sentences.",
+    "Repeated texts retain their separate media occurrences; distinct text count is reported separately.",
+    "Selected translation or cut may differ from the user's clip.",
+    "Source text is unchanged; dialogue_text is a reversible annotated view.",
+    "Ambiguous credit candidates remain in dialogue_text for review.",
+    "Unsupported or disjoint times are never replaced by guessed single intervals."
+  ],
+  "version": 3,
+  "cleanup_policy": {
+    "merge_gap_ms": 15000,
+    "review_cue_over_ms": 120000,
+    "credit_edge_sentences": 25,
+    "version": 1
+  },
+  "cleanup_counts": {
+    "sentences": 3918197,
+    "sentences_with_formatting_removed": 32,
+    "previously_missing_now_supported": 12405,
+    "still_missing_or_partial": 1003,
+    "fragments": 976374,
+    "fragments_with_service_sentences": 2827,
+    "sources": 5086
+  },
+  "content_roles": {
+    "content": 3915130,
+    "subtitle_credit": 3067
+  },
+  "fragment_time_statuses": {
+    "multiple_ranges": 130333,
+    "contiguous": 844554,
+    "review_long_cue": 43,
+    "partial": 1444
+  },
+  "unique_nonempty_dialogue_texts": 974669,
+  "repaired_clock_markers": 0,
+  "base_sentences_sha256": "37a3b5563a736c21dfb39e202151a2ec6ed9b0da1cb3e7eba611de8fdb2f28d3",
+  "base_fragments_sha256": "cb61662df1ec167589a4d7d568f0a5423eb4de86fadaf93326e25c8f9b5e2814",
+  "base_build_elapsed_seconds": 166.46,
+  "validation": {
+    "fragments_with_untimed_sentences": 1446,
+    "fragments": 976374,
+    "source_sentences": 3918197,
+    "covered_sentences": 3918197,
+    "short_sequences": 3897853,
+    "covered_short_sequences": 3897853,
+    "validated_works": 5086,
+    "unique_fragment_texts": 974689,
+    "reviewed_media_validated": 4,
+    "excluded_reviewed_variants_absent": 2,
+    "source_text_coverage": 1.0,
+    "short_sequence_size": 5,
+    "short_sequence_coverage": 1.0,
+    "source_sentence_timing_status": {
+      "explicit": 3917194,
+      "missing": 1003
+    },
+    "median_fragment_duration_ms": 21851,
+    "p95_fragment_duration_ms": 41141,
+    "fragments_uncompressed_sha256": "1f12e363f97dd7e634fb096db86d83e0a57eead8fdd635f3be9c792796793bc8",
+    "sentences_uncompressed_sha256": "24e6e65d6825b8098f1f2f756cfa69b5bafd88d41c15acb54135e1b94b320a7f"
+  },
+  "cleanup_validation": {
+    "sentences": 3918197,
+    "retained_review_sentences": 3557,
+    "fragments": 976374,
+    "sources": 5086,
+    "all_source_text_preserved": true,
+    "selected_sources_unchanged": true,
+    "xml_clock_evidence_verified": true,
+    "reversible_removals_verified": true,
+    "unique_nonempty_dialogue_texts": 974669,
+    "repaired_clock_markers": 0,
+    "content_roles": {
+      "content": 3915130,
+      "subtitle_credit": 3067
+    },
+    "fragment_time_statuses": {
+      "multiple_ranges": 130333,
+      "contiguous": 844554,
+      "review_long_cue": 43,
+      "partial": 1444
+    },
+    "baseline_backward_events": {
+      "out_of_order_source_blocks_retained": 54,
+      "overlapping_source_cues": 22,
+      "subtitle_credit_associated": 11
+    },
+    "sentences_sha256": "24e6e65d6825b8098f1f2f756cfa69b5bafd88d41c15acb54135e1b94b320a7f",
+    "fragments_sha256": "1f12e363f97dd7e634fb096db86d83e0a57eead8fdd635f3be9c792796793bc8"
+  },
+  "time_range_audit": {
+    "maximum_legacy_duration_ms": 7997230,
+    "maximum_trusted_duration_ms": 251770,
+    "trusted_windows_over_5min": 0,
+    "legacy_windows_over_5min": 938,
+    "legacy_long_windows_without_single_range": 923,
+    "legacy_hour_long_examples": [
+      {
+        "media_id": "tt0083907",
+        "sentence_start": 464,
+        "time_status": "multiple_ranges",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            7185,
+            20070
+          ],
+          [
+            5051731,
+            5092684
+          ]
+        ]
+      },
+      {
+        "media_id": "tt0083907",
+        "sentence_start": 468,
+        "time_status": "multiple_ranges",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            7185,
+            20070
+          ],
+          [
+            181082,
+            185400
+          ],
+          [
+            5055731,
+            5092684
+          ]
+        ]
+      },
+      {
+        "media_id": "tt0212720",
+        "sentence_start": 712,
+        "time_status": "partial",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            51314,
+            89278
+          ],
+          [
+            4219858,
+            4235962
+          ]
+        ]
+      },
+      {
+        "media_id": "tt3008014",
+        "sentence_start": 1292,
+        "time_status": "partial",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            209990,
+            221450
+          ],
+          [
+            8131480,
+            8164080
+          ]
+        ]
+      },
+      {
+        "media_id": "tt3008014",
+        "sentence_start": 1296,
+        "time_status": "partial",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            209990,
+            239710
+          ],
+          [
+            8160840,
+            8164080
+          ],
+          [
+            8197280,
+            8207220
+          ]
+        ]
+      },
+      {
+        "media_id": "tt3008014",
+        "sentence_start": 1300,
+        "time_status": "multiple_ranges",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            224120,
+            239710
+          ],
+          [
+            8197280,
+            8213060
+          ]
+        ]
+      },
+      {
+        "media_id": "tt4701702",
+        "sentence_start": 0,
+        "time_status": "review_long_cue",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            7380,
+            7994780
+          ]
+        ]
+      },
+      {
+        "media_id": "tt7050476",
+        "sentence_start": 1288,
+        "time_status": "multiple_ranges",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            65671,
+            68885
+          ],
+          [
+            4767215,
+            4786761
+          ]
+        ]
+      },
+      {
+        "media_id": "tt7050476",
+        "sentence_start": 1292,
+        "time_status": "multiple_ranges",
+        "start_ms": null,
+        "end_ms": null,
+        "time_ranges": [
+          [
+            65671,
+            84089
+          ],
+          [
+            4781341,
+            4786761
+          ]
+        ]
+      }
+    ]
+  },
+  "source_selection_manifest": "ru-diverse-corpus-selection-2026-11-19.jsonl",
+  "source_selection_sha256": "59c4dc80ffc5e5534bd28c4da70b9e834310353635ffe992c87c75b23152247b",
+  "implementation_files_sha256": {
+    "scripts/subtitle_cleanup.py": "8f39c29cb738d8f4a71f5aebf306cdc73b1ddee2c788752711f2e678610fb51b",
+    "scripts/clean_subtitle_corpus.py": "3f1f2e0230ec955be6cb146ea01d3c47ca69c6881a25f809154be2a8aace47b1",
+    "scripts/validate_subtitle_cleanup.py": "a21cb802ed7cf40811697f613d9b575986064538cbf9af62ce58b3bb9be8a5a8"
+  }
+}
