@@ -1,0 +1,227 @@
+{
+  "checked_on": "2026-11-20",
+  "method": "Pinned source review and synthetic offline fixtures",
+  "live_youtube_requests": 0,
+  "live_browser_tests": false,
+  "latency_measured": false,
+  "source_files_verified": 15,
+  "sources": [
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "manifest.json",
+      "blob_sha": "a0e7b7cf00ba222555da0465b78d3ce2d84f5acd"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "README.md",
+      "blob_sha": "d52825d3b1a9236233e0c9a6d71cf74ae8e926a3"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "panel.js",
+      "blob_sha": "bcef4f0dca74a37d18f39e234cdde41e37ea7cca"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "service-worker.js",
+      "blob_sha": "f3257cac019558b936f17453129ba462c6d0880c"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "content.js",
+      "blob_sha": "00a2f85d049b666bd102f0c750198f963b95da02"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "lib/captions.js",
+      "blob_sha": "06856665e46a6ebe3f3d5cf2f91a044bfe643383"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "LICENSE",
+      "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "manifest.json",
+      "blob_sha": "943eb34cfaef5f81a735e6386515bdd6bbcd1d09"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "README.md",
+      "blob_sha": "f0a5dbdec96464f0fc2e3cb6614a4265fbde79bb"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "content.js",
+      "blob_sha": "1fa6a807be3472732a07ed2fa6ddd135eed4b252"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "inject.js",
+      "blob_sha": "7b5f200e73cce0b30c244f0dc8753eb6686f5c97"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "background.js",
+      "blob_sha": "00c63bc05f44409b5b5e05b464c486e39f1d3c36"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "popup.js",
+      "blob_sha": "2db9d8141bcac81716ebc616bbc982b0ecb326fd"
+    },
+    {
+      "id": "extractor",
+      "repo": "cipp-ashe/youtube-transcript-extension",
+      "ref": "e78b22945d8e8173378a739a250370abc1685486",
+      "path": "LICENSE",
+      "blob_sha": "77422997ccde2403bd5657e006512ca9c41c6e4c"
+    },
+    {
+      "id": "studio",
+      "repo": "krishnakanthb13/yt-transcript-studio",
+      "ref": "7feb32d035904211552b0d437943e0664366f823",
+      "path": "test/captions.test.js",
+      "blob_sha": "b4b070628e0fc588b4eaddf490bc5f1785b09f06"
+    }
+  ],
+  "upstream_core_tests": {
+    "passed": 21,
+    "failed": 0,
+    "xml_parser": "upstream fake DOM shim"
+  },
+  "checks": [
+    {
+      "id": "studio_url_watch",
+      "outcome": "behavior_confirmed",
+      "observation": "WATCH000001"
+    },
+    {
+      "id": "extractor_url_watch",
+      "outcome": "behavior_confirmed",
+      "observation": "WATCH000001"
+    },
+    {
+      "id": "studio_url_shorts",
+      "outcome": "behavior_confirmed",
+      "observation": "SHORT000001"
+    },
+    {
+      "id": "extractor_url_shorts",
+      "outcome": "issue_reproduced",
+      "observation": null
+    },
+    {
+      "id": "extractor_popup_shorts",
+      "outcome": "issue_reproduced",
+      "observation": null
+    },
+    {
+      "id": "studio_json3_russian",
+      "outcome": "behavior_confirmed",
+      "observation": [
+        {
+          "start": 1.5,
+          "dur": 2,
+          "text": "Он едет на машине."
+        }
+      ]
+    },
+    {
+      "id": "extractor_json3_russian",
+      "outcome": "behavior_confirmed",
+      "observation": [
+        {
+          "text": "Он едет на машине.",
+          "start": 1.5,
+          "duration": 2,
+          "end": 3.5
+        }
+      ]
+    },
+    {
+      "id": "extractor_late_old_caption_labeled_new",
+      "outcome": "issue_reproduced",
+      "observation": [
+        "NEW00000001"
+      ]
+    },
+    {
+      "id": "studio_old_player_labeled_new",
+      "outcome": "issue_reproduced",
+      "observation": {
+        "videoId": "NEW00000001",
+        "title": "Synthetic old clip",
+        "track": "https://fixture.invalid/old"
+      }
+    },
+    {
+      "id": "studio_missing_ru_silently_falls_back",
+      "outcome": "issue_reproduced",
+      "observation": {
+        "calls": 2,
+        "hasEnglish": true,
+        "returnedLanguage": null
+      }
+    },
+    {
+      "id": "studio_empty_tracks_sequential_request_count",
+      "outcome": "behavior_confirmed",
+      "observation": {
+        "calls": 9,
+        "error": "FETCH_FAIL"
+      }
+    },
+    {
+      "id": "studio_late_result_overwrites_new",
+      "outcome": "issue_reproduced",
+      "observation": [
+        {
+          "media": "NEW",
+          "text": "Synthetic NEW line"
+        },
+        {
+          "media": "NEW",
+          "text": "Synthetic OLD line"
+        }
+      ]
+    },
+    {
+      "id": "studio_external_api_listener_found",
+      "outcome": "behavior_confirmed",
+      "observation": false
+    },
+    {
+      "id": "extractor_external_api_listener_found",
+      "outcome": "behavior_confirmed",
+      "observation": false
+    }
+  ]
+}

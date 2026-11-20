@@ -1,0 +1,127 @@
+{
+  "reviewed_on": "2026-11-21",
+  "reviewer": "AI",
+  "baseline_cases_sha256": "b93154162a3b7ea4fcbbf8831764a8c973357312d9fc8cbe7678e78c241b2ca3",
+  "canonical_entities": [
+    {
+      "media_id": "tt0106179",
+      "wikidata_id": "Q2744",
+      "reason": "Точный TVmaze ID 430 подтверждает исходный сериал; альтернативная сущность описывает сезон 10.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q2744"
+      ]
+    },
+    {
+      "media_id": "tt0168366",
+      "wikidata_id": "Q239937",
+      "reason": "Точный TVmaze ID 590 и статья о сериале подтверждают общий уровень; другой элемент ограничен частью аниме.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q239937"
+      ]
+    },
+    {
+      "media_id": "tt0394910",
+      "wikidata_id": "Q5223237",
+      "reason": "Каталог содержит двухчастный Dark Frontier длительностью 92 минуты; выбирается общий двухчастный эпизод, а не отдельные части.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q5223237"
+      ]
+    },
+    {
+      "media_id": "tt0452046",
+      "wikidata_id": "Q202141",
+      "reason": "TVmaze ID 81 относится к сериалу; другой элемент — сезон 16.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q202141"
+      ]
+    },
+    {
+      "media_id": "tt0485301",
+      "wikidata_id": "Q390120",
+      "reason": "TVmaze ID 659 относится к Torchwood целиком; Miracle Day — отдельный сезон.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q390120"
+      ]
+    },
+    {
+      "media_id": "tt1091909",
+      "wikidata_id": "Q1326701",
+      "reason": "TVmaze ID 593 подтверждает сериал; другой элемент имеет класс сезона.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q1326701"
+      ]
+    },
+    {
+      "media_id": "tt11578348",
+      "wikidata_id": "Q138660317",
+      "reason": "Точный TVmaze episode ID 2351159 подтверждает Something's Coming; конкурентный элемент описывает весь NYC сезон.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q138660317"
+      ]
+    },
+    {
+      "media_id": "tt11748904",
+      "wikidata_id": "Q122422890",
+      "reason": "Выбран элемент телевизионного эпизода с точным названием Romance Dawn; альтернативная запись сохраняется как неиспользуемый вариант, не объединяется автоматически.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q122422890"
+      ]
+    },
+    {
+      "media_id": "tt1287279",
+      "wikidata_id": "Q51207876",
+      "reason": "Точное название Children of Earth: Day Five и класс эпизода соответствуют каталогу; весь сезон Children of Earth не подходит как описание пятой серии.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q51207876"
+      ]
+    },
+    {
+      "media_id": "tt1757202",
+      "wikidata_id": "Q496296",
+      "reason": "Каталожный IRIS и ответ TVmaze IRIS 2009 согласуются с этим элементом; IRIS II имеет собственный дополнительный IMDb ID.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q496296"
+      ]
+    },
+    {
+      "media_id": "tt2169080",
+      "wikidata_id": "Q22807332",
+      "reason": "Точный TVmaze episode ID 14308 и статья Pilot (Rick and Morty) подтверждают эпизод.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q22807332"
+      ]
+    },
+    {
+      "media_id": "tt4154796",
+      "wikidata_id": "Q23781155",
+      "reason": "Название Avengers: Endgame и 2019 год соответствуют каталогу; Encore — отдельная запись 2026 года.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q23781155"
+      ]
+    }
+  ],
+  "baseline_plots_sha256": "7e1a6f94f026c0710b86be4fd1e7e418458f99238d58a5aa8e0466a30b02f6cf",
+  "external_id_evidence_sha256": "9cd3a83dab1696906e9d7099e41d2bdfade331e80bc931d83423b2fbf7d4c623",
+  "rejected_pages": [
+    {
+      "media_id": "tt8139230",
+      "article_url": "https://en.wikipedia.org/wiki/BTS:_Burn_the_Stage",
+      "actual_wikidata_id": "Q57696046",
+      "disposition": "rejected_different_work_page",
+      "reason": "Ссылка на документальный сериал ведёт на Burn the Stage: The Movie. Элемент страницы имеет другой IMDb ID tt9151704; текст фильма не переносится на сериал.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q57696046"
+      ]
+    },
+    {
+      "media_id": "tt2358911",
+      "article_url": "https://en.wikipedia.org/wiki/Berserk_Golden_Age_Arc_II:_The_Battle_for_Doldrey",
+      "actual_wikidata_id": "Q3604759",
+      "disposition": "rejected_film_series_page",
+      "reason": "Статья перенаправлена на всю серию фильмов Berserk: The Golden Age Arc (P31 Q24856). Общий сюжет трилогии не присоединяется как сюжет второго фильма.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q3604759"
+      ]
+    }
+  ]
+}

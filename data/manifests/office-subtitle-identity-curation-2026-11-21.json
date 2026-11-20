@@ -1,0 +1,117 @@
+{
+  "reviewed_on": "2026-11-21",
+  "reviewer": "AI",
+  "review_type": "source_specific_identity_followup",
+  "not_a_viewing_of_the_video": true,
+  "inputs_sha256": {
+    "data/manifests/episode-unit-curation-2026-11-21.json": "f2409418addcb0b517d92e57b3dc9d7de727ee1630c9135408619c7c5c10d05a",
+    "data/manifests/ru-diverse-corpus-selection-2026-11-19.jsonl": "59c4dc80ffc5e5534bd28c4da70b9e834310353635ffe992c87c75b23152247b",
+    "artifacts/office-identity-2026-11-21/reference-imdb-records.json": "0196cb3d3a494c6783a9e828b8d0572755507e7a458541610000c885ebe9f948",
+    "artifacts/office-identity-2026-11-21/primary-evidence.json": "13b9ab1fcb8c7e838f6373960ba3f73dde74237224a7dfb33dba398c1fabe3bd",
+    "artifacts/office-identity-2026-11-21/earwolf-inner-circle.html": "7fa1fe6b59d5515de87224e82a4c985bf2fec7f62ddb8aa7dd13fdd414c46fa0",
+    "artifacts/plot-sources-2026-11-20/tvmaze-series.jsonl": "9e77ff576c37771b047500e89b6bb6024995211812b85be040fa512b96eb3dd0",
+    "artifacts/opensubtitles-ru-recovered-v4/fragments.jsonl.gz": "ab1eb94880440654a1009b78d0c2e384e7cf1d8c1d27122cfe80325201fdb84b",
+    "artifacts/plots-v3/plots.jsonl.gz": "5a1377fb44cb3839631142fd1d4c09f5d66e90f1f7e9a65ebabf3901bc355833",
+    "artifacts/episode-units-2026-11-21/plot-metadata-view.jsonl.gz": "c71d476943f315c3162c8a526e2061c597ed09ef243cfec9e44c220a02a58bc0",
+    "data/manifests/episode-unit-dispute-decisions-2026-11-21.jsonl": "61696a6bfcdb3b1fce90160b7a5bd48023bcfe6cadd38764c192a637303abb2c"
+  },
+  "reference_imdb_path": "artifacts/office-identity-2026-11-21/reference-imdb-records.json",
+  "tvmaze_series_path": "artifacts/plot-sources-2026-11-20/tvmaze-series.jsonl",
+  "prior_curation_path": "data/manifests/episode-unit-curation-2026-11-21.json",
+  "case": {
+    "case_id": "office-adjacent-source-1953387599",
+    "media_id": "tt1848619",
+    "title": "Dwight K. Schrute, (Acting) Manager",
+    "series_imdb_id": "tt0386676",
+    "source_path": "OpenSubtitles/raw/ru/2011/1848619_386676_7_23/1953387599.xml",
+    "subtitle_variant_id": "1953387599",
+    "catalog_numbers": [
+      7,
+      25
+    ],
+    "catalog_unit_kind": "standalone_episode",
+    "selected_source_coverage": "full_different_episode",
+    "requires_group_target": false,
+    "part_boundary_ms": null,
+    "correction": {
+      "media_id": "tt1848618",
+      "title": "The Inner Circle",
+      "original_title": "The Inner Circle",
+      "season": 7,
+      "episode": 24
+    },
+    "subtitle_label_title": "Кружок Избранных",
+    "subtitle_label_numbers": [
+      7,
+      23
+    ],
+    "office_ladies_numbers": [
+      7,
+      23
+    ],
+    "tvmaze_episode_id": 47788,
+    "tvmaze_numbers": [
+      7,
+      24
+    ],
+    "sentence_count": 516,
+    "fragment_count": 128,
+    "v4_rows_sha256": "3dd10e2ca13ba92579305c568123fb27fa9372157471840f5e1c83a9c481f6b5",
+    "last_marker_ms": 1296562,
+    "same_language_edition_verified": false,
+    "anchors": [
+      {
+        "ordinal": 0,
+        "text_sha256": "b0e345690619cb18c1cd256a9b5521ea009d711d3e5da670895ad37f9f1e0e1e",
+        "evidence_note": "Начало с новых правил Деанджело"
+      },
+      {
+        "ordinal": 38,
+        "text_sha256": "0e819b0d5786476d4197cfd602dc559a071f8e2ca226afcc7731374f4647bd78",
+        "evidence_note": "Номер серии внутри субтитров"
+      },
+      {
+        "ordinal": 39,
+        "text_sha256": "5ebe54275a00e8a641dd7d94139e5b50498939d72d973b67a7f86e300b8bc404",
+        "evidence_note": "Название внутри субтитров"
+      },
+      {
+        "ordinal": 201,
+        "text_sha256": "82d53c9a2991ff340013060f1bee8f724cd9d6922cea675787af48cb687046c8",
+        "evidence_note": "Имитация жонглирования без мячей"
+      },
+      {
+        "ordinal": 383,
+        "text_sha256": "ec759893b2ae07c9c74299bec741d61d383e8ac9036e997496c02449ab090c64",
+        "evidence_note": "Круг избранных"
+      },
+      {
+        "ordinal": 506,
+        "text_sha256": "587d81f706d74c4e20fb4d2f68eeb5092c1c6bfed169a0291667b8ad68b76ae5",
+        "evidence_note": "Вызов 911 после баскетбольной сцены"
+      },
+      {
+        "ordinal": 512,
+        "text_sha256": "4f170f51da77a43e14d21372d9691f10f78a2c5ee347c08973639ac1eba2bb5b",
+        "evidence_note": "Поздняя сцена с невнятной речью Деанджело"
+      }
+    ],
+    "evidence_urls": [
+      "https://www.earwolf.com/episode/the-inner-circle/",
+      "https://www.imdb.com/title/tt1848618/",
+      "https://data.imdb.com/non-commercial-datasets/",
+      "https://www.tvmaze.com/episodes/47788/the-office-7x24-the-inner-circle"
+    ],
+    "reason": "Внутри файла явно подписано «Кружок Избранных», S7E23. Начало с новыми правилами Деанджело, имитация жонглирования, круг любимчиков и баскетбольный финал совпадают с The Inner Circle в разборе участниц съёмок. IMDb и TVmaze дают этому названию S7E24; номера сохранены отдельно. Это целая другая серия, не вариант выпуска про Дуайта.",
+    "applies_to": "subtitle_source_only"
+  },
+  "prior_catalog_refinement": {
+    "case_id": "6b679b9edefc6949e99f",
+    "source_path": "OpenSubtitles/raw/ru/2011/1848620_386676_7_24/1953387600.xml",
+    "correction": {
+      "original_title": "Dwight K. Schrute, (Acting) Manager"
+    },
+    "reason": "В общем каталоге уточняется также original_title ранее исправленного файла. Старая подпись сохранена в source_identity_metadata; сюжет Search Committee не переименовывается."
+  },
+  "prior_dispute_decisions_path": "data/manifests/episode-unit-dispute-decisions-2026-11-21.jsonl"
+}

@@ -1,0 +1,51 @@
+{
+  "reviewed_on": "2026-11-21",
+  "metadata_only": true,
+  "sources": {
+    "cinemeta.jsonl": {
+      "records": 210,
+      "statuses": {
+        "200": 210
+      },
+      "sha256": "b25abc654ba7dad8ee6a866c5ff88d7b5eeb1b84251dd32d2841e746798e957e"
+    },
+    "tvdb-series.jsonl": {
+      "records": 207,
+      "statuses": {
+        "200": 206,
+        "404": 1
+      },
+      "sha256": "043cb51ebcc4e5a79aa9768447f54ba2e7822ebaaf9f20605f21250a50e98a00"
+    },
+    "tvdb-episode.jsonl": {
+      "records": 75,
+      "statuses": {
+        "202": 75
+      },
+      "sha256": "84ab8a746f5cf19ec9aef603750db4be1127ab27ee5a54b8cae5ab77ade8e0b2"
+    },
+    "wikidata-extended.jsonl": {
+      "records": 41,
+      "statuses": {
+        "200": 41
+      },
+      "sha256": "531c2d3d7b7bb4c64a038df2509c62e06a5dada6a84191e7367cfd14e9ee4dde"
+    },
+    "wikipedia-tables.jsonl": {
+      "records": 31,
+      "statuses": {
+        "200": 31
+      },
+      "sha256": "479ef46acf89811375be1489cf7761b86685c6f8a213907f3d4538efe965c895"
+    }
+  },
+  "imdb_alias_download": {
+    "url": "https://datasets.imdbws.com/title.akas.tsv.gz",
+    "retrieved_at": "2026-11-21T17:03:51.875864+00:00",
+    "last_modified": "Sat, 21 Nov 2026 00:37:21 GMT",
+    "size_bytes": 524225105,
+    "sha256": "a2797315e71bde8312c529066a67576553f0f4568dca2ba9b9389b8c35d1ee08"
+  },
+  "tvdb_episode_access": "75 saved HTTP 202 challenge responses; bulk collection stopped; no episode contents accepted from these responses",
+  "source_independence": "Catalogs may reuse each other; matching fields are not independent votes."
+}

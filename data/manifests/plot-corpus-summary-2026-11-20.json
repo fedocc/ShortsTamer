@@ -1,0 +1,117 @@
+{
+  "catalog_selected_works": 5086,
+  "parent_series": 853,
+  "entities_audited": 5939,
+  "plot_documents": 6521,
+  "plot_chunks": 9088,
+  "selected_works_with_plot": 4040,
+  "coverage_by_type": {
+    "movie": {
+      "total": 1107,
+      "covered": 898,
+      "covered_ru": 647
+    },
+    "short": {
+      "total": 36,
+      "covered": 23,
+      "covered_ru": 20
+    },
+    "tvEpisode": {
+      "total": 3889,
+      "covered": 3093,
+      "covered_ru": 283
+    },
+    "tvMovie": {
+      "total": 50,
+      "covered": 22,
+      "covered_ru": 13
+    },
+    "tvSeries": {
+      "total": 853,
+      "covered": 835,
+      "covered_ru": 482
+    },
+    "tvShort": {
+      "total": 4,
+      "covered": 4,
+      "covered_ru": 4
+    }
+  },
+  "documents_by_source": {
+    "cmu": 376,
+    "tvmaze": 3846,
+    "wikipedia-en": 849,
+    "wikipedia-ru": 1450
+  },
+  "documents_by_language": {
+    "en": 5071,
+    "ru": 1450
+  },
+  "review_reasons": {
+    "non_unique_identifier_join": 14,
+    "page_entity_mismatch": 140,
+    "title_needs_review": 662,
+    "number_not_found": 48
+  },
+  "unique_plot_texts": 6518,
+  "search_or_model_evaluation": false,
+  "ingestion": {
+    "tvmaze-series.jsonl": {
+      "distinct_targets": 853,
+      "latest_http_status": {
+        "404": 23,
+        "200": 830
+      },
+      "api_errors": 0
+    },
+    "wikipedia-ru.jsonl": {
+      "distinct_targets": 1622,
+      "latest_http_status": {
+        "200": 1622
+      },
+      "api_errors": 0
+    },
+    "wikipedia-en.jsonl": {
+      "distinct_targets": 1174,
+      "latest_http_status": {
+        "200": 1174
+      },
+      "api_errors": 0
+    }
+  },
+  "snapshot_date": "2026-11-20",
+  "structural_validation": {
+    "checked_on": "2026-11-20",
+    "structural_validation": "passed",
+    "entities": 5939,
+    "plot_documents": 6521,
+    "chunks": 9088,
+    "smoke_examples": 200,
+    "independent_quality_evaluation": false
+  },
+  "artifact_hashes": {
+    "plots.jsonl.gz": "7e1a6f94f026c0710b86be4fd1e7e418458f99238d58a5aa8e0466a30b02f6cf",
+    "plot-chunks.jsonl.gz": "27f28064ca05dd369fb0337b7cc0088d06ceb608ae32ca348a3bb900d22661ce",
+    "coverage.jsonl": "0c89ecedfb6259c533374d6f5991bef4a37a941fb4d3b0b2c7c59eab45b4d8b5",
+    "mapping-review.jsonl": "b93154162a3b7ea4fcbbf8831764a8c973357312d9fc8cbe7678e78c241b2ca3"
+  },
+  "sources": {
+    "cmu": {
+      "source": "CMU Movie Summary Corpus",
+      "url": "https://www.cs.cmu.edu/~ark/personas/data/MovieSummaries.tar.gz",
+      "bytes": 48002242,
+      "sha256": "6c3bd3d42046c4b87e2267f2e2599ba6f651b8ad23a8998237c3d2bb338ac559",
+      "recorded_at": "2026-11-20T08:13:27.716936+00:00",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/legalcode"
+    },
+    "wikipedia": {
+      "license": "CC-BY-SA-4.0",
+      "attribution": "article and revision URL in each record"
+    },
+    "tvmaze": {
+      "documentation": "https://www.tvmaze.com/api",
+      "license": "CC-BY-SA",
+      "attribution": "TVmaze URL in each record"
+    }
+  }
+}

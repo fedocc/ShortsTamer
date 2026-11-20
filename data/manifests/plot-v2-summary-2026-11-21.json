@@ -1,0 +1,103 @@
+{
+  "snapshot": "plots-v2",
+  "reviewed_on": "2026-11-21",
+  "baseline_plot_documents": 6521,
+  "active_plot_documents": 6607,
+  "added_plot_documents": 87,
+  "quarantined_plot_documents": 1,
+  "working_texts_cleaned": 6,
+  "selected_works_with_plot": 4081,
+  "plot_chunks": 9197,
+  "documents_by_language": {
+    "en": 5152,
+    "fr": 1,
+    "ru": 1454
+  },
+  "documents_by_source": {
+    "cmu": 375,
+    "tvmaze": 3926,
+    "wikipedia-en": 852,
+    "wikipedia-ru": 1454
+  },
+  "unique_original_texts": 6604,
+  "unique_working_texts": 6604,
+  "coverage_by_type": {
+    "movie": {
+      "total": 1107,
+      "covered": 899,
+      "covered_ru": 648
+    },
+    "short": {
+      "total": 36,
+      "covered": 23,
+      "covered_ru": 20
+    },
+    "tvEpisode": {
+      "total": 3889,
+      "covered": 3133,
+      "covered_ru": 284
+    },
+    "tvMovie": {
+      "total": 50,
+      "covered": 22,
+      "covered_ru": 13
+    },
+    "tvSeries": {
+      "total": 853,
+      "covered": 835,
+      "covered_ru": 484
+    },
+    "tvShort": {
+      "total": 4,
+      "covered": 4,
+      "covered_ru": 4
+    }
+  },
+  "content_sample": {
+    "count": 100,
+    "verdicts": {
+      "usable": 83,
+      "usable_with_warnings": 17
+    },
+    "scope": {
+      "movie": 50,
+      "episode": 35,
+      "series": 15
+    },
+    "maximum_characters": 3812,
+    "representative_of_all_plots": false
+  },
+  "original_cases": 864,
+  "decision_counts": {
+    "canonical_reference_selected": 12,
+    "unresolved_multiple_entities": 2,
+    "confirmed_canonical_page": 10,
+    "rejected_noncanonical_reference_page": 7,
+    "rejected_aggregate_episode_page": 117,
+    "unresolved_article_identity": 1,
+    "rejected_different_work_page": 1,
+    "rejected_film_series_page": 1,
+    "rejected_parent_series_page": 3,
+    "unresolved_title_or_translation": 581,
+    "unresolved_numbering": 45,
+    "confirmed_external_episode_id": 80,
+    "rejected_other_episode_candidate": 4
+  },
+  "cases_needing_followup": 633,
+  "exact_external_episode_mappings": 149,
+  "different_numbering": 58,
+  "original_numeric_candidates_rejected": 51,
+  "inputs_sha256": {
+    "artifacts/plots-v1/plots.jsonl.gz": "7e1a6f94f026c0710b86be4fd1e7e418458f99238d58a5aa8e0466a30b02f6cf",
+    "data/manifests/plot-mapping-review-2026-11-20.jsonl": "b93154162a3b7ea4fcbbf8831764a8c973357312d9fc8cbe7678e78c241b2ca3",
+    "data/manifests/plot-review-curation-2026-11-21.json": "d2ca28fbec7d984c2b2847d39b8fe51d0132fc9583ae11395451a19d251a488b",
+    "data/manifests/plot-review-sample-2026-11-21.json": "8805b4b9f70554cb01b5978fbcdc0e8f991f093be31698e3dd6d8e88c2fdd1b5",
+    "data/manifests/plot-content-review-2026-11-21.jsonl": "24cf616d58489e7adfeceb2c0c6851f866aa904f1681daf58d0bef38afa0afc4",
+    "artifacts/plot-review-2026-11-21/external-id-evidence.jsonl": "9cd3a83dab1696906e9d7099e41d2bdfade331e80bc931d83423b2fbf7d4c623",
+    "artifacts/plot-sources-2026-11-20/tvmaze-series.jsonl": "9e77ff576c37771b047500e89b6bb6024995211812b85be040fa512b96eb3dd0",
+    "artifacts/plot-sources-2026-11-20/wikipedia-ru.jsonl": "e124e279dc93af4be10df1d8d31597a941c32290c87f383c64dad27fd4b61af5",
+    "artifacts/plot-sources-2026-11-20/wikipedia-en.jsonl": "01cb615c37f4e1e8b8d5d74689285b9217498500f8781f139b0a2cd08ac8aac3"
+  },
+  "search_or_model_evaluation": false,
+  "subtitle_v4_modified": false
+}

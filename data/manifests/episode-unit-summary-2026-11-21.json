@@ -1,0 +1,30 @@
+{
+  "reviewed_on": "2026-11-21",
+  "reviewed_cases": 13,
+  "unit_kinds": {
+    "standalone_episode": 3,
+    "combined_episode": 7,
+    "part_label_full_file_conflict": 1,
+    "declared_part_with_mislabeled_source": 1,
+    "feature_length_case": 1
+  },
+  "subtitle_rows_verified_and_preserved": 9847,
+  "metadata_corrected_rows": 540,
+  "reviewed_fragment_rows_preserved": 2453,
+  "metadata_corrected_fragments": 134,
+  "reviewed_subtitle_views_are_subsets": true,
+  "subtitle_source_files": 13,
+  "plot_records_preserved": 6761,
+  "group_only_plot_records": 2,
+  "related_sources_flagged_for_followup": 1,
+  "source_catalog_rows_preserved": 5086,
+  "source_catalog_resolved_unique_media_ids": 5085,
+  "remaining_other_mapping_cases": 465,
+  "raw_subtitle_snapshot_unchanged": true,
+  "raw_plot_snapshot_unchanged": true,
+  "subtitle_fragments_sha256": "ab1eb94880440654a1009b78d0c2e384e7cf1d8c1d27122cfe80325201fdb84b",
+  "curation_sha256": "f2409418addcb0b517d92e57b3dc9d7de727ee1630c9135408619c7c5c10d05a",
+  "search_or_model_evaluation": false,
+  "video_or_audio_alignment_verified": false,
+  "checks_passed": true
+}

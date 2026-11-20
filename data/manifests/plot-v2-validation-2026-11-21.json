@@ -1,0 +1,31 @@
+{
+  "snapshot": "plots-v2",
+  "validated_on": "2026-11-21",
+  "original_documents_preserved": 6521,
+  "active_documents": 6607,
+  "new_documents_checked": 87,
+  "quarantined_documents": 1,
+  "all_chunks_match_working_text": 9197,
+  "reviewed_source_replays": {
+    "cmu": 20,
+    "wikipedia-ru": 40,
+    "wikipedia-en": 20,
+    "tvmaze": 20
+  },
+  "episode_id_proofs_rechecked": 149,
+  "original_cases_accounted_for": 864,
+  "subtitle_v4_sha256": "ab1eb94880440654a1009b78d0c2e384e7cf1d8c1d27122cfe80325201fdb84b",
+  "subtitle_v4_unchanged": true,
+  "checks_passed": true,
+  "film_viewing_or_retrieval_evaluation": false,
+  "artifacts_sha256": {
+    "content-review.jsonl": "24cf616d58489e7adfeceb2c0c6851f866aa904f1681daf58d0bef38afa0afc4",
+    "coverage.jsonl": "eec6e51bfa850ca6e9bc81147d0a7743bf190613bba7f45980bd2599c602e42b",
+    "dispute-decisions.jsonl": "1872ead790a01a262a5bf289c47f8f79264654921bc986bd8d44bff1c761d595",
+    "episode-mappings.jsonl": "ba7cddc009df6682ed1d0b8d991d9f90cda728fb083ca537be5c68f54151c36f",
+    "plot-chunks.jsonl.gz": "bde64a480a272c129a0f4c57ec968e3af120f0e38c5b9e9e4892cd64935a60e4",
+    "plots.jsonl.gz": "4e1fe6186e9b25c4dcfc533ba5c2cbaa0c4178d378b3be4535b615df9027166a",
+    "quarantine.jsonl.gz": "968696c7342cb69d6f432e29976199cb9dc1f534ce819b65cb4c3dff70d9dd24",
+    "summary.json": "f152198c9eed4f7e08103c28d1fb71bc24f28b87c708658dba483c3f0f212393"
+  }
+}

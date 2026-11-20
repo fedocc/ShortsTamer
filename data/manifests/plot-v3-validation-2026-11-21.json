@@ -1,0 +1,29 @@
+{
+  "snapshot": "plots-v3",
+  "validated_on": "2026-11-21",
+  "checks_passed": true,
+  "unchanged_v2_active_records": 6607,
+  "new_records_replayed_from_sources": {
+    "tvmaze": 81,
+    "wikipedia-en": 73
+  },
+  "episode_mappings_rechecked": 152,
+  "followup_cases_accounted_for": 633,
+  "full_original_ledger_accounted_for": 864,
+  "all_working_text_chunks_verified": 9351,
+  "quarantine_and_content_reviews_unchanged": true,
+  "subtitle_v4_unchanged": true,
+  "subtitle_v4_sha256": "ab1eb94880440654a1009b78d0c2e384e7cf1d8c1d27122cfe80325201fdb84b",
+  "search_or_model_evaluation": false,
+  "artifacts_sha256": {
+    "content-review.jsonl": "24cf616d58489e7adfeceb2c0c6851f866aa904f1681daf58d0bef38afa0afc4",
+    "coverage.jsonl": "98d89f2141ca9f0039413498f45e1c54220f094b9184d4b332fbb868e6a1e287",
+    "dispute-decisions.jsonl": "22487fa2aa4ab6d505247b6db61933a6203ed7238b35aea4dc011204b5726623",
+    "episode-mappings.jsonl": "0e4820611e828154f0a423423919e953fc0c66220a42473935055937d681cd06",
+    "followup-decisions.jsonl": "cf70ae36caeaf3e5be706a85b5f34374b1219dc228f21743da0445d03ff4f23a",
+    "plot-chunks.jsonl.gz": "db797e451bba083c803830defb60acc983e2f9073f84b58e91bd866482339175",
+    "plots.jsonl.gz": "5a1377fb44cb3839631142fd1d4c09f5d66e90f1f7e9a65ebabf3901bc355833",
+    "quarantine.jsonl.gz": "968696c7342cb69d6f432e29976199cb9dc1f534ce819b65cb4c3dff70d9dd24",
+    "summary.json": "5d633d72e3d7407d3edc207ea5dbbe2fd3de9770c888a020854b947a0496ecab"
+  }
+}

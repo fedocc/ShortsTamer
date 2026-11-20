@@ -1,0 +1,822 @@
+{
+  "snapshot": "plots-v1",
+  "seed": "review-20261121",
+  "selection": "fixed source/scope quotas, unique media IDs, original text <=4000 characters; not representative of longer plots",
+  "count": 100,
+  "total_characters": 126913,
+  "max_characters": 3812,
+  "min_characters": 66,
+  "scope_counts": {
+    "movie": 50,
+    "episode": 35,
+    "series": 15
+  },
+  "source_counts": {
+    "cmu": 20,
+    "wikipedia-ru": 40,
+    "wikipedia-en": 20,
+    "tvmaze": 20
+  },
+  "sample": [
+    {
+      "review_id": "R001",
+      "document_id": "cmu:4094415:tt0087635:33f2e02dc59e",
+      "media_id": "tt0087635",
+      "source": "cmu",
+      "text_sha256": "33f2e02dc59e64a51aa84cd6650d77cf97a5e00aed0be1e1624cc418dccf696a",
+      "characters": 538
+    },
+    {
+      "review_id": "R002",
+      "document_id": "cmu:7397742:tt0291753:adceaf539b7f",
+      "media_id": "tt0291753",
+      "source": "cmu",
+      "text_sha256": "adceaf539b7f0f189565d601b216a74700288a41a379f44540fea2800a5bca37",
+      "characters": 728
+    },
+    {
+      "review_id": "R003",
+      "document_id": "cmu:7291111:tt0084854:1656c61577e1",
+      "media_id": "tt0084854",
+      "source": "cmu",
+      "text_sha256": "1656c61577e1f4a9ce4f5423f2023f19e2ebdcc4d6c6a7895012a4de02ac73ea",
+      "characters": 211
+    },
+    {
+      "review_id": "R004",
+      "document_id": "cmu:36389655:tt0045617:fa4b7922347b",
+      "media_id": "tt0045617",
+      "source": "cmu",
+      "text_sha256": "fa4b7922347b6b34fe107300a3f427f03d8b0f3e52260c4703c90f6003b456b3",
+      "characters": 599
+    },
+    {
+      "review_id": "R005",
+      "document_id": "cmu:13384529:tt1059925:434234cd822d",
+      "media_id": "tt1059925",
+      "source": "cmu",
+      "text_sha256": "434234cd822d524543d3673cf841d5dfd5ab7513b6226852d2572d01c51905a5",
+      "characters": 3467
+    },
+    {
+      "review_id": "R006",
+      "document_id": "cmu:1749093:tt0120855:0c550bcdc21b",
+      "media_id": "tt0120855",
+      "source": "cmu",
+      "text_sha256": "0c550bcdc21be3a89edf78b34f6d0688c6f67449519de44153625e23c210bcac",
+      "characters": 3709
+    },
+    {
+      "review_id": "R007",
+      "document_id": "cmu:76325:tt0047443:d64db3231d17",
+      "media_id": "tt0047443",
+      "source": "cmu",
+      "text_sha256": "d64db3231d174ad1d1b4277ac9de4ecb8db1883862c7fa0020d91d2c27765446",
+      "characters": 1121
+    },
+    {
+      "review_id": "R008",
+      "document_id": "cmu:57585:tt0034583:d9d1b7f2bffb",
+      "media_id": "tt0034583",
+      "source": "cmu",
+      "text_sha256": "d9d1b7f2bffb38320059504e8493ff503e16a97ea4e3dcaf1b37219ae24bb5fc",
+      "characters": 1798
+    },
+    {
+      "review_id": "R009",
+      "document_id": "cmu:33594947:tt1790886:73b3499fb8be",
+      "media_id": "tt1790886",
+      "source": "cmu",
+      "text_sha256": "73b3499fb8be263e6073c168374170526f8c5d403994d75c899eb999821567be",
+      "characters": 3812
+    },
+    {
+      "review_id": "R010",
+      "document_id": "cmu:2318141:tt0042771:75319a3389a0",
+      "media_id": "tt0042771",
+      "source": "cmu",
+      "text_sha256": "75319a3389a019f8e9e628733772459cc76ea93eba660e27cd5b6685d1eddf81",
+      "characters": 1655
+    },
+    {
+      "review_id": "R011",
+      "document_id": "cmu:19296306:tt0034922:19608659663b",
+      "media_id": "tt0034922",
+      "source": "cmu",
+      "text_sha256": "19608659663be5402a905de6da70bd06f35d701d523916ad63e13b96bbb72dd3",
+      "characters": 1202
+    },
+    {
+      "review_id": "R012",
+      "document_id": "cmu:1644429:tt0060675:66c27cdb456c",
+      "media_id": "tt0060675",
+      "source": "cmu",
+      "text_sha256": "66c27cdb456cba8b6ce77132adb1c2d6fa6fab5e94e14821352e04a331f532f7",
+      "characters": 567
+    },
+    {
+      "review_id": "R013",
+      "document_id": "cmu:441926:tt0058461:8c043a909b35",
+      "media_id": "tt0058461",
+      "source": "cmu",
+      "text_sha256": "8c043a909b35f727f07030f35e13dee1aa710af6b2f347f94d4c005f7994012f",
+      "characters": 3404
+    },
+    {
+      "review_id": "R014",
+      "document_id": "cmu:1794176:tt0214529:7393634166aa",
+      "media_id": "tt0214529",
+      "source": "cmu",
+      "text_sha256": "7393634166aad59f9a0e5bc2050688ac224b47e726923ba2625f8e02c7bc66af",
+      "characters": 1051
+    },
+    {
+      "review_id": "R015",
+      "document_id": "cmu:30000:tt0075314:a6f8e4d9a3eb",
+      "media_id": "tt0075314",
+      "source": "cmu",
+      "text_sha256": "a6f8e4d9a3eb9c442f7ea40cc4d065a178c0f27693d201ddef2c716d5a8ba851",
+      "characters": 3178
+    },
+    {
+      "review_id": "R016",
+      "document_id": "cmu:10738117:tt0047469:09dd7ee89851",
+      "media_id": "tt0047469",
+      "source": "cmu",
+      "text_sha256": "09dd7ee8985165b204c8f5ec3beccf85ecd6be6998877378a41d062d177f03d0",
+      "characters": 3159
+    },
+    {
+      "review_id": "R017",
+      "document_id": "cmu:3645663:tt0055320:bc4b35152b7b",
+      "media_id": "tt0055320",
+      "source": "cmu",
+      "text_sha256": "bc4b35152b7bcf6e4dc8196cde3f95b56ba842d5af2c82ac5a12e5814b1a48ca",
+      "characters": 1766
+    },
+    {
+      "review_id": "R018",
+      "document_id": "cmu:5375637:tt0471945:8f3ad70b1ed9",
+      "media_id": "tt0471945",
+      "source": "cmu",
+      "text_sha256": "8f3ad70b1ed936bc7e1a904d3e1ad26a38a39046072359a3bc03c813720ca613",
+      "characters": 324
+    },
+    {
+      "review_id": "R019",
+      "document_id": "cmu:99031:tt0064115:f61068cfbb30",
+      "media_id": "tt0064115",
+      "source": "cmu",
+      "text_sha256": "f61068cfbb30464a1b0b36792db401bcc9dbb64bc6f38c42806502b134c8a293",
+      "characters": 3396
+    },
+    {
+      "review_id": "R020",
+      "document_id": "cmu:34056177:tt0065651:914845f259d5",
+      "media_id": "tt0065651",
+      "source": "cmu",
+      "text_sha256": "914845f259d581d5bcd1512545dfbc324c14d73fd8deaaa39c6cec5d1471b69a",
+      "characters": 529
+    },
+    {
+      "review_id": "R021",
+      "document_id": "wikipedia-ru:2872186:155525499:Сюжет:tt0132245:2be5abb04c1b",
+      "media_id": "tt0132245",
+      "source": "wikipedia-ru",
+      "text_sha256": "2be5abb04c1b076e5740a3b189c071ed6c10f2a45d5a27ad5d3cf861a4136363",
+      "characters": 1261
+    },
+    {
+      "review_id": "R022",
+      "document_id": "wikipedia-ru:894217:153813426:Сюжет:tt0135005:a69347472728",
+      "media_id": "tt0135005",
+      "source": "wikipedia-ru",
+      "text_sha256": "a69347472728c1dbfaeab058c6bd9345ec67e49dfb3d1297c37b61380ade7930",
+      "characters": 3050
+    },
+    {
+      "review_id": "R023",
+      "document_id": "wikipedia-ru:168619:154700144:Сюжет:tt0168083:c488471b56a2",
+      "media_id": "tt0168083",
+      "source": "wikipedia-ru",
+      "text_sha256": "c488471b56a238a0755adc77663001fcd04fc86206647ed74c2705dbab77ebda",
+      "characters": 588
+    },
+    {
+      "review_id": "R024",
+      "document_id": "wikipedia-ru:9125673:154768932:Сюжет:tt12263384:6e611343bd1f",
+      "media_id": "tt12263384",
+      "source": "wikipedia-ru",
+      "text_sha256": "6e611343bd1fca8b6c2a010d3c3ddb7f823eecb5ba88be931f7639cd478c943a",
+      "characters": 3438
+    },
+    {
+      "review_id": "R025",
+      "document_id": "wikipedia-ru:6342183:155733549:Сюжет:tt0087742:06381091da27",
+      "media_id": "tt0087742",
+      "source": "wikipedia-ru",
+      "text_sha256": "06381091da27589dd2a5a2ae04944308743395f8505f3bab064b52afee0ae0a0",
+      "characters": 1813
+    },
+    {
+      "review_id": "R026",
+      "document_id": "wikipedia-ru:5930023:149107101:Сюжет:tt0245171:90000300eddd",
+      "media_id": "tt0245171",
+      "source": "wikipedia-ru",
+      "text_sha256": "90000300eddd350a0239bd726c12dad0f3eddafd78a3355b0e1e4f6eadea7408",
+      "characters": 892
+    },
+    {
+      "review_id": "R027",
+      "document_id": "wikipedia-ru:8727278:152411621:Сюжет:tt13287846:9d3efda2a49d",
+      "media_id": "tt13287846",
+      "source": "wikipedia-ru",
+      "text_sha256": "9d3efda2a49d7174c97345ddff229ad0b735ac8204bdf936bea35fa670fedc9f",
+      "characters": 2447
+    },
+    {
+      "review_id": "R028",
+      "document_id": "wikipedia-ru:4839439:150325413:Сюжет:tt2658200:2e4988b0245e",
+      "media_id": "tt2658200",
+      "source": "wikipedia-ru",
+      "text_sha256": "2e4988b0245eb161e8565bb65696b50d32fa6c39f7163fd8e4a8ceb45b0260cd",
+      "characters": 1937
+    },
+    {
+      "review_id": "R029",
+      "document_id": "wikipedia-ru:1627732:145192677:Сюжет:tt0042235:c29376547d19",
+      "media_id": "tt0042235",
+      "source": "wikipedia-ru",
+      "text_sha256": "c29376547d19375e39eb786691f0b2d8226a6ca86979ade7bc240595c187dbb9",
+      "characters": 258
+    },
+    {
+      "review_id": "R030",
+      "document_id": "wikipedia-ru:733399:152523942:Сюжет:tt0057831:a253df93bba1",
+      "media_id": "tt0057831",
+      "source": "wikipedia-ru",
+      "text_sha256": "a253df93bba158d96b4eaea6d39e37ea95c02ff4ae28f23605b3d099718d6883",
+      "characters": 490
+    },
+    {
+      "review_id": "R031",
+      "document_id": "wikipedia-ru:114703:149106949:Сюжет:tt0063452:7fd84c5367f2",
+      "media_id": "tt0063452",
+      "source": "wikipedia-ru",
+      "text_sha256": "7fd84c5367f296ce24f178134bad15ae0f2b6312fd9b1b658d688241f7c47c14",
+      "characters": 386
+    },
+    {
+      "review_id": "R032",
+      "document_id": "wikipedia-ru:238956:154693230:Сюжет:tt0086993:26dcc617a74f",
+      "media_id": "tt0086993",
+      "source": "wikipedia-ru",
+      "text_sha256": "26dcc617a74f76034933e6566e29589bdff8cd61a480b00f1122845b31140886",
+      "characters": 2536
+    },
+    {
+      "review_id": "R033",
+      "document_id": "wikipedia-ru:8091933:156068710:Сюжет:tt8613070:f2f867ec71d3",
+      "media_id": "tt8613070",
+      "source": "wikipedia-ru",
+      "text_sha256": "f2f867ec71d30778bb02457b75400214072e48e286cf615cbdcf9220bb4b5772",
+      "characters": 806
+    },
+    {
+      "review_id": "R034",
+      "document_id": "wikipedia-ru:763336:148052917:Сюжет:tt0061493:c1928b2020ce",
+      "media_id": "tt0061493",
+      "source": "wikipedia-ru",
+      "text_sha256": "c1928b2020ce82e205289b9a9cee8dce6c014e9721d5f1f3d7298fd25784ac6b",
+      "characters": 666
+    },
+    {
+      "review_id": "R035",
+      "document_id": "wikipedia-ru:10134772:151222732:Сюжет:tt0316454:21fa6823a749",
+      "media_id": "tt0316454",
+      "source": "wikipedia-ru",
+      "text_sha256": "21fa6823a7496e7cd8e5a4b63f16725ca8ec353035a1155edcc5a61455eb53ee",
+      "characters": 1596
+    },
+    {
+      "review_id": "R036",
+      "document_id": "wikipedia-ru:10741503:153103130:Сюжет:tt0266637:cc883100c22c",
+      "media_id": "tt0266637",
+      "source": "wikipedia-ru",
+      "text_sha256": "cc883100c22cc0993c381fe0fa5b155556ab93da37c667be9209aee083d9fee7",
+      "characters": 306
+    },
+    {
+      "review_id": "R037",
+      "document_id": "wikipedia-ru:4882582:150325454:Сюжет:tt0146357:e3f5822ad9e5",
+      "media_id": "tt0146357",
+      "source": "wikipedia-ru",
+      "text_sha256": "e3f5822ad9e54e8dd183c15fac7c287dcd34478bce2623205267c407f75b1c65",
+      "characters": 1760
+    },
+    {
+      "review_id": "R038",
+      "document_id": "wikipedia-ru:166280:156213105:Сюжет:tt0307295:b4259f6f562f",
+      "media_id": "tt0307295",
+      "source": "wikipedia-ru",
+      "text_sha256": "b4259f6f562fd5bc6979d0f0ba1928bf10f58be10cbab8341250dd322e267410",
+      "characters": 475
+    },
+    {
+      "review_id": "R039",
+      "document_id": "wikipedia-ru:1580383:152758508:Сюжет:tt0071622:c0af6cce89b4",
+      "media_id": "tt0071622",
+      "source": "wikipedia-ru",
+      "text_sha256": "c0af6cce89b4ec5df28f53445e079ab1af327b1220b0c23f3d1f0c8617f346dd",
+      "characters": 366
+    },
+    {
+      "review_id": "R040",
+      "document_id": "wikipedia-ru:9792880:154704514:Сюжет:tt0047495:f92bff265bfd",
+      "media_id": "tt0047495",
+      "source": "wikipedia-ru",
+      "text_sha256": "f92bff265bfd0eeeec28cfe115e550c351f6ce5fbbf654e710f3605970fac98a",
+      "characters": 534
+    },
+    {
+      "review_id": "R041",
+      "document_id": "wikipedia-ru:979944:150092471:Сюжет:tt0584431:07cd36a8feca",
+      "media_id": "tt0584431",
+      "source": "wikipedia-ru",
+      "text_sha256": "07cd36a8feca80150f20cb932afa7d055efcc26dedd94d70a1770e3907d6ffb0",
+      "characters": 2497
+    },
+    {
+      "review_id": "R042",
+      "document_id": "wikipedia-ru:8915121:152011879:Сюжет:tt7446798:b47c395cad06",
+      "media_id": "tt7446798",
+      "source": "wikipedia-ru",
+      "text_sha256": "b47c395cad06f831a10a0eb47a51571c6fec17cbff990bd4c718bbd4e22618bc",
+      "characters": 2206
+    },
+    {
+      "review_id": "R043",
+      "document_id": "wikipedia-ru:4233268:146515055:Сюжет:tt2388409:ff19679196da",
+      "media_id": "tt2388409",
+      "source": "wikipedia-ru",
+      "text_sha256": "ff19679196da338d45210f587cdb00a44a9335c8d6b4aab1f03f13ff9513cb99",
+      "characters": 3044
+    },
+    {
+      "review_id": "R044",
+      "document_id": "wikipedia-ru:9895516:151892263:Сюжет:tt11609040:ab6c44c10ba5",
+      "media_id": "tt11609040",
+      "source": "wikipedia-ru",
+      "text_sha256": "ab6c44c10ba5107ac0086929a317a2b2d605837254623385c065f0dbb34e59af",
+      "characters": 1498
+    },
+    {
+      "review_id": "R045",
+      "document_id": "wikipedia-ru:9860832:146031710:Сюжет:tt11198340:96bcbd23be5b",
+      "media_id": "tt11198340",
+      "source": "wikipedia-ru",
+      "text_sha256": "96bcbd23be5b72c3b59c9774e7d3dc918d3fd244b7dcedad50cdeb94f8219675",
+      "characters": 1299
+    },
+    {
+      "review_id": "R046",
+      "document_id": "wikipedia-ru:348773:151384211:Содержание:tt0756882:1f230894e54a",
+      "media_id": "tt0756882",
+      "source": "wikipedia-ru",
+      "text_sha256": "1f230894e54a668e7353bc917360cdb31b4751dedf31fbda5e2448e97b1727f6",
+      "characters": 800
+    },
+    {
+      "review_id": "R047",
+      "document_id": "wikipedia-ru:8911239:153597369:Сюжет:tt4832274:ac611353019c",
+      "media_id": "tt4832274",
+      "source": "wikipedia-ru",
+      "text_sha256": "ac611353019cc5c1398be1df8be39772109443aa043ba036dea098213694d295",
+      "characters": 1071
+    },
+    {
+      "review_id": "R048",
+      "document_id": "wikipedia-ru:8910118:152011791:Сюжет:tt4832266:1559ab9f6a81",
+      "media_id": "tt4832266",
+      "source": "wikipedia-ru",
+      "text_sha256": "1559ab9f6a812d14c659abcdcfff1011b3513c26745eda7d2adfe073a093bed6",
+      "characters": 1246
+    },
+    {
+      "review_id": "R049",
+      "document_id": "wikipedia-ru:8910267:153597392:Сюжет:tt4832268:3ed4ecf0a313",
+      "media_id": "tt4832268",
+      "source": "wikipedia-ru",
+      "text_sha256": "3ed4ecf0a3139b27ef935f8252cb75c53db973534f24aa02d7f47c4489442380",
+      "characters": 2742
+    },
+    {
+      "review_id": "R050",
+      "document_id": "wikipedia-ru:8915322:152011887:Сюжет:tt10655678:aae5add0ec75",
+      "media_id": "tt10655678",
+      "source": "wikipedia-ru",
+      "text_sha256": "aae5add0ec759323aa52de5d267820d36db8195cd51a4a847dffb52ccd60c41d",
+      "characters": 2542
+    },
+    {
+      "review_id": "R051",
+      "document_id": "wikipedia-ru:6315740:155848884:Сюжет:tt2916308:f00023892c1c",
+      "media_id": "tt2916308",
+      "source": "wikipedia-ru",
+      "text_sha256": "f00023892c1cd4d1a4a7e7414b5d3e13e13b95c85e32942eef5331a5e36e6291",
+      "characters": 2842
+    },
+    {
+      "review_id": "R052",
+      "document_id": "wikipedia-ru:7412294:146715959:Сюжет:tt0583585:d9cfed1d3f86",
+      "media_id": "tt0583585",
+      "source": "wikipedia-ru",
+      "text_sha256": "d9cfed1d3f8634f4857ebcc655846be33398b818e2d9a330b6c8584af319996e",
+      "characters": 2243
+    },
+    {
+      "review_id": "R053",
+      "document_id": "wikipedia-ru:9121365:155895027:Сюжет:tt2353305:83f7ba548e6b",
+      "media_id": "tt2353305",
+      "source": "wikipedia-ru",
+      "text_sha256": "83f7ba548e6b64275a2c48549a6d22a54a08477ce1102655ec6a11785c904a3f",
+      "characters": 2494
+    },
+    {
+      "review_id": "R054",
+      "document_id": "wikipedia-ru:9291220:148190363:Сюжет:tt2104515:45dc8477a695",
+      "media_id": "tt2104515",
+      "source": "wikipedia-ru",
+      "text_sha256": "45dc8477a69543327ca1e6f91f92805365705cb475161df162ad7b554fcf08d6",
+      "characters": 3170
+    },
+    {
+      "review_id": "R055",
+      "document_id": "wikipedia-ru:11184825:154585626:Сюжет:tt2301467:48e9a62f7e83",
+      "media_id": "tt2301467",
+      "source": "wikipedia-ru",
+      "text_sha256": "48e9a62f7e834a3760ed25c685194a671b8718a5d85cef73869b8252d2d65c8d",
+      "characters": 2618
+    },
+    {
+      "review_id": "R056",
+      "document_id": "wikipedia-ru:1765102:151799550:Сюжет:tt0264314:e33971c61b47",
+      "media_id": "tt0264314",
+      "source": "wikipedia-ru",
+      "text_sha256": "e33971c61b47475ebeda77e037191b6a6d35c8d991e06bcaa59ea5abefdccdc3",
+      "characters": 398
+    },
+    {
+      "review_id": "R057",
+      "document_id": "wikipedia-ru:4734842:146553689:Сюжет:tt1587694:283a4338799b",
+      "media_id": "tt1587694",
+      "source": "wikipedia-ru",
+      "text_sha256": "283a4338799b2e50912208623fd7f4e2a94ba0aab16e01ff1c43f74ea3984842",
+      "characters": 157
+    },
+    {
+      "review_id": "R058",
+      "document_id": "wikipedia-ru:4753628:149960100:Сюжет:tt2296682:9086f1f6ecda",
+      "media_id": "tt2296682",
+      "source": "wikipedia-ru",
+      "text_sha256": "9086f1f6ecdafabfdd891294bb119e1df6782b2e7aaff2bfa6a3dd7ada2ed1e4",
+      "characters": 353
+    },
+    {
+      "review_id": "R059",
+      "document_id": "wikipedia-ru:8899764:155097476:Сюжет:tt14664414:b748a063da28",
+      "media_id": "tt14664414",
+      "source": "wikipedia-ru",
+      "text_sha256": "b748a063da2894c6af496f4f5b0545de48da15623d997645fb2adb53d919f7b9",
+      "characters": 1048
+    },
+    {
+      "review_id": "R060",
+      "document_id": "wikipedia-ru:5004790:155407075:Сюжет:tt2568204:26c9d4d213dd",
+      "media_id": "tt2568204",
+      "source": "wikipedia-ru",
+      "text_sha256": "26c9d4d213dd49f3b0599a06503df871babbad34aed14f634c4b08574ccfa234",
+      "characters": 208
+    },
+    {
+      "review_id": "R061",
+      "document_id": "wikipedia-en:20519273:1341640207:Plot:tt0087984:387b13152901",
+      "media_id": "tt0087984",
+      "source": "wikipedia-en",
+      "text_sha256": "387b13152901311a989bb9e0f9d8d50fbc75f71afc52b1bf6c6960150ddc6c39",
+      "characters": 1504
+    },
+    {
+      "review_id": "R062",
+      "document_id": "wikipedia-en:11026396:1373017901:Plot:tt0042200:c53464102d9a",
+      "media_id": "tt0042200",
+      "source": "wikipedia-en",
+      "text_sha256": "c53464102d9a10657125c9b93f65850d4e5d5268df5a21a5d183f903138ecba3",
+      "characters": 1976
+    },
+    {
+      "review_id": "R063",
+      "document_id": "wikipedia-en:12193865:1287393454:Plot:tt0133168:2d37f35b9f5f",
+      "media_id": "tt0133168",
+      "source": "wikipedia-en",
+      "text_sha256": "2d37f35b9f5fc1661d2a5e230baae5da98d0953f0c0e94006adb155c3927f5cc",
+      "characters": 957
+    },
+    {
+      "review_id": "R064",
+      "document_id": "wikipedia-en:57008354:1356986394:Plot:tt2164756:72b3c3867d42",
+      "media_id": "tt2164756",
+      "source": "wikipedia-en",
+      "text_sha256": "72b3c3867d42526a056078332f90230f89510ae3b82bd01b6ec4c0e64899b55b",
+      "characters": 189
+    },
+    {
+      "review_id": "R065",
+      "document_id": "wikipedia-en:2226673:1304578018:Plot:tt0064616:03cf736bb76f",
+      "media_id": "tt0064616",
+      "source": "wikipedia-en",
+      "text_sha256": "03cf736bb76fba79d46825bfe5f4b420ac17b8080a3070b2ff651178987fdee4",
+      "characters": 1214
+    },
+    {
+      "review_id": "R066",
+      "document_id": "wikipedia-en:25135132:1356502854:Plot:tt1514837:a67c75809109",
+      "media_id": "tt1514837",
+      "source": "wikipedia-en",
+      "text_sha256": "a67c75809109cc3bb6b448883e050a63988960e094ca563a2c111635e94668b8",
+      "characters": 1077
+    },
+    {
+      "review_id": "R067",
+      "document_id": "wikipedia-en:51018198:1364464574:Plot:tt4979860:47951fb6cac3",
+      "media_id": "tt4979860",
+      "source": "wikipedia-en",
+      "text_sha256": "47951fb6cac3b2ea2a2415a5100788acec86a145fa6c307313dced8fbb317adb",
+      "characters": 460
+    },
+    {
+      "review_id": "R068",
+      "document_id": "wikipedia-en:63460571:1382692547:Plot:tt11777040:005a47a049c5",
+      "media_id": "tt11777040",
+      "source": "wikipedia-en",
+      "text_sha256": "005a47a049c57ba02c3976d1252926dd2ba6a97e4f4de88fa0948fae8fe3e4e9",
+      "characters": 3076
+    },
+    {
+      "review_id": "R069",
+      "document_id": "wikipedia-en:50962417:1367564660:Plot:tt0235960:fc1350f200e6",
+      "media_id": "tt0235960",
+      "source": "wikipedia-en",
+      "text_sha256": "fc1350f200e69fc66d4e9cf6a46861f4cb5c46b728e992699731d604d4bf7ef4",
+      "characters": 154
+    },
+    {
+      "review_id": "R070",
+      "document_id": "wikipedia-en:50370040:1379035795:Plot:tt4720674:a08881571630",
+      "media_id": "tt4720674",
+      "source": "wikipedia-en",
+      "text_sha256": "a088815716305785d8782856400f711aa57bea9399cc8449ad08fff67a1a7f34",
+      "characters": 688
+    },
+    {
+      "review_id": "R071",
+      "document_id": "wikipedia-en:58346411:1360937991:Plot:tt7074032:172edaf40544",
+      "media_id": "tt7074032",
+      "source": "wikipedia-en",
+      "text_sha256": "172edaf4054457b46d574760d81217756d4cd391775f5c162464269aadc41789",
+      "characters": 2306
+    },
+    {
+      "review_id": "R072",
+      "document_id": "wikipedia-en:37398406:1384192389:Plot:tt2393286:726193f698bb",
+      "media_id": "tt2393286",
+      "source": "wikipedia-en",
+      "text_sha256": "726193f698bbe62dd1a18b5864389f25b399b12003d6d726b732b556223698d5",
+      "characters": 2752
+    },
+    {
+      "review_id": "R073",
+      "document_id": "wikipedia-en:29001553:1360936554:Plot:tt1726379:94c17d22cf84",
+      "media_id": "tt1726379",
+      "source": "wikipedia-en",
+      "text_sha256": "94c17d22cf848d027991046a07936c8ef26d7193c6077a452c9727a51fe85765",
+      "characters": 2399
+    },
+    {
+      "review_id": "R074",
+      "document_id": "wikipedia-en:75684113:1360925822:Plot:tt5521840:3dbd61097f4d",
+      "media_id": "tt5521840",
+      "source": "wikipedia-en",
+      "text_sha256": "3dbd61097f4d099f63c350c727b1cd72fd5cae44541981cea0e22c7bcc736d44",
+      "characters": 2619
+    },
+    {
+      "review_id": "R075",
+      "document_id": "wikipedia-en:25693531:1382430501:Synopsis:tt1564719:8b04f3f8ece5",
+      "media_id": "tt1564719",
+      "source": "wikipedia-en",
+      "text_sha256": "8b04f3f8ece5733ccb7220ebd0135a9ede2590ab1c55a0a73ba56f3a6e6d92f5",
+      "characters": 1072
+    },
+    {
+      "review_id": "R076",
+      "document_id": "wikipedia-en:48470649:1357142735:Plot:tt4354042:20367a306441",
+      "media_id": "tt4354042",
+      "source": "wikipedia-en",
+      "text_sha256": "20367a306441f53a699be45d12b76a37dfc95ee2b84fff1925ed191b21663bb7",
+      "characters": 876
+    },
+    {
+      "review_id": "R077",
+      "document_id": "wikipedia-en:36000439:1379277660:Plot:tt2191746:3285d9081a03",
+      "media_id": "tt2191746",
+      "source": "wikipedia-en",
+      "text_sha256": "3285d9081a0380f492f2109dbe0b433fe89a7bb3bbe00dcb46269b3275e194e1",
+      "characters": 622
+    },
+    {
+      "review_id": "R078",
+      "document_id": "wikipedia-en:62411961:1368469528:Synopsis:tt8403570:a901a868f08f",
+      "media_id": "tt8403570",
+      "source": "wikipedia-en",
+      "text_sha256": "a901a868f08fc681e25572d9e877838b0d3e054330257e1023139fdf3a1b96ea",
+      "characters": 488
+    },
+    {
+      "review_id": "R079",
+      "document_id": "wikipedia-en:41788326:1383778691:Plot Summary:tt3580170:4092a3a2cb64",
+      "media_id": "tt3580170",
+      "source": "wikipedia-en",
+      "text_sha256": "4092a3a2cb6476efba0e95752dd19ea7c0867fc2663c0650286f0544625ba763",
+      "characters": 672
+    },
+    {
+      "review_id": "R080",
+      "document_id": "wikipedia-en:42038346:1368644622:Plot:tt2561882:be17cd1ad0a6",
+      "media_id": "tt2561882",
+      "source": "wikipedia-en",
+      "text_sha256": "be17cd1ad0a6c7cc1a7b0fc7c446e0df6dcfc952d797f36acb5bdd706225287f",
+      "characters": 285
+    },
+    {
+      "review_id": "R081",
+      "document_id": "tvmaze:episode:1671999:tt10360960:5742e578d504",
+      "media_id": "tt10360960",
+      "source": "tvmaze",
+      "text_sha256": "5742e578d5044bc1fa50d3ae004fea79ae67f903ac7c272a4b5f7e2994831f39",
+      "characters": 351
+    },
+    {
+      "review_id": "R082",
+      "document_id": "tvmaze:episode:47823:tt2476014:dec83d859a49",
+      "media_id": "tt2476014",
+      "source": "tvmaze",
+      "text_sha256": "dec83d859a49c8d75b821e8e83fc27abeeedea785a91c5865433656ea15b35b8",
+      "characters": 97
+    },
+    {
+      "review_id": "R083",
+      "document_id": "tvmaze:episode:3055:tt3303726:d6dc4b51323b",
+      "media_id": "tt3303726",
+      "source": "tvmaze",
+      "text_sha256": "d6dc4b51323bc2ea5e9a71eb2afcc41704f4bc903f1acc07f153130ab4cb6c17",
+      "characters": 206
+    },
+    {
+      "review_id": "R084",
+      "document_id": "tvmaze:episode:461479:tt5003998:84ae3d4f79e9",
+      "media_id": "tt5003998",
+      "source": "tvmaze",
+      "text_sha256": "84ae3d4f79e97c635a88658c9722990e5837d6fb968da26882b135681d47627c",
+      "characters": 191
+    },
+    {
+      "review_id": "R085",
+      "document_id": "tvmaze:episode:1250481:tt5654946:8293704f8edb",
+      "media_id": "tt5654946",
+      "source": "tvmaze",
+      "text_sha256": "8293704f8edbd20e3840d41816c76011366f5ef7870a67b91c12cd9e837f7f45",
+      "characters": 538
+    },
+    {
+      "review_id": "R086",
+      "document_id": "tvmaze:episode:1039332:tt6414316:00b5aef59ed4",
+      "media_id": "tt6414316",
+      "source": "tvmaze",
+      "text_sha256": "00b5aef59ed403081930bec5d83ba4348b92832660e124760f62b2513f04452f",
+      "characters": 245
+    },
+    {
+      "review_id": "R087",
+      "document_id": "tvmaze:episode:845408:tt4981106:86bb43d20e62",
+      "media_id": "tt4981106",
+      "source": "tvmaze",
+      "text_sha256": "86bb43d20e62829def4f8f8558d7599eb56df3d27f5487b54267fba89ed88c49",
+      "characters": 210
+    },
+    {
+      "review_id": "R088",
+      "document_id": "tvmaze:episode:47751:tt1544466:28e720f0fadb",
+      "media_id": "tt1544466",
+      "source": "tvmaze",
+      "text_sha256": "28e720f0fadb74cf348ac185fa33dfd41e0c1f2a9917523d3f9c6cad77f23228",
+      "characters": 150
+    },
+    {
+      "review_id": "R089",
+      "document_id": "tvmaze:episode:3065:tt3517894:7cfd4d3176f1",
+      "media_id": "tt3517894",
+      "source": "tvmaze",
+      "text_sha256": "7cfd4d3176f132e91290b7a70229206f5d67ee76eb6e736a397cf5dc84859b9e",
+      "characters": 155
+    },
+    {
+      "review_id": "R090",
+      "document_id": "tvmaze:episode:1940606:tt11695338:3ae0b0097511",
+      "media_id": "tt11695338",
+      "source": "tvmaze",
+      "text_sha256": "3ae0b00975113b5e5868873cb2fb006514336d61b9c7b3318d787a00e79cb729",
+      "characters": 76
+    },
+    {
+      "review_id": "R091",
+      "document_id": "tvmaze:episode:407482:tt4651018:7064164bd8ad",
+      "media_id": "tt4651018",
+      "source": "tvmaze",
+      "text_sha256": "7064164bd8ad40e5a4e13e57225d8239dfef82964947c08a618443f00f024afc",
+      "characters": 114
+    },
+    {
+      "review_id": "R092",
+      "document_id": "tvmaze:episode:2130823:tt14661142:92acf15244ec",
+      "media_id": "tt14661142",
+      "source": "tvmaze",
+      "text_sha256": "92acf15244ec9efbe31a75a5e25ea214b077a70e2c84bb9231042f551034fae2",
+      "characters": 143
+    },
+    {
+      "review_id": "R093",
+      "document_id": "tvmaze:episode:1037908:tt6273482:6b7371f8c4f0",
+      "media_id": "tt6273482",
+      "source": "tvmaze",
+      "text_sha256": "6b7371f8c4f0736aeee8596c894f42acf4945457fed330ff0f1c5c5a54cd8222",
+      "characters": 140
+    },
+    {
+      "review_id": "R094",
+      "document_id": "tvmaze:episode:10255:tt1603637:2f482be3b0ba",
+      "media_id": "tt1603637",
+      "source": "tvmaze",
+      "text_sha256": "2f482be3b0ba021207f574f445902336b25194a6ed4cf52011f48de27c902809",
+      "characters": 66
+    },
+    {
+      "review_id": "R095",
+      "document_id": "tvmaze:episode:153999:tt4559180:5e5c9e1914c5",
+      "media_id": "tt4559180",
+      "source": "tvmaze",
+      "text_sha256": "5e5c9e1914c5a78ddbbb31631becce6511de95df1483651503f7785b768b49f9",
+      "characters": 263
+    },
+    {
+      "review_id": "R096",
+      "document_id": "tvmaze:show:2362:tt1861225:6b662bf1063d",
+      "media_id": "tt1861225",
+      "source": "tvmaze",
+      "text_sha256": "6b662bf1063d0c04eba42df1463ebca53e5c6a4bd40cfe9999ae23eebda2ca27",
+      "characters": 708
+    },
+    {
+      "review_id": "R097",
+      "document_id": "tvmaze:show:2686:tt5011816:3cdbea82bc19",
+      "media_id": "tt5011816",
+      "source": "tvmaze",
+      "text_sha256": "3cdbea82bc19d7f974745eaa5db1df2dedf2df1f2c48300bd11cef251ab46d24",
+      "characters": 379
+    },
+    {
+      "review_id": "R098",
+      "document_id": "tvmaze:show:106:tt1489428:bccd40f98fff",
+      "media_id": "tt1489428",
+      "source": "tvmaze",
+      "text_sha256": "bccd40f98fffa3758af70eb6e475bde68e058fd6f90d41c6d1ebe1787ec5c25f",
+      "characters": 479
+    },
+    {
+      "review_id": "R099",
+      "document_id": "tvmaze:show:45165:tt10916128:e3a638aa9b90",
+      "media_id": "tt10916128",
+      "source": "tvmaze",
+      "text_sha256": "e3a638aa9b902f4f8835135fa1b82fb8574f69c1faef6c637ad86ea61bff9d6c",
+      "characters": 471
+    },
+    {
+      "review_id": "R100",
+      "document_id": "tvmaze:show:35236:tt8101850:78281cb7d120",
+      "media_id": "tt8101850",
+      "source": "tvmaze",
+      "text_sha256": "78281cb7d1202bc2bea2aa7cee832044b2c832e2fe039c78356273a92bbf7e4e",
+      "characters": 250
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "reviewer": "AI",
+  "reviewed_on": "2026-11-21",
+  "review_type": "episode_units_and_selected_subtitle_content",
+  "not_a_viewing_of_the_videos": true,
+  "inputs_sha256": {
+    "data/manifests/ru-diverse-corpus-selection-2026-11-19.jsonl": "59c4dc80ffc5e5534bd28c4da70b9e834310353635ffe992c87c75b23152247b",
+    "data/manifests/plot-followup-decisions-2026-11-21.jsonl": "cf70ae36caeaf3e5be706a85b5f34374b1219dc228f21743da0445d03ff4f23a",
+    "artifacts/plots-v3/plots.jsonl.gz": "5a1377fb44cb3839631142fd1d4c09f5d66e90f1f7e9a65ebabf3901bc355833",
+    "artifacts/plot-sources-2026-11-20/tvmaze-series.jsonl": "9e77ff576c37771b047500e89b6bb6024995211812b85be040fa512b96eb3dd0",
+    "artifacts/episode-units-2026-11-21/tvmaze-alternate-lists.json": "e730332ff0f54a1e8b2a054badff3d611c3ff82e8bd1002359a30e3e0f4a589e",
+    "artifacts/episode-units-2026-11-21/wikipedia-episodes.jsonl": "8e3fec94d733793ba9a73df5f72c3bf7e9c2eb2cb6c792afdd9f06abf7e31c46",
+    "artifacts/episode-units-2026-11-21/additional-wikipedia.jsonl": "13814512e23def4460a82b8fb52e6b93e051ce8a2c4065681cd819abfb253c8f",
+    "artifacts/episode-units-2026-11-21/reference-imdb-records.json": "20588d8e1133f106eb4192e48229dd150c1734bd026195206a5a3124095c3ee3",
+    "artifacts/episode-units-2026-11-21/primary-evidence.json": "ff11b43e98436837b8ad023650bdab7f48b7481298b2379793af84ea34f158ce"
+  },
+  "cases": [
+    {
+      "case_id": "20ded7c785f82c2e3b97",
+      "media_id": "tt0502724",
+      "title": "Episode I: The Baby Menace",
+      "series_imdb_id": "tt0115082",
+      "series_title": "3rd Rock from the Sun",
+      "catalog_numbers": [
+        5,
+        1
+      ],
+      "catalog_runtime_minutes": 22,
+      "catalog_unit_kind": "standalone_episode",
+      "selected_source_coverage": "full_episode",
+      "source_path": "OpenSubtitles/raw/ru/1999/502724_115082_5_1/1956904019.xml",
+      "subtitle_variant_id": "1956904019",
+      "sentence_count": 424,
+      "source_text_sha256": "8657de25ba681c76bef7fb336c414abc0ed66983fb472054341a5ce98797792d",
+      "v4_rows_sha256": "a0c26456ef37f8ff1465ba3a30c8c534d9c6a71f8830e80add404ebcdb7cdb19",
+      "component_ids": [
+        101521
+      ],
+      "components": [
+        {
+          "id": 101521,
+          "name": "Episode I: the Baby Menace (3)",
+          "season": 5,
+          "number": 1,
+          "airdate": "1999-09-21",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/101521/3rd-rock-from-the-sun-5x01-episode-i-the-baby-menace-3"
+        }
+      ],
+      "previous_candidate_ids": [
+        101521
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Скобка (3) отмечает третью серию сюжетной арки после двух выпусков предыдущего сезона. Это отдельный полный S05E01, не третья нарезка одной серии.",
+      "anchors": [
+        {
+          "ordinal": 57,
+          "text_sha256": "dac766d9ee61b80c612641c605ae367539da0b1f30c1f912d109da89f63ec43d"
+        },
+        {
+          "ordinal": 302,
+          "text_sha256": "8df9acbc61229529e9b48d47766bb50488f8f6ce653138b692b1b2c1b46214e9"
+        },
+        {
+          "ordinal": 412,
+          "text_sha256": "07704f1f839f03d6b80717c6cd076a357e4f960bc77ea69770df8de5101325a2"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "story_arc_position": 3
+    },
+    {
+      "case_id": "9c2dcd4527fb4d677f6a",
+      "media_id": "tt0837470",
+      "title": "Episode XLIII - The Aku Infection",
+      "series_imdb_id": "tt0278238",
+      "series_title": "Samurai Jack",
+      "catalog_numbers": [
+        4,
+        4
+      ],
+      "catalog_runtime_minutes": 23,
+      "catalog_unit_kind": "standalone_episode",
+      "selected_source_coverage": "full_episode",
+      "source_path": "OpenSubtitles/raw/ru/2003/837470_278238_4_4/1956435411.xml",
+      "subtitle_variant_id": "1956435411",
+      "sentence_count": 242,
+      "source_text_sha256": "895e1ca1db45ec66f5a38d0c2158fcaf13344893eac26a7b6344c46a8a1cf85e",
+      "v4_rows_sha256": "622e2255b81fa89ea73fc5d9f1f2908e4c1a4cd7740ca05aeebb184a3030d4af",
+      "component_ids": [
+        167415
+      ],
+      "components": [
+        {
+          "id": 167415,
+          "name": "The Aku Infection",
+          "season": 4,
+          "number": 4,
+          "airdate": "2003-08-23",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/167415/samurai-jack-4x04-the-aku-infection"
+        }
+      ],
+      "previous_candidate_ids": [
+        167417
+      ],
+      "rejected_previous_candidate_ids": [
+        167417
+      ],
+      "part_boundary_ms": null,
+      "note": "Полная серия об инфекции Аку. Прежний кандидат 167417 — Scotsman Saves Jack (1), другая история. Дата в таблице Wikipedia совпала с чужой серией TVmaze; совпадение даты отклонено.",
+      "anchors": [
+        {
+          "ordinal": 164,
+          "text_sha256": "cda8345c9f699e73f710c2835aac3db4b3f0f76e4543b11c5601db7585e9a84d"
+        },
+        {
+          "ordinal": 167,
+          "text_sha256": "ae4d5861d82b4160906ea9e0a225ac6d6cce8d8be48c79b04dd9169536b63ee5"
+        },
+        {
+          "ordinal": 173,
+          "text_sha256": "f999192cf247d1b49786421fe4976848f7b2e39bc4bf006836615c6580c85d22"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 2156758,
+        "revision_id": 1382299912,
+        "body_sha256": "bb0101403e5477c6ceeb62cd2bf729426a854cb024b195b67c24423f08d1bb66",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382299912"
+      },
+      "metadata_date_conflict": {
+        "tvmaze": "2003-08-23",
+        "wikipedia": "2003-11-05"
+      }
+    },
+    {
+      "case_id": "3dd1ccb6e3a12ffa68d3",
+      "media_id": "tt0837474",
+      "title": "Episode XLIV - The Princess and the Bounty Hunters",
+      "series_imdb_id": "tt0278238",
+      "series_title": "Samurai Jack",
+      "catalog_numbers": [
+        4,
+        5
+      ],
+      "catalog_runtime_minutes": 22,
+      "catalog_unit_kind": "standalone_episode",
+      "selected_source_coverage": "full_episode",
+      "source_path": "OpenSubtitles/raw/ru/2003/837474_278238_4_5/1956435412.xml",
+      "subtitle_variant_id": "1956435412",
+      "sentence_count": 248,
+      "source_text_sha256": "5b49a60ec21d5758c00b5c0a54f7607016ce8024b38e81415362e93b5385d6ea",
+      "v4_rows_sha256": "4f01435a1adb2f6c01ac319993d94488b2ed77f8683b0863094b18c8af150217",
+      "component_ids": [
+        167416
+      ],
+      "components": [
+        {
+          "id": 167416,
+          "name": "The Princess and the Bounty Hunters",
+          "season": 4,
+          "number": 5,
+          "airdate": "2003-08-23",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/167416/samurai-jack-4x05-the-princess-and-the-bounty-hunters"
+        }
+      ],
+      "previous_candidate_ids": [
+        167418
+      ],
+      "rejected_previous_candidate_ids": [
+        167418
+      ],
+      "part_boundary_ms": null,
+      "note": "Полная серия о принцессе Мире и охотниках за головами. Прежний кандидат 167418 — Scotsman Saves Jack (2), другая история; это не часть нужного выпуска.",
+      "anchors": [
+        {
+          "ordinal": 160,
+          "text_sha256": "d203de5136efbb261e31f15afcc1b87f935dd169e4afbfcb44707e0a337e4deb"
+        },
+        {
+          "ordinal": 161,
+          "text_sha256": "f5b360af16781d8fb20b05872b35c208ba7947f37806f249cbc992421b1e1c67"
+        },
+        {
+          "ordinal": 173,
+          "text_sha256": "8dd3cb1e688a6d0eb4af5c9e47da53b70943047469aa7501b7d1851362674af3"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 2156758,
+        "revision_id": 1382299912,
+        "body_sha256": "bb0101403e5477c6ceeb62cd2bf729426a854cb024b195b67c24423f08d1bb66",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382299912"
+      },
+      "metadata_date_conflict": {
+        "tvmaze": "2003-08-23",
+        "wikipedia": "2003-11-12"
+      }
+    },
+    {
+      "case_id": "02a42671996272ed596e",
+      "media_id": "tt0908674",
+      "title": "A Benihana Christmas",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        3,
+        10
+      ],
+      "catalog_runtime_minutes": 42,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2006/908674_386676_3_10/1953543540.xml",
+      "subtitle_variant_id": "1953543540",
+      "sentence_count": 869,
+      "source_text_sha256": "528c1932234cd80ccb3d9b9d67201bbe8147d51eec299389a136c9e18a6609a9",
+      "v4_rows_sha256": "f7a7f77eb97cb789d40b49e2886a91eee6f36a0edba798ea31e203eb841a694f",
+      "component_ids": [
+        47677,
+        47678
+      ],
+      "components": [
+        {
+          "id": 47677,
+          "name": "A Benihana Christmas (1)",
+          "season": 3,
+          "number": 10,
+          "airdate": "2006-12-14",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47677/the-office-3x10-a-benihana-christmas-1"
+        },
+        {
+          "id": 47678,
+          "name": "A Benihana Christmas (2)",
+          "season": 3,
+          "number": 11,
+          "airdate": "2006-12-14",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47678/the-office-3x11-a-benihana-christmas-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47677
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Полный длинный выпуск: начало рождественской истории и финальный розыгрыш Дуайта с ЦРУ. Две записи TVmaze — части одного выпуска.",
+      "anchors": [
+        {
+          "ordinal": 0,
+          "text_sha256": "7ee387c7b7166676081697a04195c652c08d46b7d7075ac06c3e08d30557fd76"
+        },
+        {
+          "ordinal": 858,
+          "text_sha256": "77d2e3a9d56497582e5fb98bc98099470b511b529a7f5f6fcf793fbc1c52ca36"
+        },
+        {
+          "ordinal": 868,
+          "text_sha256": "22b0063996949c5ba2b414bde00ffdaa13c39d261e271a2276ce2614a8991027"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 8079104,
+        "revision_id": 1372655667,
+        "body_sha256": "d01d2db24c22fe7b4f27015d555d5449bf7f31e2fdd66ead44a712a81d8a3656",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1372655667"
+      }
+    },
+    {
+      "case_id": "b826ff9cfab4de241ae4",
+      "media_id": "tt1031470",
+      "title": "Launch Party",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        4,
+        3
+      ],
+      "catalog_runtime_minutes": 42,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2007/1031470_386676_4_3/1954217118.xml",
+      "subtitle_variant_id": "1954217118",
+      "sentence_count": 900,
+      "source_text_sha256": "be0c683405718c242cc7d9cce2a23ccb72c81cd2ea2d4a24d50ea7cd286b9552",
+      "v4_rows_sha256": "17b9d5ade3b4ba499ed641ae4066e5392d9063cacc127f36ae79c6a8eb7f9b87",
+      "component_ids": [
+        47697,
+        47698
+      ],
+      "components": [
+        {
+          "id": 47697,
+          "name": "Launch Party (1)",
+          "season": 4,
+          "number": 5,
+          "airdate": "2007-10-11",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47697/the-office-4x05-launch-party-1"
+        },
+        {
+          "id": 47698,
+          "name": "Launch Party (2)",
+          "season": 4,
+          "number": 6,
+          "airdate": "2007-10-11",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47698/the-office-4x06-launch-party-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47697
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Полный длинный Launch Party: подготовка запуска и поздняя поездка/возвращение Майкла и Дуайта. Источник TVmaze разбит на две части.",
+      "anchors": [
+        {
+          "ordinal": 0,
+          "text_sha256": "308332bf3810363064e0996e7cc5af806828c54f2d7c2a14a45da5658b49abd6"
+        },
+        {
+          "ordinal": 898,
+          "text_sha256": "5840164a8c10a124a3cf788199b69c22bae22e405e1c7fd2026fec6a8e903a18"
+        },
+        {
+          "ordinal": 899,
+          "text_sha256": "09bd27694c937c613e8c3c52c71e3563a518a0c3cca986aefc7b0dbf4ce1a3d9"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 13280513,
+        "revision_id": 1336604974,
+        "body_sha256": "87d0cf4e90554eec426b92f0bfea1e08f98066345632897911e6730105d92332",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1336604974"
+      }
+    },
+    {
+      "case_id": "7ea43fa55ba83f72fa94",
+      "media_id": "tt1031472",
+      "title": "Money",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        4,
+        4
+      ],
+      "catalog_runtime_minutes": 42,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2007/1031472_386676_4_4/1952683042.xml",
+      "subtitle_variant_id": "1952683042",
+      "sentence_count": 857,
+      "source_text_sha256": "4300780e5e9b8e3ce41e2c9be057297f907f6927f6c029537931f1b41009a77d",
+      "v4_rows_sha256": "9f8a525e28edd018cb4163ebf980dcf73aeb5dfe135fa606f78e9639b860cb5c",
+      "component_ids": [
+        47699,
+        47700
+      ],
+      "components": [
+        {
+          "id": 47699,
+          "name": "Money (1)",
+          "season": 4,
+          "number": 7,
+          "airdate": "2007-10-18",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47699/the-office-4x07-money-1"
+        },
+        {
+          "id": 47700,
+          "name": "Money (2)",
+          "season": 4,
+          "number": 8,
+          "airdate": "2007-10-18",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47700/the-office-4x08-money-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47699
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Полный Money: ранняя сцена с фильмом и позднее примирение Майкла и Джен у поезда; обе части истории присутствуют.",
+      "anchors": [
+        {
+          "ordinal": 1,
+          "text_sha256": "8016606f9e3d3e719215940c7337d3f414456ce1cc23757d4b75ba4014d5067d"
+        },
+        {
+          "ordinal": 844,
+          "text_sha256": "c5029932bd02fff6e1464bbd85e5d0e5bc8279056173986473856c89c75c55bb"
+        },
+        {
+          "ordinal": 850,
+          "text_sha256": "835e6bf92473cd245553a914413aae48aa39af01edf5eb0729218a7e2fadb4f4"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 13394906,
+        "revision_id": 1301573685,
+        "body_sha256": "85e5f503ddec57fee9f2d29e0870b022cf284a0ef2b69a130b3c82694c68d86c",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1301573685"
+      }
+    },
+    {
+      "case_id": "13e9e1b9af2063a164a1",
+      "media_id": "tt1031459",
+      "title": "Dunder Mifflin Infinity",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        4,
+        2
+      ],
+      "catalog_runtime_minutes": 42,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2007/1031459_386676_4_2/1954217043.xml",
+      "subtitle_variant_id": "1954217043",
+      "sentence_count": 1010,
+      "source_text_sha256": "d82231eecb1ff96c04c9da5a0a3f54411c38ac107843cf2f2134f1ff8b746a2c",
+      "v4_rows_sha256": "73141e3abac3aee41c1e429081637da641d58481da8d162837c02155c52addf3",
+      "component_ids": [
+        47695,
+        47696
+      ],
+      "components": [
+        {
+          "id": 47695,
+          "name": "Dunder Mifflin Infinity (1)",
+          "season": 4,
+          "number": 3,
+          "airdate": "2007-10-04",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47695/the-office-4x03-dunder-mifflin-infinity-1"
+        },
+        {
+          "id": 47696,
+          "name": "Dunder Mifflin Infinity (2)",
+          "season": 4,
+          "number": 4,
+          "airdate": "2007-10-04",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47696/the-office-4x04-dunder-mifflin-infinity-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47695
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Полный Dunder Mifflin Infinity: начало отношений/внедрение технологий и последствия заезда машины в озеро в конце.",
+      "anchors": [
+        {
+          "ordinal": 0,
+          "text_sha256": "9de0450510d9012ad521abd55f9278f5567b67901b0bcd290d3e9ddd9fc2ca83"
+        },
+        {
+          "ordinal": 1004,
+          "text_sha256": "5ef84f5a9e3d50a177e74e4203e785c2043042a2969d10b9c9630a40c27b8967"
+        },
+        {
+          "ordinal": 1008,
+          "text_sha256": "1a4cadff963dc744c555164741e86438e67a30c1103825ba6c7eef8a1aef70fc"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 13582613,
+        "revision_id": 1375720151,
+        "body_sha256": "61d3914c086dc3f997379a51c2161d21320846db70abe9b1175c730e9d15c94f",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1375720151"
+      }
+    },
+    {
+      "case_id": "ce05831acb18bde3fdce",
+      "media_id": "tt1031453",
+      "title": "Goodbye, Toby",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        4,
+        14
+      ],
+      "catalog_runtime_minutes": 42,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2008/1031453_386676_4_14/1952684024.xml",
+      "subtitle_variant_id": "1952684024",
+      "sentence_count": 920,
+      "source_text_sha256": "c9873c2add245ee152faf61df8fa6cb1a5247fd4b092fe6235372dc5f51c4650",
+      "v4_rows_sha256": "194ba20e943619d7e631580ac63f1b9f16f5e39c766135696514dccaced516ed",
+      "component_ids": [
+        47710,
+        47711
+      ],
+      "components": [
+        {
+          "id": 47710,
+          "name": "Goodbye, Toby (1)",
+          "season": 4,
+          "number": 18,
+          "airdate": "2008-05-15",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47710/the-office-4x18-goodbye-toby-1"
+        },
+        {
+          "id": 47711,
+          "name": "Goodbye, Toby (2)",
+          "season": 4,
+          "number": 19,
+          "airdate": "2008-05-15",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47711/the-office-4x19-goodbye-toby-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47710
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Полный Goodbye, Toby: начало прощания с Тоби и поздние сцены после вечеринки, беременности Джен и решения Майкла.",
+      "anchors": [
+        {
+          "ordinal": 0,
+          "text_sha256": "d54036801fbec6892e19912779ccd729bd8a4325980f395967b17d59c9924b9e"
+        },
+        {
+          "ordinal": 911,
+          "text_sha256": "984688ba3c79dd6c7f68d36c493f214be210c3b0b9b04a3591d3af7231ff8250"
+        },
+        {
+          "ordinal": 917,
+          "text_sha256": "4e17190d009214d41afadc34a19b01066869763ee49da60668cd7a0e63777b76"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 17114960,
+        "revision_id": 1360910882,
+        "body_sha256": "4ebf51f500e9e19db90bbb453508406cd123570000f47fa3e5d7868ebe719c9b",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1360910882"
+      }
+    },
+    {
+      "case_id": "cb77f562f943f1e8dfae",
+      "media_id": "tt1236462",
+      "title": "Weight Loss",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        5,
+        1
+      ],
+      "catalog_runtime_minutes": 43,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2008/1236462_386676_5_1/1952142043.xml",
+      "subtitle_variant_id": "1952142043",
+      "sentence_count": 953,
+      "source_text_sha256": "ff82ee847c1d9ad4d597b784b90375665f08651fd07d561aab3cbffd0d247b37",
+      "v4_rows_sha256": "3c6389d4a60e671e763f71dcd6cc1370eea27e629342efbaf8c36240502c045c",
+      "component_ids": [
+        47712,
+        47713
+      ],
+      "components": [
+        {
+          "id": 47712,
+          "name": "Weight Loss (1)",
+          "season": 5,
+          "number": 1,
+          "airdate": "2008-09-25",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47712/the-office-5x01-weight-loss-1"
+        },
+        {
+          "id": 47713,
+          "name": "Weight Loss (2)",
+          "season": 5,
+          "number": 2,
+          "airdate": "2008-09-25",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47713/the-office-5x02-weight-loss-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47712
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Полный Weight Loss: от первой недели конкурса до восьмой недели и финальной сцены с травмой Тоби в Коста-Рике.",
+      "anchors": [
+        {
+          "ordinal": 1,
+          "text_sha256": "c2433cea5ce13aaed357e37e908e628fb491bc08805b33df386b7e967729c65d"
+        },
+        {
+          "ordinal": 945,
+          "text_sha256": "c4aff03d9876bb932b74ff79b17fce3611a7a8a08db8ba6b4dbef36efeaed262"
+        },
+        {
+          "ordinal": 949,
+          "text_sha256": "fcde485babbe680f0c71fb0c471959ffb6a9dec0fbbe5be0befd1ba33186c76e"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 19474322,
+        "revision_id": 1368985861,
+        "body_sha256": "8bb847ecb1c19135a86aef2f7f5179138fbca89d171a291d86c6f6d76b1d4406",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1368985861"
+      }
+    },
+    {
+      "case_id": "06ae61147c5d45987776",
+      "media_id": "tt1752584",
+      "title": "Classy Christmas, Part 1",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        7,
+        11
+      ],
+      "catalog_runtime_minutes": 42,
+      "catalog_unit_kind": "part_label_full_file_conflict",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2010/1752584_386676_7_11/1952678244.xml",
+      "subtitle_variant_id": "1952678244",
+      "sentence_count": 1051,
+      "source_text_sha256": "37f94d0a797714a79712c4fe4c18448bad068cd57e6fee79aaf05946f5b5f531",
+      "v4_rows_sha256": "0446cf233fea5ae0304336fafd5acde7f96d64706249a7fd5111443befa55819",
+      "component_ids": [
+        47776,
+        47777
+      ],
+      "components": [
+        {
+          "id": 47776,
+          "name": "Classy Christmas (1)",
+          "season": 7,
+          "number": 11,
+          "airdate": "2010-12-09",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47776/the-office-7x11-classy-christmas-1"
+        },
+        {
+          "id": 47777,
+          "name": "Classy Christmas (2)",
+          "season": 7,
+          "number": 12,
+          "airdate": "2010-12-09",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47777/the-office-7x12-classy-christmas-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47776
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Каталог называет запись Part 1, но длительность 42 минуты и файл включают начало и финальную сцену второй части. До выравнивания использовать целый Classy Christmas как группу, не приписывать весь файл только первой части.",
+      "anchors": [
+        {
+          "ordinal": 6,
+          "text_sha256": "809fb2a082eb226543352be2fc8e248968aa056fe569409b7df44735ed8cbcf4"
+        },
+        {
+          "ordinal": 342,
+          "text_sha256": "9f55024c4f01792f6f776ce7371fe20292c9c9275f183f8804786c9b14bdc16c"
+        },
+        {
+          "ordinal": 1049,
+          "text_sha256": "b2452350b6c9b963c2670a43d3197753636f8e7c59be5aed51281ff15a3816f9"
+        }
+      ],
+      "requires_group_target": true,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 29668939,
+        "revision_id": 1382917717,
+        "body_sha256": "5a580ef9913f15ff2773420ebebc3a0d3791d550463012fbd27b386a5b182cdf",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1382917717"
+      },
+      "reference_part_imdb_ids": [
+        "tt1752584",
+        "tt39301108"
+      ],
+      "extra_evidence_urls": [
+        "https://www.imdb.com/title/tt1752584/",
+        "https://www.imdb.com/title/tt39301108/",
+        "https://www.earwolf.com/episode/classy-christmas-part-2-2/"
+      ],
+      "plot_group_component_ids": [
+        47776,
+        47777
+      ]
+    },
+    {
+      "case_id": "6b679b9edefc6949e99f",
+      "media_id": "tt1848620",
+      "title": "Search Committee",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        7,
+        26
+      ],
+      "catalog_runtime_minutes": 22,
+      "catalog_unit_kind": "declared_part_with_mislabeled_source",
+      "selected_source_coverage": "full_different_episode",
+      "source_path": "OpenSubtitles/raw/ru/2011/1848620_386676_7_24/1953387600.xml",
+      "subtitle_variant_id": "1953387600",
+      "sentence_count": 540,
+      "source_text_sha256": "6015968e60d9f5a8903a4682e04125bd464d42c5212f2bb41688b4c28988709a",
+      "v4_rows_sha256": "bd52c1a276a9f72d631856e0a8dfd1ad3d67b61700da2e6e1b63f250474da1a2",
+      "component_ids": [
+        47789
+      ],
+      "components": [
+        {
+          "id": 47789,
+          "name": "Dwight K. Schrute, (Acting) Manager",
+          "season": 7,
+          "number": 25,
+          "airdate": "2011-05-12",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47789/the-office-7x25-dwight-k-schrute-acting-manager"
+        }
+      ],
+      "previous_candidate_ids": [
+        47790
+      ],
+      "rejected_previous_candidate_ids": [
+        47790
+      ],
+      "part_boundary_ms": null,
+      "note": "Каталожный Search Committee / originalTitle Search Committee, Part 1 — отдельная половина, но выбранный XML содержит полный Dwight K. Schrute, (Acting) Manager. Подпись внутри файла, приход Дуайта к власти, оружие и финальная сцена с кодом совпали с первичным разбором создателей.",
+      "anchors": [
+        {
+          "ordinal": 19,
+          "text_sha256": "6da7f8bcac267b210f9a8f29ba8232dd59f83dcc6b729197ac59c7f2be143c63"
+        },
+        {
+          "ordinal": 35,
+          "text_sha256": "ddb74bae4654b2ad022911b176631df401fdeceec3624d075e93e100eeb71cfb"
+        },
+        {
+          "ordinal": 62,
+          "text_sha256": "419a2ffe0fc21ff697d4b2b3ac6f583cd98587ac407df7164b18ed590069d1e2"
+        },
+        {
+          "ordinal": 221,
+          "text_sha256": "d495ae4dc4147458502d45340a050990b6c35c397e55e9df96631f68b5a9ca40"
+        },
+        {
+          "ordinal": 539,
+          "text_sha256": "09520fa194957955e993e34a84dae4c99ded5d229427f5b68e1defa317747bf4"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 31638607,
+        "revision_id": 1369297814,
+        "body_sha256": "3bb983dc143d3d90f7ff18d78c4914ed208f7c42f7a070852405f543adff8ce1",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1369297814"
+      },
+      "correction": {
+        "media_id": "tt1848619",
+        "title": "Dwight K. Schrute, (Acting) Manager",
+        "season": 7,
+        "episode": 25
+      },
+      "declared_catalog_scope": "part_1_of_combined_episode",
+      "extra_evidence_urls": [
+        "https://www.imdb.com/title/tt1848619/",
+        "https://www.earwolf.com/episode/dwight-k-schrute-acting-manager/"
+      ],
+      "reference_plot_scope": "whole_search_committee_group",
+      "plot_group_component_ids": [
+        47790,
+        47791
+      ]
+    },
+    {
+      "case_id": "102d3d9f760394e504e2",
+      "media_id": "tt2669740",
+      "title": "A.A.R.M.",
+      "series_imdb_id": "tt0386676",
+      "series_title": "The Office",
+      "catalog_numbers": [
+        9,
+        22
+      ],
+      "catalog_runtime_minutes": 43,
+      "catalog_unit_kind": "combined_episode",
+      "selected_source_coverage": "full_combined_episode",
+      "source_path": "OpenSubtitles/raw/ru/2013/2669740_386676_9_22/1953528692.xml",
+      "subtitle_variant_id": "1953528692",
+      "sentence_count": 933,
+      "source_text_sha256": "5f61e0b5acd6b1c273a99a5febabc60b0b78d8e4dd3676af58cf34faa5d61e08",
+      "v4_rows_sha256": "ea97392f4fb1c23eb3d770baccd348418d8a2f684d4b90ddf32544d8ca4fbcf6",
+      "component_ids": [
+        47837,
+        47838
+      ],
+      "components": [
+        {
+          "id": 47837,
+          "name": "A.A.R.M. (1)",
+          "season": 9,
+          "number": 22,
+          "airdate": "2013-05-09",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47837/the-office-9x22-aarm-1"
+        },
+        {
+          "id": 47838,
+          "name": "A.A.R.M. (2)",
+          "season": 9,
+          "number": 23,
+          "airdate": "2013-05-09",
+          "runtime": 30,
+          "url": "https://www.tvmaze.com/episodes/47838/the-office-9x23-aarm-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        47837
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Длинный A.A.R.M. объединяет две части, включая позднюю подготовку к показу документального фильма. Подпись о статусе редактирования перевода сохранена; полнота перевода отдельно не доказана.",
+      "anchors": [
+        {
+          "ordinal": 2,
+          "text_sha256": "8517b97ebd2f0ad467978daeab63afb6ca1c5a6e200bf8b3cf67be01ee65b660"
+        },
+        {
+          "ordinal": 61,
+          "text_sha256": "f2eeeaca18a6550834e072688d1e48731527500432b1438987a820dfa3136f2a"
+        },
+        {
+          "ordinal": 892,
+          "text_sha256": "7427edc6d7e693db6f051a14ed6c272511e9892ca6a1f2a82b60a786b1bc4d7a"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 39167293,
+        "revision_id": 1375231507,
+        "body_sha256": "ea01900336da9af84c1a3f7e985969f8962d41ed238fe1c96f2f4a61543a146f",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1375231507"
+      }
+    },
+    {
+      "case_id": "f8c406b9bd0d7c89ccd3",
+      "media_id": "tt4544310",
+      "title": "Ceredigion",
+      "series_imdb_id": "tt2575968",
+      "series_title": "Hinterland",
+      "catalog_numbers": [
+        2,
+        1
+      ],
+      "catalog_runtime_minutes": 89,
+      "catalog_unit_kind": "feature_length_case",
+      "selected_source_coverage": "full_case",
+      "source_path": "OpenSubtitles/raw/ru/2015/4544310_2575968_2_1/1955508268.xml",
+      "subtitle_variant_id": "1955508268",
+      "sentence_count": 900,
+      "source_text_sha256": "36dbd1c2d07446f9a928d5b0297576930bd0cf182fe5d3e5893e08b25a0524de",
+      "v4_rows_sha256": "561b1018353f8463c28c8ff593de65ef9722b560fe9a203239950f7164e483a2",
+      "component_ids": [
+        236863,
+        260937
+      ],
+      "components": [
+        {
+          "id": 236863,
+          "name": "Pennod 1: Rhan 1",
+          "season": 2,
+          "number": 1,
+          "airdate": "2015-09-13",
+          "runtime": 60,
+          "url": "https://www.tvmaze.com/episodes/236863/y-gwyll-2x01-pennod-1-rhan-1"
+        },
+        {
+          "id": 260937,
+          "name": "Pennod 1: Rhan 2",
+          "season": 2,
+          "number": 2,
+          "airdate": "2015-09-20",
+          "runtime": 60,
+          "url": "https://www.tvmaze.com/episodes/260937/y-gwyll-2x02-pennod-1-rhan-2"
+        }
+      ],
+      "previous_candidate_ids": [
+        236863
+      ],
+      "rejected_previous_candidate_ids": [],
+      "part_boundary_ms": null,
+      "note": "Длинное расследование Ceredigion. TVmaze English language premiere, alternate episode 49006, явно объединяет две валлийские части. В английском списке это S02E02 из-за включённого спецвыпуска, в IMDb S02E01. Языковая редакция исходного видео по русским субтитрам не доказана.",
+      "anchors": [
+        {
+          "ordinal": 0,
+          "text_sha256": "9909088a784673482c49520e0ac70dd18e0372bb59026c6bc519d2f77a26f792"
+        },
+        {
+          "ordinal": 674,
+          "text_sha256": "52d1ee4e6a6bcda3d740fd68a72ac1a2c70da52e9dc542a9154d7ed6e040b432"
+        },
+        {
+          "ordinal": 886,
+          "text_sha256": "733f94953bddc1968a83b9df447d4da3548c1d6cfdf556ad69294e646e89d7a3"
+        }
+      ],
+      "requires_group_target": false,
+      "same_language_edition_verified": false,
+      "wikipedia_evidence": {
+        "page_id": 40895746,
+        "revision_id": 1383682096,
+        "body_sha256": "40c3c3e26df088919a898380bba3911a20e8d0b55644be70092e02320c701b21",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1383682096"
+      },
+      "tvmaze_alternate_list_id": 4933,
+      "tvmaze_alternate_episode_id": 49006,
+      "english_alternate_numbers": [
+        2,
+        2
+      ]
+    }
+  ],
+  "related_followup": {
+    "source_media_id": "tt1848619",
+    "source_path": "OpenSubtitles/raw/ru/2011/1848619_386676_7_23/1953387599.xml",
+    "reason": "Соседняя запись содержит материал с Деанджело и не использовалась как эталон для коррекции. Её собственная идентичность требует отдельной проверки; автоматическое объединение файлов не выполняется."
+  }
+}

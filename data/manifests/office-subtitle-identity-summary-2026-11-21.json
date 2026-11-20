@@ -1,0 +1,34 @@
+{
+  "reviewed_on": "2026-11-21",
+  "source_path": "OpenSubtitles/raw/ru/2011/1848619_386676_7_23/1953387599.xml",
+  "original_media_id": "tt1848619",
+  "resolved_media_id": "tt1848618",
+  "resolved_title": "The Inner Circle",
+  "imdb_numbers": [
+    7,
+    24
+  ],
+  "subtitle_label_numbers": [
+    7,
+    23
+  ],
+  "tvmaze_numbers": [
+    7,
+    24
+  ],
+  "subtitle_sentences_preserved": 516,
+  "subtitle_fragments_preserved": 128,
+  "text_and_timing_unchanged": true,
+  "document_ids_unchanged": true,
+  "working_views_are_one_source_only": true,
+  "full_catalog_sources": 5086,
+  "full_catalog_unique_media_ids": 5086,
+  "source_identity_corrections_in_full_catalog": 2,
+  "related_source_pending": false,
+  "other_mapping_followups": 465,
+  "plot_records_relabelled": 0,
+  "search_changed": false,
+  "video_alignment_verified": false,
+  "curation_sha256": "af63f0531db4f88d88fec0a2b41cc32523df8012ee778ddf871040a017b405cb",
+  "checks_passed": true
+}

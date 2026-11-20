@@ -1,0 +1,1046 @@
+{
+  "reviewed_on": "2026-11-21",
+  "reviewer": "AI",
+  "inputs_sha256": {
+    "data/manifests/plot-dispute-decisions-2026-11-21.jsonl": "1872ead790a01a262a5bf289c47f8f79264654921bc986bd8d44bff1c761d595",
+    "artifacts/plots-v2/plots.jsonl.gz": "4e1fe6186e9b25c4dcfc533ba5c2cbaa0c4178d378b3be4535b615df9027166a",
+    "artifacts/plot-sources-2026-11-20/tvmaze-series.jsonl": "9e77ff576c37771b047500e89b6bb6024995211812b85be040fa512b96eb3dd0",
+    "artifacts/plot-review-2026-11-21/external-id-evidence.jsonl": "9cd3a83dab1696906e9d7099e41d2bdfade331e80bc931d83423b2fbf7d4c623",
+    "artifacts/plot-followup-2026-11-21/cinemeta.jsonl": "b25abc654ba7dad8ee6a866c5ff88d7b5eeb1b84251dd32d2841e746798e957e",
+    "artifacts/plot-followup-2026-11-21/imdb-aliases.jsonl": "c75048de83efcfc7f2e59bfb116f14b3e673ec0038a3a00d86f63ad569504aa0",
+    "artifacts/plot-followup-2026-11-21/wikidata-extended.jsonl": "531c2d3d7b7bb4c64a038df2509c62e06a5dada6a84191e7367cfd14e9ee4dde",
+    "artifacts/plot-followup-2026-11-21/tvdb-series.jsonl": "043cb51ebcc4e5a79aa9768447f54ba2e7822ebaaf9f20605f21250a50e98a00",
+    "artifacts/plot-followup-2026-11-21/wikipedia-tables.jsonl": "479ef46acf89811375be1489cf7761b86685c6f8a213907f3d4538efe965c895",
+    "artifacts/plot-followup-2026-11-21/special-entities.json": "3224318278504ce3cd78c61b618af092eb7adbb500d12f421aeed70a378de6ae",
+    "artifacts/plot-followup-2026-11-21/parent-entities.json": "f223c6e8c17a69710c21dfa82cd30c77efe7db251b7f538cc7d93def48ab15ba",
+    "data/manifests/ru-diverse-corpus-selection-2026-11-19.jsonl": "59c4dc80ffc5e5534bd28c4da70b9e834310353635ffe992c87c75b23152247b",
+    "data/raw/imdb/2026-11-21/title.akas.tsv.gz.json": "bc4511bb154714d64263893b22956411e3334603143f6cf7232c42edf896af99"
+  },
+  "approved_table_sources": [
+    {
+      "parent_imdb_id": "tt0135114",
+      "page_id": 2886316,
+      "revision_id": 1384943640,
+      "wikidata_id": "Q838313",
+      "article_title": "Around the World with Willy Fog",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0108778",
+      "page_id": 11315,
+      "revision_id": 1386218805,
+      "wikidata_id": "Q79784",
+      "article_title": "Friends",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0115355",
+      "page_id": 143678,
+      "revision_id": 1378903783,
+      "wikidata_id": "Q1513601",
+      "article_title": "Silent Witness",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0278238",
+      "page_id": 452301,
+      "revision_id": 1384880278,
+      "wikidata_id": "Q694101",
+      "article_title": "Samurai Jack",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0386676",
+      "page_id": 2995553,
+      "revision_id": 1386449375,
+      "wikidata_id": "Q23831",
+      "article_title": "The Office (American TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0397306",
+      "page_id": 908663,
+      "revision_id": 1386774518,
+      "wikidata_id": "Q210311",
+      "article_title": "American Dad!",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt10919420",
+      "page_id": 68455171,
+      "revision_id": 1383799503,
+      "wikidata_id": "Q106582931",
+      "article_title": "Squid Game",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt11557904",
+      "page_id": 62164570,
+      "revision_id": 1366393350,
+      "wikidata_id": "Q77728605",
+      "article_title": "Tell Me What You Saw",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt13443470",
+      "page_id": 66740629,
+      "revision_id": 1386025422,
+      "wikidata_id": "Q105553568",
+      "article_title": "Wednesday (TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt13696452",
+      "page_id": 68194961,
+      "revision_id": 1385025934,
+      "wikidata_id": "Q107565086",
+      "article_title": "Money Heist: Korea – Joint Economic Area",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt3580170",
+      "page_id": 41788326,
+      "revision_id": 1383778691,
+      "wikidata_id": "Q15699448",
+      "article_title": "God's Gift: 14 Days",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt3865722",
+      "page_id": 42828892,
+      "revision_id": 1383804018,
+      "wikidata_id": "Q16745990",
+      "article_title": "You Are My Destiny (2014 TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt3636060",
+      "page_id": 42392067,
+      "revision_id": 1383763372,
+      "wikidata_id": "Q17017945",
+      "article_title": "Poldark (2015 TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt4179452",
+      "page_id": 43780513,
+      "revision_id": 1386488465,
+      "wikidata_id": "Q18085820",
+      "article_title": "The Last Kingdom (TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt4565380",
+      "page_id": 45421235,
+      "revision_id": 1382251503,
+      "wikidata_id": "Q19319517",
+      "article_title": "Fauda",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt5189944",
+      "page_id": 48120932,
+      "revision_id": 1383794341,
+      "wikidata_id": "Q21059581",
+      "article_title": "Oh My Venus",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt5372890",
+      "page_id": 57021077,
+      "revision_id": 1355704871,
+      "wikidata_id": "Q29384710",
+      "article_title": "Bonus Family",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt5363918",
+      "page_id": 54648751,
+      "revision_id": 1383883251,
+      "wikidata_id": "Q33393380",
+      "article_title": "Disenchantment (TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt5707802",
+      "page_id": 51495203,
+      "revision_id": 1373692283,
+      "wikidata_id": "Q28443696",
+      "article_title": "Dear White People (TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt5924966",
+      "page_id": 80269117,
+      "revision_id": 1380873654,
+      "wikidata_id": "Q29581435",
+      "article_title": "The Red Queen (miniseries)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt6235122",
+      "page_id": 55020542,
+      "revision_id": 1385300578,
+      "wikidata_id": "Q21546165",
+      "article_title": "Servant of the People (2015 TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt7767422",
+      "page_id": 57442012,
+      "revision_id": 1381540722,
+      "wikidata_id": "Q55632932",
+      "article_title": "Sex Education (TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt8365054",
+      "page_id": 61205753,
+      "revision_id": 1379342263,
+      "wikidata_id": "Q60159637",
+      "article_title": "The Casketeers",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt7909970",
+      "page_id": 56382765,
+      "revision_id": 1385558419,
+      "wikidata_id": "Q48743432",
+      "article_title": "Unbelievable (miniseries)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt9337588",
+      "page_id": 60436590,
+      "revision_id": 1369202799,
+      "wikidata_id": "Q65048209",
+      "article_title": "Leila (TV series)",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0450911",
+      "page_id": 1978217,
+      "revision_id": 1372918747,
+      "wikidata_id": "Q1273069",
+      "article_title": "E's",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0853200",
+      "page_id": 8788386,
+      "revision_id": 1376966696,
+      "wikidata_id": "Q1306488",
+      "article_title": "Sensual Phrase",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0466352",
+      "page_id": 5207825,
+      "revision_id": 1379125431,
+      "wikidata_id": "Q2335398",
+      "article_title": "List of The Prince of Tennis episodes",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода.",
+      "allowed_year_range": [
+        2001,
+        2005
+      ]
+    },
+    {
+      "parent_imdb_id": "tt0278238",
+      "page_id": 2156758,
+      "revision_id": 1382299912,
+      "wikidata_id": "Q2706343",
+      "article_title": "List of Samurai Jack episodes",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt0135114",
+      "page_id": 483005,
+      "revision_id": 175966023,
+      "wikidata_id": "Q838313",
+      "article_title": "La vuelta al mundo de Willy Fog",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    },
+    {
+      "parent_imdb_id": "tt10919420",
+      "page_id": 77581417,
+      "revision_id": 1386350515,
+      "wikidata_id": "Q108806773",
+      "article_title": "Squid Game season 1",
+      "usage": "episode_table_metadata_only",
+      "scope_note": "Для E's и Sensual Phrase связь аниме с исходной мангой проверена через P345/P144; список Prince of Tennis ограничен выпусками исходной адаптации 2001–2005. Сезоны и списки используются только для сверки отдельных строк, не как сюжет эпизода."
+    }
+  ],
+  "reviewed_mappings": [
+    {
+      "media_id": "tt0961765",
+      "canonical_title": "Kyousoukyoku",
+      "imdb_numbers": [
+        1,
+        22
+      ],
+      "tvmaze_episode_id": 663852,
+      "source_title": "Rhapsody",
+      "source_numbers": [
+        1,
+        22
+      ],
+      "source_airdate": "2003-08-26",
+      "wiki_page_id": 1978217,
+      "wiki_revision_id": 1372918747,
+      "wiki_row_index": 21,
+      "wiki_title": "\"Rhapsody\" Transliteration: \" Rapusodī \" ( Japanese : 狂想曲 )",
+      "wiki_dates": [
+        "2003-08-26"
+      ],
+      "reason": "Kyousoukyoku — чтение японского 狂想曲 (рапсодия); в таблице приведено Rhapsody и то же написание, номер 22 и дата совпадают.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0962007",
+      "canonical_title": "Karê naru approach",
+      "imdb_numbers": [
+        1,
+        5
+      ],
+      "tvmaze_episode_id": 663834,
+      "source_title": "Magnificent Approach",
+      "source_numbers": [
+        1,
+        5
+      ],
+      "source_airdate": "2003-04-29",
+      "wiki_page_id": 1978217,
+      "wiki_revision_id": 1372918747,
+      "wiki_row_index": 4,
+      "wiki_title": "\"Magnificant Approach\" Transliteration: \" Karei Naru Apurōchi \" ( Japanese : 華麗なる助走 )",
+      "wiki_dates": [
+        "2003-04-29"
+      ],
+      "reason": "Karê naru approach / Karei Naru Apurōchi — варианты передачи долгой гласной и английского loanword; Magnificant в таблице и Magnificent в TVmaze — орфографическая разница. Сверены номер 5 и дата.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0962010",
+      "canonical_title": "Sweet na yûutsu",
+      "imdb_numbers": [
+        1,
+        11
+      ],
+      "tvmaze_episode_id": 663841,
+      "source_title": "Sweet Gloom",
+      "source_numbers": [
+        1,
+        11
+      ],
+      "source_airdate": "2003-06-10",
+      "wiki_page_id": 1978217,
+      "wiki_revision_id": 1372918747,
+      "wiki_row_index": 10,
+      "wiki_title": "\"Sweet Melancholy\" Transliteration: \" Suwītto na Yūutsu \" ( Japanese : スウィートな憂鬱 )",
+      "wiki_dates": [
+        "2003-06-10"
+      ],
+      "reason": "Sweet na yûutsu соответствует Suwītto na Yūutsu (スウィートな憂鬱); Sweet Gloom и Sweet Melancholy — варианты английского перевода. Сверены номер 11 и дата.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0998284",
+      "canonical_title": "Hikari he no dasshutsu",
+      "imdb_numbers": [
+        1,
+        17
+      ],
+      "tvmaze_episode_id": 663847,
+      "source_title": "Exodus to Light",
+      "source_numbers": [
+        1,
+        17
+      ],
+      "source_airdate": "2003-07-22",
+      "wiki_page_id": 1978217,
+      "wiki_revision_id": 1372918747,
+      "wiki_row_index": 16,
+      "wiki_title": "\"Escape to the Light\" Transliteration: \" Hikari e no Dasshutsu \" ( Japanese : 光への脱出 )",
+      "wiki_dates": [
+        "2003-07-22"
+      ],
+      "reason": "Hikari he no dasshutsu / Hikari e no Dasshutsu — варианты записи японской частицы へ; Escape to the Light / Exodus to Light. Сверены номер 17 и дата.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0998286",
+      "canonical_title": "Intârûdo râmen tokugawa seisuiki",
+      "imdb_numbers": [
+        1,
+        8
+      ],
+      "tvmaze_episode_id": 663837,
+      "source_title": "Rise and Fall of Tokugawa",
+      "source_numbers": [
+        1,
+        8
+      ],
+      "source_airdate": "2003-05-20",
+      "wiki_page_id": 1978217,
+      "wiki_revision_id": 1372918747,
+      "wiki_row_index": 7,
+      "wiki_title": "\"Interlude: The Chronicle of the Rise and Fall of Tokugawa Ramen\" Transliteration: \" Interlude Rāmen Tokugawa Seisui Ki \" ( Japanese : Interlude ラーメン篤川盛衰記 )",
+      "wiki_dates": [
+        "2003-05-20"
+      ],
+      "reason": "Intârûdo / Interlude — запись заимствования; совпали Ramen Tokugawa Seisui Ki, номер 8 и дата. TVmaze использует сокращённое английское название.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0998296",
+      "canonical_title": "Sôjitaru utsuwa",
+      "imdb_numbers": [
+        1,
+        16
+      ],
+      "tvmaze_episode_id": 663846,
+      "source_title": "Similar Calibers",
+      "source_numbers": [
+        1,
+        16
+      ],
+      "source_airdate": "2003-07-15",
+      "wiki_page_id": 1978217,
+      "wiki_revision_id": 1372918747,
+      "wiki_row_index": 15,
+      "wiki_title": "\"Similar Vessels\" Transliteration: \" Ainitaru Utsuwa \" ( Japanese : 相似たる器 )",
+      "wiki_dates": [
+        "2003-07-15"
+      ],
+      "reason": "В таблице 相似たる器 с английским Similar Vessels; IMDb Sôjitaru utsuwa и TVmaze Similar Calibers согласуются по названию и выпуску 16. Романизация Ainitaru в таблице отмечена как расхождение, не исправлена в источнике.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0984770",
+      "canonical_title": "Hakai he no rondo",
+      "imdb_numbers": [
+        1,
+        66
+      ],
+      "tvmaze_episode_id": 782715,
+      "source_title": "Rondo Towards Destruction",
+      "source_numbers": [
+        3,
+        13
+      ],
+      "source_airdate": "2003-01-22",
+      "wiki_page_id": 5207825,
+      "wiki_revision_id": 1379125431,
+      "wiki_row_index": 65,
+      "wiki_title": "\"Rondo Towards Destruction\" \"Hametsu e no Rondo\" ( 破滅への輪舞曲 )",
+      "wiki_dates": [
+        "2003-01-22"
+      ],
+      "reason": "Hakai / Hametsu — разные японские слова для разрушения; английское название Rondo Towards Destruction совпало с TVmaze. Проверены исходный сериал, выпуск 66 и дата; расхождение исходных названий сохранено.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0984859",
+      "canonical_title": "Seigaku tai jyôsei shônan",
+      "imdb_numbers": [
+        1,
+        76
+      ],
+      "tvmaze_episode_id": 782725,
+      "source_title": "Seigaku vs. Jousei Shonan",
+      "source_numbers": [
+        4,
+        1
+      ],
+      "source_airdate": "2003-04-09",
+      "wiki_page_id": 5207825,
+      "wiki_revision_id": 1379125431,
+      "wiki_row_index": 75,
+      "wiki_title": "\"Seigaku vs. Josei Shonan\" \"Seigaku tai Jōsei Shōnan\" ( 青学対城成湘南 )",
+      "wiki_dates": [
+        "2003-04-09"
+      ],
+      "reason": "jyôsei / Jōsei — варианты романизации 城成; Seigaku vs. Josei Shonan соответствует TVmaze. Сверены выпуск 76, 2003 год и дата.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt0984875",
+      "canonical_title": "Tenipuri",
+      "imdb_numbers": [
+        1,
+        64
+      ],
+      "tvmaze_episode_id": 782713,
+      "source_title": "Compilation Stories TeniPuri",
+      "source_numbers": [
+        3,
+        11
+      ],
+      "source_airdate": "2003-01-08",
+      "wiki_page_id": 5207825,
+      "wiki_revision_id": 1379125431,
+      "wiki_row_index": 63,
+      "wiki_title": "\"Compilation stories TeniPuri\" \"Bangaihen Tenipuri\" ( 番外編 てにぷり )",
+      "wiki_dates": [
+        "2003-01-08"
+      ],
+      "reason": "Tenipuri — сокращённый заголовок Compilation stories TeniPuri / Bangaihen Tenipuri. Выбран выпуск 64 от 2003-01-08, а не другое одноимённое обобщение позднего года.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734670",
+      "canonical_title": "Dei bai dei",
+      "imdb_numbers": [
+        1,
+        5
+      ],
+      "tvmaze_episode_id": 934983,
+      "source_title": "Day By Day",
+      "source_numbers": [
+        1,
+        5
+      ],
+      "source_airdate": "1999-05-18",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 4,
+      "wiki_title": "\"Day By Day\" ( デイ・バイ・デイ )",
+      "wiki_dates": [
+        "1999-05-18"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Dei bai dei ↔ デイ・バイ・デイ ↔ Day By Day. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734674",
+      "canonical_title": "Feaueru raibu",
+      "imdb_numbers": [
+        1,
+        7
+      ],
+      "tvmaze_episode_id": 934985,
+      "source_title": "Farewell Live",
+      "source_numbers": [
+        1,
+        7
+      ],
+      "source_airdate": "1999-06-01",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 6,
+      "wiki_title": "\"Farewell Live\" ( フェアウェル・ライブ )",
+      "wiki_dates": [
+        "1999-06-01"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Feaueru raibu ↔ フェアウェル・ライブ ↔ Farewell Live. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734676",
+      "canonical_title": "Misuti buru",
+      "imdb_numbers": [
+        1,
+        1
+      ],
+      "tvmaze_episode_id": 934979,
+      "source_title": "Misty Blue",
+      "source_numbers": [
+        1,
+        1
+      ],
+      "source_airdate": "1999-04-20",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 0,
+      "wiki_title": "\"Misty Blue\" ( ミスティ・ブルー )",
+      "wiki_dates": [
+        "1999-04-20"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Misuti buru ↔ ミスティ・ブルー ↔ Misty Blue. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734678",
+      "canonical_title": "Kureidoru",
+      "imdb_numbers": [
+        1,
+        6
+      ],
+      "tvmaze_episode_id": 934984,
+      "source_title": "Cradle",
+      "source_numbers": [
+        1,
+        6
+      ],
+      "source_airdate": "1999-05-25",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 5,
+      "wiki_title": "\"Cradle\" ( クレイドル )",
+      "wiki_dates": [
+        "1999-05-25"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Kureidoru ↔ クレイドル ↔ Cradle. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734680",
+      "canonical_title": "Intou za uindo",
+      "imdb_numbers": [
+        1,
+        3
+      ],
+      "tvmaze_episode_id": 934981,
+      "source_title": "Into the Wind",
+      "source_numbers": [
+        1,
+        3
+      ],
+      "source_airdate": "1999-05-04",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 2,
+      "wiki_title": "\"Into The Wind\" ( イントゥ・ザ・ウィンド )",
+      "wiki_dates": [
+        "1999-05-04"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Intou za uindo ↔ イントゥ・ザ・ウィンド ↔ Into The Wind. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734682",
+      "canonical_title": "Ji endo",
+      "imdb_numbers": [
+        1,
+        8
+      ],
+      "tvmaze_episode_id": 934986,
+      "source_title": "The End",
+      "source_numbers": [
+        1,
+        8
+      ],
+      "source_airdate": "1999-06-15",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 7,
+      "wiki_title": "\"The End\" ( ジ・エンド )",
+      "wiki_dates": [
+        "1999-06-15"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Ji endo ↔ ジ・エンド ↔ The End. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734684",
+      "canonical_title": "Taimu appu",
+      "imdb_numbers": [
+        1,
+        4
+      ],
+      "tvmaze_episode_id": 934982,
+      "source_title": "Time Up",
+      "source_numbers": [
+        1,
+        4
+      ],
+      "source_airdate": "1999-05-11",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 3,
+      "wiki_title": "\"Time Up\" ( タイムアップ )",
+      "wiki_dates": [
+        "1999-05-11"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Taimu appu ↔ タイムアップ ↔ Time Up. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734688",
+      "canonical_title": "On Za Sutorito",
+      "imdb_numbers": [
+        1,
+        9
+      ],
+      "tvmaze_episode_id": 934987,
+      "source_title": "On the Street",
+      "source_numbers": [
+        1,
+        9
+      ],
+      "source_airdate": "1999-06-22",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 8,
+      "wiki_title": "\"On The Street\" ( オン ザ ストリート )",
+      "wiki_dates": [
+        "1999-06-22"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: On Za Sutorito ↔ オン ザ ストリート ↔ On The Street. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734692",
+      "canonical_title": "Jamu",
+      "imdb_numbers": [
+        1,
+        2
+      ],
+      "tvmaze_episode_id": 934980,
+      "source_title": "Jam",
+      "source_numbers": [
+        1,
+        2
+      ],
+      "source_airdate": "1999-04-27",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 1,
+      "wiki_title": "\"Jam\" ( ジャム )",
+      "wiki_dates": [
+        "1999-04-27"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Jamu ↔ ジャム ↔ Jam. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734694",
+      "canonical_title": "Reini ekusupuresu",
+      "imdb_numbers": [
+        1,
+        13
+      ],
+      "tvmaze_episode_id": 934991,
+      "source_title": "Rainy Express",
+      "source_numbers": [
+        1,
+        13
+      ],
+      "source_airdate": "1999-07-27",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 12,
+      "wiki_title": "\"Rainy Express\" ( レイニー・エクスプレス )",
+      "wiki_dates": [
+        "1999-07-27"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Reini ekusupuresu ↔ レイニー・エクスプレス ↔ Rainy Express. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734696",
+      "canonical_title": "Suteppu wan",
+      "imdb_numbers": [
+        1,
+        12
+      ],
+      "tvmaze_episode_id": 934990,
+      "source_title": "Step One",
+      "source_numbers": [
+        1,
+        12
+      ],
+      "source_airdate": "1999-07-20",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 11,
+      "wiki_title": "\"Step One\" ( ステップ・ワン )",
+      "wiki_dates": [
+        "1999-07-20"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Suteppu wan ↔ ステップ・ワン ↔ Step One. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734700",
+      "canonical_title": "Osaka rapusodi",
+      "imdb_numbers": [
+        1,
+        17
+      ],
+      "tvmaze_episode_id": 934995,
+      "source_title": "Osaka Rhapsody",
+      "source_numbers": [
+        1,
+        17
+      ],
+      "source_airdate": "1999-08-31",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 16,
+      "wiki_title": "\"Osaka Rhapsody\" ( オオサカ・ラプソディー )",
+      "wiki_dates": [
+        "1999-08-31"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Osaka rapusodi ↔ オオサカ・ラプソディー ↔ Osaka Rhapsody. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734702",
+      "canonical_title": "Debyu",
+      "imdb_numbers": [
+        1,
+        19
+      ],
+      "tvmaze_episode_id": 934997,
+      "source_title": "Debut",
+      "source_numbers": [
+        1,
+        19
+      ],
+      "source_airdate": "1999-09-23",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 18,
+      "wiki_title": "\"Debut\" ( デビュー )",
+      "wiki_dates": [
+        "1999-09-23"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Debyu ↔ デビュー ↔ Debut. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734704",
+      "canonical_title": "Guran puri",
+      "imdb_numbers": [
+        1,
+        14
+      ],
+      "tvmaze_episode_id": 934992,
+      "source_title": "Grand Prix",
+      "source_numbers": [
+        1,
+        14
+      ],
+      "source_airdate": "1999-08-03",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 13,
+      "wiki_title": "\"Grand Prix\" ( グラン・プリ )",
+      "wiki_dates": [
+        "1999-08-03"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Guran puri ↔ グラン・プリ ↔ Grand Prix. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734706",
+      "canonical_title": "Anpuragudo",
+      "imdb_numbers": [
+        1,
+        30
+      ],
+      "tvmaze_episode_id": 935008,
+      "source_title": "Unplugged",
+      "source_numbers": [
+        1,
+        30
+      ],
+      "source_airdate": "1999-12-11",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 29,
+      "wiki_title": "\"Unplugged\" ( アンプラグド )",
+      "wiki_dates": [
+        "1999-12-12"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Anpuragudo ↔ アンプラグド ↔ Unplugged. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": true
+    },
+    {
+      "media_id": "tt4734708",
+      "canonical_title": "Majikaru misuteri tsua",
+      "imdb_numbers": [
+        1,
+        15
+      ],
+      "tvmaze_episode_id": 934993,
+      "source_title": "Magical Mystery Tour",
+      "source_numbers": [
+        1,
+        15
+      ],
+      "source_airdate": "1999-08-10",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 14,
+      "wiki_title": "\"Magical Mystery Tour\" ( マジカル・ミステリー・ツアー )",
+      "wiki_dates": [
+        "1999-08-10"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Majikaru misuteri tsua ↔ マジカル・ミステリー・ツアー ↔ Magical Mystery Tour. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": false
+    },
+    {
+      "media_id": "tt4734710",
+      "canonical_title": "Hitto chato",
+      "imdb_numbers": [
+        1,
+        21
+      ],
+      "tvmaze_episode_id": 934999,
+      "source_title": "Hit Chart",
+      "source_numbers": [
+        1,
+        21
+      ],
+      "source_airdate": "1999-10-09",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 20,
+      "wiki_title": "\"Hit Charts\" ( ヒットチャート )",
+      "wiki_dates": [
+        "1999-10-10"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Hitto chato ↔ ヒットチャート ↔ Hit Charts / Hit Chart. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": true
+    },
+    {
+      "media_id": "tt4734718",
+      "canonical_title": "Rongu guddobai",
+      "imdb_numbers": [
+        1,
+        24
+      ],
+      "tvmaze_episode_id": 935002,
+      "source_title": "Long Goodbye",
+      "source_numbers": [
+        1,
+        24
+      ],
+      "source_airdate": "1999-10-30",
+      "wiki_page_id": 8788386,
+      "wiki_revision_id": 1376966696,
+      "wiki_row_index": 23,
+      "wiki_title": "\"Long Goodbye\" ( ロング・グッドバイ )",
+      "wiki_dates": [
+        "1999-10-31"
+      ],
+      "reason": "Индивидуально сопоставлены варианты: Rongu guddobai ↔ ロング・グッドバイ ↔ Long Goodbye. Проверены сериал, номер выпуска и дата; дата при расхождении сохраняется как предупреждение.",
+      "date_disagreement": true
+    },
+    {
+      "media_id": "tt4563720",
+      "canonical_title": "Abbé Faria",
+      "imdb_numbers": [
+        1,
+        1
+      ],
+      "tvmaze_episode_id": 1048100,
+      "source_title": "Аббат Фариа",
+      "source_numbers": [
+        1,
+        1
+      ],
+      "source_airdate": "1989-02-01",
+      "reason": "Abbé Faria ↔ Аббат Фариа. В Cinemeta опубликован явный imdb_id именно эпизода. Даты 1988/1989 и длительность различаются; это не доказательство одинаковой редакции. Описание TVmaze отсутствует, новый сюжет не добавляется.",
+      "date_disagreement": true,
+      "edition_not_verified": true
+    },
+    {
+      "media_id": "tt4563722",
+      "canonical_title": "The Count of Monte Cristo",
+      "imdb_numbers": [
+        1,
+        2
+      ],
+      "tvmaze_episode_id": 1048101,
+      "source_title": "Граф Монте-Кристо",
+      "source_numbers": [
+        1,
+        2
+      ],
+      "source_airdate": "1989-02-02",
+      "reason": "The Count of Monte Cristo ↔ Граф Монте-Кристо. В Cinemeta опубликован явный imdb_id именно эпизода. Даты 1988/1989 и длительность различаются; это не доказательство одинаковой редакции. Описание TVmaze отсутствует, новый сюжет не добавляется.",
+      "date_disagreement": true,
+      "edition_not_verified": true
+    },
+    {
+      "media_id": "tt4563724",
+      "canonical_title": "I will repay",
+      "imdb_numbers": [
+        1,
+        3
+      ],
+      "tvmaze_episode_id": 1048102,
+      "source_title": "Аз воздам",
+      "source_numbers": [
+        1,
+        3
+      ],
+      "source_airdate": "1989-02-03",
+      "reason": "I will repay ↔ Аз воздам. В Cinemeta опубликован явный imdb_id именно эпизода. Даты 1988/1989 и длительность различаются; это не доказательство одинаковой редакции. Описание TVmaze отсутствует, новый сюжет не добавляется.",
+      "date_disagreement": true,
+      "edition_not_verified": true
+    }
+  ],
+  "special_cases": [
+    {
+      "media_id": "tt11076026",
+      "disposition": "canonical_equivalent_film_reference_selected",
+      "wikidata_id": "Q139415638",
+      "equivalent_wikidata_ids": [
+        "Q129422123",
+        "Q139415638"
+      ],
+      "reason": "Обе записи относятся к M: совпали IMDb tt11076026, TMDB 829361 и 2023 год; Cinemeta также даёт M, 2023, Vardan Tozija и TMDB 829361. Для локальных справочных ссылок выбрана более заполненная запись; публичные элементы не объединяются.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q129422123",
+        "https://www.wikidata.org/wiki/Q139415638",
+        "https://v3-cinemeta.strem.io/meta/movie/tt11076026.json"
+      ]
+    },
+    {
+      "media_id": "tt13130216",
+      "disposition": "canonical_episode_reference_selected",
+      "wikidata_id": "Q141363740",
+      "reason": "Take Your Daughter to Work Day связан P179 с FUBAR Q114566520 (IMDb tt13064902) и датой 2023-05-25. Конкурентный Lake House связан с The Four Seasons Q131384557 (IMDb tt30826447), 2025 год; его IMDb-утверждение не переносится в проект.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q141363740",
+        "https://www.wikidata.org/wiki/Q114566520",
+        "https://www.wikidata.org/wiki/Q140088870",
+        "https://www.wikidata.org/wiki/Q131384557"
+      ]
+    },
+    {
+      "media_id": "tt10256918",
+      "disposition": "rejected_manga_article_for_anime_series",
+      "reason": "Фактический элемент статьи Q15920878 описывает мангу (P31 Q21198342), а каталог запрашивает аниме-сериал. Общий сюжет манги не присоединяется как сюжет всей экранизации.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q15920878",
+        "https://en.wikipedia.org/wiki/A_Certain_Scientific_Accelerator"
+      ]
+    }
+  ]
+}
