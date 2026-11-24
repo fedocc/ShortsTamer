@@ -1,0 +1,24 @@
+{
+  "dataset_id": "shortstamer-evaluation-proxy-v1-2026-11-24",
+  "corpus_release_id": "shortstamer-corpus-v1-2026-11-24",
+  "queries": 200,
+  "synthetic_proxy_queries": 160,
+  "validation_proxy": 80,
+  "test_proxy": 80,
+  "technical_only_queries": 40,
+  "categories": {
+    "present": 80,
+    "absent": 40,
+    "underspecified": 40
+  },
+  "positive_works": 40,
+  "absent_works": 20,
+  "positive_witnesses_reviewed": 80,
+  "qrel_rows": 167,
+  "source_informed_fact_corrections": 2,
+  "real_Shorts_queries": 0,
+  "final_real_world_test_queries": 0,
+  "train_queries": 0,
+  "search_run": false,
+  "status": "validated"
+}

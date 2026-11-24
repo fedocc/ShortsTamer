@@ -1,0 +1,57 @@
+{
+  "release_id": "shortstamer-corpus-v1-2026-11-24",
+  "created_on": "2026-11-24",
+  "subtitle_sources": 5086,
+  "subtitle_sentences": 3918197,
+  "subtitle_fragments": 976374,
+  "unique_original_subtitle_texts": 974689,
+  "unique_working_subtitle_texts": 974669,
+  "selected_target_ids": 5086,
+  "plot_summaries": 6761,
+  "plot_chunks": 9351,
+  "retrieval_documents": 985725,
+  "group_only_plot_summaries": 2,
+  "eligible_retrieval_documents": 985057,
+  "eligible_unique_subtitle_texts": 974012,
+  "plot_languages": {
+    "en": 5306,
+    "fr": 1,
+    "ru": 1454
+  },
+  "entities": 5943,
+  "selected_sources_with_direct_plot": 4204,
+  "selected_sources_with_direct_ru_plot": 967,
+  "parent_series_with_plot": 835,
+  "pending_mapping_cases": 465,
+  "quarantined_plot_records": 1,
+  "preservation": {
+    "all_original_fields_checked": true,
+    "all_source_row_counts_checked": true,
+    "all_sentence_ordinals_contiguous": true,
+    "all_plot_chunk_offsets_checked": true,
+    "original_inputs_unchanged": true,
+    "document_ids_unique": true
+  },
+  "subtitle_audit": {
+    "subtitle_sentence": {
+      "rows": 3918197,
+      "sources": 5086,
+      "metadata": {
+        "identity": 4634,
+        "unit_metadata": 13941
+      },
+      "incomplete_timing_rows": 939
+    },
+    "subtitle_fragment": {
+      "rows": 976374,
+      "sources": 5086,
+      "metadata": {
+        "identity": 1156,
+        "unit_metadata": 3475
+      },
+      "fragments_with_review_sentences": 4985
+    }
+  },
+  "search_implemented": false,
+  "checks_passed": true
+}

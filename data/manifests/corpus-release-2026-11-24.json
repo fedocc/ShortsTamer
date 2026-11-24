@@ -1,0 +1,95 @@
+{
+  "release_id": "shortstamer-corpus-v1-2026-11-24",
+  "status": "validated",
+  "created_on": "2026-11-24",
+  "build_script_sha256": "834dc60f8efb19ea20185885e9e4994e5d3f0c74d96895552d13d05890f24deb",
+  "authoritative_target_field": "target_id",
+  "retrieval_text_field": "retrieval_text",
+  "input_config_sha256": "000daf7739a80f2feefa7351a88bc7fe363472c3bb972379d588d41b6689d319",
+  "inputs_sha256": {
+    "data/manifests/episode-unit-curation-2026-11-21.json": "f2409418addcb0b517d92e57b3dc9d7de727ee1630c9135408619c7c5c10d05a",
+    "data/manifests/office-subtitle-identity-curation-2026-11-21.json": "af63f0531db4f88d88fec0a2b41cc32523df8012ee778ddf871040a017b405cb",
+    "artifacts/office-identity-2026-11-21/source-catalog-view.jsonl": "fffea67b79e40406e100f32c25bf4dfbc3c7188f4f5044943c4f822b82a6cc88",
+    "artifacts/opensubtitles-ru-recovered-v4/sentences.jsonl.gz": "d2e77efca80771019738ad484ce1be218def88b9f555e693cd5d04d5d29a4c9d",
+    "artifacts/opensubtitles-ru-recovered-v4/fragments.jsonl.gz": "ab1eb94880440654a1009b78d0c2e384e7cf1d8c1d27122cfe80325201fdb84b",
+    "artifacts/plots-v3/plots.jsonl.gz": "5a1377fb44cb3839631142fd1d4c09f5d66e90f1f7e9a65ebabf3901bc355833",
+    "artifacts/plots-v3/plot-chunks.jsonl.gz": "db797e451bba083c803830defb60acc983e2f9073f84b58e91bd866482339175",
+    "artifacts/plots-v3/quarantine.jsonl.gz": "968696c7342cb69d6f432e29976199cb9dc1f534ce819b65cb4c3dff70d9dd24",
+    "data/manifests/episode-unit-dispute-decisions-2026-11-21.jsonl": "61696a6bfcdb3b1fce90160b7a5bd48023bcfe6cadd38764c192a637303abb2c",
+    "data/manifests/corpus-source-addendum-2026-11-24.json": "591e4a760f69e59e4ca71b89ea4b6a0df96c23092b702e46ef374364f26b3f2c",
+    "data/raw/imdb/2026-11-19/selected-titles.json": "4eacd3eb84cfeea05aeea879fc07ec0792ec794308382b5da2fe343ac37effb2"
+  },
+  "files": [
+    {
+      "path": "subtitle-sentences.jsonl.gz",
+      "record_type": "subtitle_sentence",
+      "rows": 3918197,
+      "sha256": "f1b7973776151af201b0678cb2874166234aabe9bfa32b5e2ea62bc89e5a9fbc",
+      "bytes": 296696184
+    },
+    {
+      "path": "subtitle-fragments.jsonl.gz",
+      "record_type": "subtitle_fragment",
+      "rows": 976374,
+      "sha256": "3a18bd7bc19088ed4718d9c105aafe2a7df2b5f267dab3801e57a799cf4a8dec",
+      "bytes": 222994604
+    },
+    {
+      "path": "plot-summaries.jsonl.gz",
+      "record_type": "plot_summary",
+      "rows": 6761,
+      "sha256": "032cd1d3fdbba970b10cf2857c1d3caa6e3ad63422a579b7a49142e0dcca8891",
+      "bytes": 6118510
+    },
+    {
+      "path": "plot-chunks.jsonl.gz",
+      "record_type": "plot_chunk",
+      "rows": 9351,
+      "sha256": "a7aab9b5b308840cd3c79b5b4961d91076a2f43bda41b069e7c7c7932c0af6e6",
+      "bytes": 5150828
+    },
+    {
+      "path": "source-catalog.jsonl",
+      "record_type": "source_catalog",
+      "rows": 5086,
+      "sha256": "1fc1933ca316b907f6f356c5fc3a1d47c759a5b5ddbd0dbcd52bd0cc322bfd6e",
+      "bytes": 5128879
+    },
+    {
+      "path": "entities.jsonl",
+      "record_type": "entity",
+      "rows": 5943,
+      "sha256": "0c1b9afcddea76978828a8250d96d8ed6935f2f34bd6da78a4f835298fefc643",
+      "bytes": 1932662
+    },
+    {
+      "path": "coverage.jsonl",
+      "record_type": "coverage",
+      "rows": 5086,
+      "sha256": "99f140b483a26769119fa3ebe068e41fc4dbf4b6cdad33740674ebe2efb41289",
+      "bytes": 1727545
+    },
+    {
+      "path": "pending-mappings.jsonl",
+      "record_type": "pending_mapping",
+      "rows": 465,
+      "sha256": "b70fec9cbebe9dbd7b8d8f0ab18dee8478f7b8eceb1dd90bf5d05a78211fd95d",
+      "bytes": 403569
+    },
+    {
+      "path": "quarantine.jsonl.gz",
+      "record_type": "quarantine",
+      "rows": 1,
+      "sha256": "7819192021a851ab2dff19e08cd87fae9c359a3d611defc27c6a3b4850144a2b",
+      "bytes": 1493
+    },
+    {
+      "path": "summary.json",
+      "record_type": "summary",
+      "rows": 1,
+      "sha256": "91734b6819105ceb0c5354a86b88b44afc7bb40b747674a969aec62c53aa086f",
+      "bytes": 1544
+    }
+  ],
+  "search_implemented": false
+}

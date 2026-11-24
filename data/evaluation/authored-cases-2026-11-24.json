@@ -1,0 +1,1691 @@
+{
+  "created_on": "2026-11-24",
+  "author": "AI",
+  "scope": "synthetic_text_proxy_not_real_Shorts",
+  "context_exposure": "Assistant has previously audited some Office material and general project data; independence of annotators and real-world sampling is not claimed.",
+  "real_video_used": false,
+  "eligible_for_final_real_world_test": false,
+  "query_authoring_process": "Queries were authored from general story knowledge after reading only candidate catalog metadata. Target subtitle and plot evidence for this selection will be examined after this file is locked. Previously seen Office cases are explicitly tagged.",
+  "cases": [
+    {
+      "case_id": "tt0047396",
+      "category": "present",
+      "media_id": "tt0047396",
+      "target_id": "tt0047396",
+      "title": "Rear Window",
+      "series_imdb_id": null,
+      "family_id": "rear-window",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Фотограф со сломанной ногой наблюдает за соседями из окна и подозревает, что один из них убил жену."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Девушка проникает в квартиру подозреваемого, а её друг может только следить за происходящим из дома напротив."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0054215",
+      "category": "present",
+      "media_id": "tt0054215",
+      "target_id": "tt0054215",
+      "title": "Psycho",
+      "series_imdb_id": null,
+      "family_id": "psycho",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Девушка крадёт деньги и останавливается в мотеле; в душе на неё нападают с ножом."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Парень держит мотель и будто бы живёт со строгой матерью, но в финале выясняется, что он сам изображал её."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0060196",
+      "category": "present",
+      "media_id": "tt0060196",
+      "target_id": "tt0060196",
+      "title": "The Good, the Bad and the Ugly",
+      "series_imdb_id": null,
+      "family_id": "dollars",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Трое стрелков ищут золото на кладбище во время гражданской войны, причём подсказки о тайнике разделены между ними."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Мужчину несколько раз собираются повесить, но его напарник перебивает верёвку выстрелом и забирает награду."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0068646",
+      "category": "present",
+      "media_id": "tt0068646",
+      "target_id": "tt0068646",
+      "title": "The Godfather",
+      "series_imdb_id": null,
+      "family_id": "godfather",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Продюсер просыпается и находит в кровати голову любимой лошади: его убеждают дать роль нужному актёру."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Сын мафиозного босса достаёт спрятанный в туалете пистолет и стреляет в двух собеседников в ресторане."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0071562",
+      "category": "present",
+      "media_id": "tt0071562",
+      "target_id": "tt0071562",
+      "title": "The Godfather Part II",
+      "series_imdb_id": null,
+      "family_id": "godfather",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "На фоне празднования Нового года на Кубе глава мафии понимает, что родной брат его предал."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Показаны две эпохи одной семьи: молодой эмигрант становится доном в Нью-Йорке, а его сын уже управляет большой преступной империей."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0073195",
+      "category": "present",
+      "media_id": "tt0073195",
+      "target_id": "tt0073195",
+      "title": "Jaws",
+      "series_imdb_id": null,
+      "family_id": "jaws",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "После нападений на пляже полицейский, учёный и рыбак выходят в море ловить огромную акулу."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "На курорте опасно купаться, но местные власти не хотят закрывать пляжи и терять отдыхающих."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0073486",
+      "category": "present",
+      "media_id": "tt0073486",
+      "target_id": "tt0073486",
+      "title": "One Flew Over the Cuckoo's Nest",
+      "series_imdb_id": null,
+      "family_id": "cuckoo",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Заключённый оказывается в психиатрической больнице и пытается расшевелить пациентов, конфликтуя со старшей медсестрой."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Крупный молчаливый пациент в конце разбивает окно тяжёлой конструкцией и убегает из лечебницы."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0075314",
+      "category": "present",
+      "media_id": "tt0075314",
+      "target_id": "tt0075314",
+      "title": "Taxi Driver",
+      "series_imdb_id": null,
+      "family_id": "taxi-driver",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Одинокий ночной таксист в Нью-Йорке всё сильнее ненавидит город и решает силой спасти несовершеннолетнюю проститутку."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Мужчина перед зеркалом репетирует разговор с воображаемым противником и тренируется быстро доставать оружие."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0076759",
+      "category": "present",
+      "media_id": "tt0076759",
+      "target_id": "tt0076759",
+      "title": "Star Wars: Episode IV - A New Hope",
+      "series_imdb_id": null,
+      "family_id": "star-wars",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Парень с пустынной планеты получает через маленького робота сообщение принцессы и отправляется спасать её."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Пилоты атакуют огромную боевую станцию, а молодой герой должен попасть в её уязвимое отверстие."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0078748",
+      "category": "present",
+      "media_id": "tt0078748",
+      "target_id": "tt0078748",
+      "title": "Alien",
+      "series_imdb_id": null,
+      "family_id": "alien",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Экипаж космического грузовика исследует сигнал, а потом из груди одного из людей вырывается инопланетное существо."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Женщина пытается спастись с корабля, на котором чудовище по одному убивает членов экипажа."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0088247",
+      "category": "present",
+      "media_id": "tt0088247",
+      "target_id": "tt0088247",
+      "title": "The Terminator",
+      "series_imdb_id": null,
+      "family_id": "terminator",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Из будущего приезжает машина-убийца, чтобы уничтожить женщину до рождения её сына; другой путешественник пытается её защитить."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Официантку по имени Сара преследует человек, который выдерживает пули, а в конце от него остаётся металлический скелет."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0110912",
+      "category": "present",
+      "media_id": "tt0110912",
+      "target_id": "tt0110912",
+      "title": "Pulp Fiction",
+      "series_imdb_id": null,
+      "family_id": "pulp-fiction",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Два наёмника обсуждают обычные вещи по дороге на работу, а затем приходят за загадочным чемоданом."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Девушка после передозировки лежит без сознания, и её спутнику приходится сделать укол адреналина прямо в грудь."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0111161",
+      "category": "present",
+      "media_id": "tt0111161",
+      "target_id": "tt0111161",
+      "title": "The Shawshank Redemption",
+      "series_imdb_id": null,
+      "family_id": "shawshank",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Банкир много лет сидит за убийство жены и незаметно прокладывает путь наружу маленьким молотком за плакатом."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Узник помогает начальству с деньгами, а после побега оборачивает финансовую схему против тюремного начальника."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0118767",
+      "category": "present",
+      "media_id": "tt0118767",
+      "target_id": "tt0118767",
+      "title": "Brother",
+      "series_imdb_id": null,
+      "family_id": "brother",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Парень после армии приезжает к старшему брату в Петербург и постепенно втягивается в заказные убийства."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Данила знакомится с бездомным немцем, слушает рок и пытается разобраться в делах брата, который оказался киллером."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0120338",
+      "category": "present",
+      "media_id": "tt0120338",
+      "target_id": "tt0120338",
+      "title": "Titanic",
+      "series_imdb_id": null,
+      "family_id": "titanic",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Бедный художник и девушка из богатой семьи знакомятся на океанском лайнере перед его столкновением с айсбергом."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Пожилая женщина рассказывает о своей юности на затонувшем корабле, а исследователи разыскивают драгоценный камень."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0133093",
+      "category": "present",
+      "media_id": "tt0133093",
+      "target_id": "tt0133093",
+      "title": "The Matrix",
+      "series_imdb_id": null,
+      "family_id": "matrix",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Хакеру предлагают выбрать таблетку, после чего он узнаёт, что привычный мир является компьютерной симуляцией."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Люди тренируются драться внутри программы, а их противники могут занимать тела обычных прохожих."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0137523",
+      "category": "present",
+      "media_id": "tt0137523",
+      "target_id": "tt0137523",
+      "title": "Fight Club",
+      "series_imdb_id": null,
+      "family_id": "fight-club",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Офисный работник с бессонницей знакомится с торговцем мылом, и вместе они устраивают подпольные драки."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Мужчина постепенно обнаруживает, что харизматичный товарищ, устроивший разрушительный проект, является его второй личностью."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0241527",
+      "category": "present",
+      "media_id": "tt0241527",
+      "target_id": "tt0241527",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "series_imdb_id": null,
+      "family_id": "harry-potter",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Мальчик живёт в чулане у родственников, получает письма от сов и узнаёт, что его ждут в школе волшебников."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Трое школьников проходят мимо трёхголовой собаки и играют в огромные шахматы, чтобы добраться до спрятанного камня."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt1375666",
+      "category": "present",
+      "media_id": "tt1375666",
+      "target_id": "tt1375666",
+      "title": "Inception",
+      "series_imdb_id": null,
+      "family_id": "inception",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Команда проникает в чужие сны и устраивает несколько уровней сна, чтобы внедрить человеку идею."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Пока на одном уровне падает машина, в гостинице на другом исчезает гравитация и героям приходится импровизировать."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0816692",
+      "category": "present",
+      "media_id": "tt0816692",
+      "target_id": "tt0816692",
+      "title": "Interstellar",
+      "series_imdb_id": null,
+      "family_id": "interstellar",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Фермер отправляется через космический проход искать новый дом для человечества, а его дочь остаётся на Земле."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "После короткой высадки на планете с гигантскими волнами космонавты обнаруживают, что для их товарища прошли годы."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0583459",
+      "category": "present",
+      "media_id": "tt0583459",
+      "target_id": "tt0583459",
+      "title": "The One Where Monica Gets a Roommate",
+      "series_imdb_id": "tt0108778",
+      "family_id": "friends",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Девушка в свадебном платье сбегает от жениха и приходит к школьной подруге в кофейню."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "После ухода жены мужчина обсуждает развод с друзьями, а его давняя знакомая начинает самостоятельную жизнь в городе."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0583579",
+      "category": "present",
+      "media_id": "tt0583579",
+      "target_id": "tt0583579",
+      "title": "The One with the Blackout",
+      "series_imdb_id": "tt0108778",
+      "family_id": "friends",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Во время отключения света парень застревает в помещении банкомата с известной моделью и не решается нормально заговорить."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "В квартире погас свет, герой собирается признаться девушке в чувствах, но кот мешает его плану."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0583630",
+      "category": "present",
+      "media_id": "tt0583630",
+      "target_id": "tt0583630",
+      "title": "The One with the Monkey",
+      "series_imdb_id": "tt0108778",
+      "family_id": "friends",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Парень заводит обезьянку, а друзья договариваются встретить Новый год без пар и почти сразу нарушают договорённость."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Все пытаются устроить новогодние свидания вопреки общему обещанию, а у одного из друзей появился питомец Марсель."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0756882",
+      "category": "present",
+      "media_id": "tt0756882",
+      "target_id": "tt0756882",
+      "title": "I, Roommate",
+      "series_imdb_id": "tt0149460",
+      "family_id": "futurama",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Курьер ищет квартиру вместе с роботом, но у них разные представления о нормальном жилье."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Робот из-за антенны мешает телевизору, поэтому друзьям приходится выбирать между совместным жильём и привычками."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0756887",
+      "category": "present",
+      "media_id": "tt0756887",
+      "target_id": "tt0756887",
+      "title": "My Three Suns",
+      "series_imdb_id": "tt0149460",
+      "family_id": "futurama",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Доставщик на жаркой планете выпивает жидкость из бутылки и случайно становится правителем вместо выпитого императора."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Чтобы избавиться от проглоченного жидкого правителя, парень должен заплакать, но вызвать слёзы оказывается непросто."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0664521",
+      "category": "present",
+      "media_id": "tt0664521",
+      "target_id": "tt0664521",
+      "title": "Pilot",
+      "series_imdb_id": "tt0386676",
+      "family_id": "office",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Начальник бумажной фирмы обещает стажёру карьеру и пытается разрядить разговор о возможных сокращениях неудачными шутками."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Сотрудник обнаруживает свой степлер внутри желе и жалуется начальнику на коллегу-шутника."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": true
+    },
+    {
+      "case_id": "tt1752584",
+      "category": "present",
+      "media_id": "tt1752584",
+      "target_id": "episode-group:tt0386676:classy-christmas",
+      "title": "Classy Christmas, Part 1",
+      "series_imdb_id": "tt0386676",
+      "family_id": "office",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Начальник устраивает необычный рождественский праздник, узнав, что в офис возвращается его бывшая возлюбленная."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Офисная снежная дуэль превращается в психологическую войну: в финале один из коллег боится множества снеговиков."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": true
+    },
+    {
+      "case_id": "tt1848619",
+      "category": "present",
+      "media_id": "tt1848619",
+      "target_id": "tt1848619",
+      "title": "Dwight K. Schrute, (Acting) Manager",
+      "series_imdb_id": "tt0386676",
+      "family_id": "office",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Временный начальник приносит в офис оружие, случайно стреляет и теряет свою должность."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Руководитель вводит невероятно длинный код для копировального аппарата и заставляет сотрудников подчиняться новым порядкам."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": true
+    },
+    {
+      "case_id": "tt1848618",
+      "category": "present",
+      "media_id": "tt1848618",
+      "target_id": "tt1848618",
+      "title": "The Inner Circle",
+      "series_imdb_id": "tt0386676",
+      "family_id": "office",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Новый босс показывает сотрудникам жонглирование без мячей и собирает вокруг себя круг любимчиков."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Начальник пытается эффектно сыграть в баскетбол, попадает в больницу, а потом возвращается и говорит невнятно."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": true
+    },
+    {
+      "case_id": "tt0959621",
+      "category": "present",
+      "media_id": "tt0959621",
+      "target_id": "tt0959621",
+      "title": "Pilot",
+      "series_imdb_id": "tt0903747",
+      "family_id": "breaking-bad",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Учитель химии узнаёт о тяжёлой болезни и начинает варить наркотик с бывшим учеником в старом автодоме."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Мужчина в нижнем белье оставляет семье видеопослание посреди пустыни, пока рядом стоит лаборатория на колёсах."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt1683086",
+      "category": "present",
+      "media_id": "tt1683086",
+      "target_id": "tt1683086",
+      "title": "Crawl Space",
+      "series_imdb_id": "tt0903747",
+      "family_id": "breaking-bad",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Мужчина прячется под полом дома за деньгами для побега и начинает истерически смеяться, узнав, что жена их отдала."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Наркобарон в пустыне угрожает человеку расправой над его семьёй, после чего тот пытается срочно организовать исчезновение."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt2301451",
+      "category": "present",
+      "media_id": "tt2301451",
+      "target_id": "tt2301451",
+      "title": "Ozymandias",
+      "series_imdb_id": "tt0903747",
+      "family_id": "breaking-bad",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "После перестрелки в пустыне убивают родственника героя из наркополиции, а бывшего напарника уводят в плен."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "В семье происходит драка с ножом, сын вызывает полицию, а отец забирает маленькую дочь и уезжает."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt1665071",
+      "category": "present",
+      "media_id": "tt1665071",
+      "target_id": "tt1665071",
+      "title": "A Study in Pink",
+      "series_imdb_id": "tt1475582",
+      "family_id": "sherlock",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Детектив и военный врач расследуют смерти, похожие на самоубийства; важной уликой становится розовый чемодан."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Таксист предлагает людям опасную игру с двумя таблетками, а врач вмешивается выстрелом из соседнего здания."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt1480055",
+      "category": "present",
+      "media_id": "tt1480055",
+      "target_id": "tt1480055",
+      "title": "Winter Is Coming",
+      "series_imdb_id": "tt0944947",
+      "family_id": "game-of-thrones",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Мальчик забирается на башню, видит тайную связь взрослых, и один из них сталкивает его вниз."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Правитель приезжает к старому другу на север и предлагает ему высокую должность, а за стеной уже происходит что-то страшное."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt2178784",
+      "category": "present",
+      "media_id": "tt2178784",
+      "target_id": "tt2178784",
+      "title": "The Rains of Castamere",
+      "series_imdb_id": "tt0944947",
+      "family_id": "game-of-thrones",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "На свадьбе хозяева нарушают гостеприимство и убивают короля с его близкими под знакомую мрачную мелодию."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Девочка почти добралась до семьи на свадьбе, но её спутник уводит её от места, где началась массовая расправа."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt2169080",
+      "category": "present",
+      "media_id": "tt2169080",
+      "target_id": "tt2169080",
+      "title": "Pilot",
+      "series_imdb_id": "tt2861424",
+      "family_id": "rick-and-morty",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Учёный тащит внука за необычными семенами в другое измерение и заставляет пронести их через контроль нелегальным способом."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "У мальчика на время резко повышается интеллект из-за спрятанных внутри него семян, но действие быстро заканчивается."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt5218268",
+      "category": "present",
+      "media_id": "tt5218268",
+      "target_id": "tt5218268",
+      "title": "Pickle Rick",
+      "series_imdb_id": "tt2861424",
+      "family_id": "rick-and-morty",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Учёный превращается в огурец, чтобы избежать семейного разговора с психотерапевтом, и оказывается в канализации."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Живой огурец собирает себе тело из останков крыс, пока его семья отдельно сидит на приёме у специалиста."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt3866650",
+      "category": "present",
+      "media_id": "tt3866650",
+      "target_id": "tt3866650",
+      "title": "Five-O",
+      "series_imdb_id": "tt3032476",
+      "family_id": "better-call-saul",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Бывший полицейский рассказывает невестке, как продажные коллеги втянули его сына в коррупцию и затем убили."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Пожилой мужчина после гибели сына выслеживает двух полицейских, притворившись пьяным и безобидным."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt4593118",
+      "category": "present",
+      "media_id": "tt4593118",
+      "target_id": "tt4593118",
+      "title": "Chapter One: The Vanishing of Will Byers",
+      "series_imdb_id": "tt4574334",
+      "family_id": "stranger-things",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "Мальчик исчезает по дороге домой после игры с друзьями, а рядом с городом из лаборатории сбегает девочка."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Компания школьников ищет пропавшего друга и встречает в лесу девочку с бритой головой, почти ничего не объясняющую."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt5719536",
+      "category": "present",
+      "media_id": "tt5719536",
+      "target_id": "tt5719536",
+      "title": "Chicanery",
+      "series_imdb_id": "tt3032476",
+      "family_id": "better-call-saul",
+      "queries": [
+        {
+          "kind": "scene_description",
+          "text": "На слушании адвокат незаметно подсовывает брату батарейку и показывает, что его болезненная реакция на электричество устроена сложнее, чем он утверждает."
+        },
+        {
+          "kind": "colloquial_description",
+          "text": "Брат адвоката срывается на заседании и вместо спокойных показаний начинает эмоционально перечислять его старые проступки."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0088763",
+      "category": "absent",
+      "media_id": "tt0088763",
+      "title": "Back to the Future",
+      "family_id": "back-to-future",
+      "reference_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Подросток попадает в прошлое на машине времени и должен помочь собственным родителям влюбиться."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Для возвращения домой герой использует удар молнии в городские часы, а перед этим играет на школьном балу."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0107048",
+      "category": "absent",
+      "media_id": "tt0107048",
+      "title": "Groundhog Day",
+      "family_id": "groundhog",
+      "reference_url": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Телеведущий приезжает на праздник с сурком и начинает бесконечно проживать один и тот же день."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Мужчина каждый раз просыпается под одну песню, знает всех жителей городка и постепенно учится менять своё поведение."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0120382",
+      "category": "absent",
+      "media_id": "tt0120382",
+      "title": "The Truman Show",
+      "family_id": "truman",
+      "reference_url": "https://en.wikipedia.org/wiki/The_Truman_Show",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Мужчина обнаруживает, что весь его город является декорацией, а знакомые люди участвуют в телешоу о его жизни."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Герой плывёт к краю своего мира, сталкивается с нарисованным небом и находит выход из огромной студии."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0120689",
+      "category": "absent",
+      "media_id": "tt0120689",
+      "title": "The Green Mile",
+      "family_id": "green-mile",
+      "reference_url": "https://en.wikipedia.org/wiki/The_Green_Mile_(film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Огромный заключённый в камере смертников обладает даром исцелять и забирает чужую боль на себя."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Надзиратель знакомится с необычным осуждённым, который оживляет мышонка и оказывается совсем не похож на преступника из обвинения."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0172495",
+      "category": "absent",
+      "media_id": "tt0172495",
+      "title": "Gladiator",
+      "family_id": "gladiator",
+      "reference_url": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Преданный римский полководец становится рабом и бойцом арены, чтобы отомстить императору за семью."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Император вынужден лично выйти на арену против бывшего генерала, которого публика теперь знает как гладиатора."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0482571",
+      "category": "absent",
+      "media_id": "tt0482571",
+      "title": "The Prestige",
+      "family_id": "prestige",
+      "reference_url": "https://en.wikipedia.org/wiki/The_Prestige_(film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Два иллюзиониста разрушают жизни друг друга, соревнуясь в трюке с исчезновением и появлением человека."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "За похожими фокусами скрываются разные секреты: один артист делит жизнь с близнецом, другой пользуется опасной машиной."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0209144",
+      "category": "absent",
+      "media_id": "tt0209144",
+      "title": "Memento",
+      "family_id": "memento",
+      "reference_url": "https://en.wikipedia.org/wiki/Memento_(film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Мужчина не удерживает новые воспоминания и ищет убийцу жены с помощью полароидов, записок и татуировок."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "История расследования показана в необычном порядке, а герой может сам себе оставить ложную подсказку на собственном теле."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0245429",
+      "category": "absent",
+      "media_id": "tt0245429",
+      "title": "Spirited Away",
+      "family_id": "spirited-away",
+      "reference_url": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Родители девочки превращаются в свиней, а ей приходится работать в бане для духов, чтобы их спасти."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Девочка теряет своё имя у хозяйки волшебной купальни и пытается помочь мальчику, который бывает драконом."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0382932",
+      "category": "absent",
+      "media_id": "tt0382932",
+      "title": "Ratatouille",
+      "family_id": "ratatouille",
+      "reference_url": "https://en.wikipedia.org/wiki/Ratatouille",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Крыса мечтает стать поваром и управляет движениями неопытного кухонного работника, спрятавшись у него под колпаком."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Суровый ресторанный критик пробует простое овощное блюдо, которое неожиданно возвращает его в детство."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0910970",
+      "category": "absent",
+      "media_id": "tt0910970",
+      "title": "WALL-E",
+      "family_id": "wall-e",
+      "reference_url": "https://en.wikipedia.org/wiki/WALL-E",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "На покинутой Земле робот собирает мусор и находит растение, которое может вернуть людей домой."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Маленький робот летит за белой летающей подругой на корабль, где люди почти не ходят и живут в креслах."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt1049413",
+      "category": "absent",
+      "media_id": "tt1049413",
+      "title": "Up",
+      "family_id": "up",
+      "reference_url": "https://en.wikipedia.org/wiki/Up_(2009_film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Пожилой мужчина привязывает к дому множество воздушных шаров и улетает, случайно прихватив мальчика-скаута."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Летающий дом нужно довести до водопада, но путешественникам мешает охотник с собаками, умеющими говорить через ошейники."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0266543",
+      "category": "absent",
+      "media_id": "tt0266543",
+      "title": "Finding Nemo",
+      "family_id": "finding-nemo",
+      "reference_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Рыба-отец ищет сына, которого поймал дайвер, а помогает ему забывчивая попутчица."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Пойманный маленький клоун живёт в аквариуме у дантиста и вместе с другими рыбами придумывает побег."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0126029",
+      "category": "absent",
+      "media_id": "tt0126029",
+      "title": "Shrek",
+      "family_id": "shrek",
+      "reference_url": "https://en.wikipedia.org/wiki/Shrek",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Огр соглашается спасти принцессу для низкорослого правителя, чтобы тот убрал сказочных существ с его болота."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Говорящий осёл сопровождает огра к башне с драконом, а спасённая принцесса по ночам скрывает необычный облик."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0468569",
+      "category": "absent",
+      "media_id": "tt0468569",
+      "title": "The Dark Knight",
+      "family_id": "batman",
+      "reference_url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Преступник в гриме ставит людей перед жестокими выборами и минирует два парома, предлагая пассажирам взорвать друг друга."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Прокурор после трагедии получает ожог половины лица и начинает решать судьбы людей подбрасыванием монеты."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0120737",
+      "category": "absent",
+      "media_id": "tt0120737",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "family_id": "lord-of-rings",
+      "reference_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Небольшой хранитель кольца покидает деревню, к нему присоединяется отряд, чтобы не дать тёмному властелину вернуть артефакт."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "В подземном городе волшебник удерживает огненное чудовище на мосту и падает вместе с ним в пропасть."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0109830",
+      "category": "absent",
+      "media_id": "tt0109830",
+      "title": "Forrest Gump",
+      "family_id": "forrest-gump",
+      "reference_url": "https://en.wikipedia.org/wiki/Forrest_Gump",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Простодушный мужчина на остановке рассказывает незнакомцам, как был спортсменом, воевал и разбогател на ловле креветок."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Герой с ортопедическими скобами начинает быстро бегать, а позже много лет возвращается к любви к своей подруге детства."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0211915",
+      "category": "absent",
+      "media_id": "tt0211915",
+      "title": "Amélie",
+      "family_id": "amelie",
+      "reference_url": "https://en.wikipedia.org/wiki/Amélie",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Девушка из парижского кафе находит в квартире коробочку детских сокровищ и начинает тайно помогать окружающим."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Парижанка собирает странные подсказки вокруг фотографий из автоматов и долго не решается открыто познакомиться с мужчиной."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt1675434",
+      "category": "absent",
+      "media_id": "tt1675434",
+      "title": "The Intouchables",
+      "family_id": "intouchables",
+      "reference_url": "https://en.wikipedia.org/wiki/The_Intouchables",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Богатый парализованный мужчина нанимает помощника с трудным прошлым, и между ними возникает неожиданная дружба."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Помощник сажает своего подопечного в быструю машину, а при встрече с полицией они изображают медицинскую чрезвычайную ситуацию."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt6751668",
+      "category": "absent",
+      "media_id": "tt6751668",
+      "title": "Parasite",
+      "family_id": "parasite",
+      "reference_url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Бедная семья по очереди устраивается работать в богатый дом и скрывает, что все они родственники."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "После возвращения прежней домработницы выясняется, что в тайном помещении дома уже давно прячется ещё один человек."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "tt0099785",
+      "category": "absent",
+      "media_id": "tt0099785",
+      "title": "Home Alone",
+      "family_id": "home-alone",
+      "reference_url": "https://en.wikipedia.org/wiki/Home_Alone",
+      "queries": [
+        {
+          "kind": "out_of_catalog_description",
+          "text": "Большая семья улетает на Рождество и случайно оставляет маленького сына дома, где он отбивается от двух грабителей."
+        },
+        {
+          "kind": "out_of_catalog_scene",
+          "text": "Ребёнок ставит ловушки в пустом доме, а взрослые родственники в это время пытаются вернуться из поездки в Париж."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:greeting",
+      "category": "underspecified",
+      "family_id": "ambiguous:greeting",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Он здоровается с женщиной у двери."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Привет, давно не виделись. Как дела?"
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:departure",
+      "category": "underspecified",
+      "family_id": "ambiguous:departure",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Мужчина прощается и выходит из комнаты."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Мне пора. Увидимся позже."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:danger",
+      "category": "underspecified",
+      "family_id": "ambiguous:danger",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Кто-то говорит, что здесь опасно."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Уходи отсюда, пока не поздно."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:car",
+      "category": "underspecified",
+      "family_id": "ambiguous:car",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Они садятся в машину и уезжают."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Парень едет по дороге за рулём."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:shop",
+      "category": "underspecified",
+      "family_id": "ambiguous:shop",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Человек заходит в магазин что-то купить."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Девушка расплачивается на кассе."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:food",
+      "category": "underspecified",
+      "family_id": "ambiguous:food",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Люди сидят за столом и ужинают."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Она предлагает ему поесть."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:phone",
+      "category": "underspecified",
+      "family_id": "ambiguous:phone",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Парень отвечает на телефонный звонок."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Женщина кому-то звонит и ждёт ответа."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:relationship",
+      "category": "underspecified",
+      "family_id": "ambiguous:relationship",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Они обсуждают свои отношения."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Я больше не хочу с тобой спорить."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:keys",
+      "category": "underspecified",
+      "family_id": "ambiguous:keys",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Человек ищет ключи от квартиры."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Ты не видел мои ключи?"
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:police",
+      "category": "underspecified",
+      "family_id": "ambiguous:police",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Приезжает полиция и задаёт вопросы."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Нужно сообщить об этом в полицию."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:pursuit",
+      "category": "underspecified",
+      "family_id": "ambiguous:pursuit",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Герой убегает, а другие бегут следом."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Кто-то пытается скрыться от погони."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:family",
+      "category": "underspecified",
+      "family_id": "ambiguous:family",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Сын спорит с отцом дома."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Они разговаривают о своей семье."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:door",
+      "category": "underspecified",
+      "family_id": "ambiguous:door",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Девушка слышит стук в дверь."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Кто там? Заходите, открыто."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:time",
+      "category": "underspecified",
+      "family_id": "ambiguous:time",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Один человек просит другого поторопиться."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Мы опаздываем, надо идти."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:sleep",
+      "category": "underspecified",
+      "family_id": "ambiguous:sleep",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Мужчина просыпается утром и смотрит на часы."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Девушка говорит, что хочет спать."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:work",
+      "category": "underspecified",
+      "family_id": "ambiguous:work",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Начальник вызывает сотрудника к себе."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "На работе обсуждают важное задание."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:money",
+      "category": "underspecified",
+      "family_id": "ambiguous:money",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Кто-то просит одолжить денег."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Он говорит, что ему срочно нужны деньги."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:hospital",
+      "category": "underspecified",
+      "family_id": "ambiguous:hospital",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Человека привозят в больницу."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Врач разговаривает с пациентом."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:rain",
+      "category": "underspecified",
+      "family_id": "ambiguous:rain",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Люди стоят под дождём на улице."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Она берёт зонт и выходит из дома."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    },
+    {
+      "case_id": "ambiguous:school",
+      "category": "underspecified",
+      "family_id": "ambiguous:school",
+      "queries": [
+        {
+          "kind": "underspecified_scene",
+          "text": "Учитель задаёт вопрос школьнику."
+        },
+        {
+          "kind": "underspecified_phrase",
+          "text": "Ребята разговаривают после урока."
+        }
+      ],
+      "authorship": "AI_original_synthetic",
+      "written_before_target_evidence_review": true,
+      "label_note": "Недостаточно отличительных сведений для единственного названия; список всех возможных произведений не утверждается.",
+      "prior_project_context_exposure": false
+    }
+  ]
+}

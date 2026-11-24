@@ -1,0 +1,2046 @@
+{
+  "dataset_id": "shortstamer-evaluation-proxy-v1-2026-11-24",
+  "created_on": "2026-11-24",
+  "corpus_release_id": "shortstamer-corpus-v1-2026-11-24",
+  "real_Shorts_used": false,
+  "eligible_for_final_real_world_test": false,
+  "authorship": "AI_synthetic_and_explicit_corpus_quotes",
+  "independent_annotators": false,
+  "authoring_commit": "38d88b7",
+  "seed": 20261124,
+  "inputs_sha256": {
+    "data/evaluation/authored-cases-2026-11-24.json": "37145da04dd0244cf00a5db5a947158e55aa119020bfd6608b8e9eb8a7c78074",
+    "artifacts/evaluation-proxy-2026-11-24/authoring-lock.json": "eb711fb06b00a4f834608be57b2f9e62629a45f6c0aca0161be5cdccaeea1af9",
+    "artifacts/evaluation-proxy-2026-11-24/case-splits.json": "d117707c8501525166bd84502c2dd8a14975a622293d8bb3671842232c6a04d1",
+    "artifacts/evaluation-proxy-2026-11-24/selected-positive-witnesses.json": "fe186f5abb6f7df1c011a1cba9c6e570ee7e37d1f4a2752f7d4a15ef4cc04ae0",
+    "artifacts/evaluation-proxy-2026-11-24/plot-summaries-selected.jsonl": "13b19a3119f7ee5982380d3ec590f70390bea1923bf7235788c4c6bd736d2106",
+    "artifacts/evaluation-proxy-2026-11-24/subtitle-fragments-selected.jsonl": "5a165ebd9cdf46bb2c628956e4037ef478bcc2af84bdcb15903a98cde65569f3",
+    "artifacts/evaluation-proxy-2026-11-24/subtitle-sentences-selected.jsonl": "368a8f3e43512e8eb5ce16890288d601d2991748941ee9ff3550ded72549a9ab",
+    "artifacts/evaluation-proxy-2026-11-24/negative-witnesses.json": "d7b64f183afd8f5ffc99aae3e437f98fc9237f23e5e74a020fe57262da79ade5",
+    "artifacts/evaluation-proxy-2026-11-24/external-identity-claims.json": "60b00a39dd78fa0b4be7ac1bea458f95fc15e7d59bc515f5176e2c93eb0a7179",
+    "artifacts/evaluation-proxy-2026-11-24/external-reference-corrections.json": "fdecf1dbbfe944987c4e4119972574e72a0437694d03d40c52e79fa13ea98e3e",
+    "artifacts/evaluation-proxy-2026-11-24/absent-imdb-records.json": "f808bdb5ff6cb7319e8b21f223a477c674d800acdf593c3fba39af037d48df6e",
+    "artifacts/shortstamer-corpus-v1-2026-11-24/manifest.json": "cee39345b7d98479287bdd2f4234ac6de92a819cbcbe8c22b20206745bc792d4"
+  },
+  "query_revisions_after_evidence_review": [
+    {
+      "case_id": "tt0664521",
+      "query_index": 0,
+      "text": "Начальник бумажной фирмы знакомит новичка с офисом и пытается разрядить разговор о возможных сокращениях неудачными шутками.",
+      "reason": "Убрано неподтверждённое обещание стажёру карьеры. Оригинальный черновик сохранён; исправление сделано после сверки сюжета.",
+      "source_document_id": "wikipedia-en:4113645:1386306954:Plot:tt0664521:76c5a9e16772"
+    },
+    {
+      "case_id": "tt5719536",
+      "query_index": 0,
+      "text": "На слушании адвокат через сообщника незаметно подсовывает брату батарейку и показывает, что его болезненная реакция на электричество устроена сложнее, чем он утверждает.",
+      "reason": "Батарейку физически кладёт Хьюэлл по плану Джимми; уточнён исполнитель. Оригинальный черновик сохранён.",
+      "source_document_id": "wikipedia-en:54031109:1383480531:Plot:tt5719536:431fd123ce2a"
+    }
+  ],
+  "positive_witnesses": [
+    {
+      "case_id": "tt0047396",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:116512:148486741:Сюжет:tt0047396:32ac59801ae2",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 460,
+      "anchor_start": 143,
+      "anchor_end": 150,
+      "witness_sha256": "e7b94b3bb674a0121903958a33bdcd40fc3241c1a7743dd9eccdea4f24401337",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0047396",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:116512:148486741:Сюжет:tt0047396:32ac59801ae2",
+      "field": "plot_text",
+      "char_start": 1425,
+      "char_end": 1905,
+      "anchor_start": 1585,
+      "anchor_end": 1595,
+      "witness_sha256": "5857ab526bc334f8b9c5ecda152554cf0cdae8bf1a41d809d89c77c548ad96d6",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0054215",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:98981:154897465:Сюжет:tt0054215:d491111132e8",
+      "field": "plot_text",
+      "char_start": 1995,
+      "char_end": 2468,
+      "anchor_start": 2155,
+      "anchor_end": 2158,
+      "witness_sha256": "490fd3eee0ae5692ec92ba689c6e8976e8a62581046ea23cb0db037cd9693b74",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0054215",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:98981:154897465:Сюжет:tt0054215:d491111132e8",
+      "field": "plot_text",
+      "char_start": 3728,
+      "char_end": 4205,
+      "anchor_start": 3888,
+      "anchor_end": 3895,
+      "witness_sha256": "7da3e34ec75e9625605ab2c3906101f2e02bcfaf022c3ae03e238d448ad7423c",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0060196",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109993:156027464:Сюжет:tt0060196:ad1aef394c40",
+      "field": "plot_text",
+      "char_start": 1930,
+      "char_end": 2407,
+      "anchor_start": 2090,
+      "anchor_end": 2097,
+      "witness_sha256": "003aa49243cce8ba203de12ff0bfd945d8a378357f2020115dd2b601dd386605",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0060196",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109993:156027464:Сюжет:tt0060196:ad1aef394c40",
+      "field": "plot_text",
+      "char_start": 943,
+      "char_end": 1418,
+      "anchor_start": 1103,
+      "anchor_end": 1108,
+      "witness_sha256": "7c4d1a509bcec4da916bf26156db5ad69a91f36a4954eacfc496ce75bd17859e",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0068646",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:110062:156230594:Сюжет:tt0068646:c16318163dc1",
+      "field": "plot_text",
+      "char_start": 1550,
+      "char_end": 2098,
+      "anchor_start": 1690,
+      "anchor_end": 1698,
+      "witness_sha256": "f8d6470149926026bcc4f5e0761447d138292d7c14209392a4d7fe7b51e086bc",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0068646",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "cmu:2466773:tt0068646:e92544d71d19",
+      "field": "plot_text",
+      "char_start": 1369,
+      "char_end": 1849,
+      "anchor_start": 1529,
+      "anchor_end": 1539,
+      "witness_sha256": "6885ef1a8af3822edcbf897edde561f7ec4d1c09a28857506d07b782f1294425",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0071562",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:110063:154551728:Сюжет:tt0071562:5acd562561f8",
+      "field": "plot_text",
+      "char_start": 4357,
+      "char_end": 4903,
+      "anchor_start": 4497,
+      "anchor_end": 4503,
+      "witness_sha256": "65bda8e8c93f1caa3607d53e6d8991dd7d087bf89205642c47764fd28a1c99b8",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0071562",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:110063:154551728:Сюжет:tt0071562:5acd562561f8",
+      "field": "plot_text",
+      "char_start": 1066,
+      "char_end": 1543,
+      "anchor_start": 1226,
+      "anchor_end": 1233,
+      "witness_sha256": "e3fe94586b63d55dec9282f1853e4a07adad1e13155c98e15f4326625ab902c7",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0073195",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109908:155210913:Сюжет:tt0073195:200a836a587e",
+      "field": "plot_text",
+      "char_start": 1361,
+      "char_end": 1836,
+      "anchor_start": 1521,
+      "anchor_end": 1526,
+      "witness_sha256": "92d71c793579a0664f974dbc844cea1fee4be8ff97f97c251875b7eed27296e2",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0073195",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109908:155210913:Сюжет:tt0073195:200a836a587e",
+      "field": "plot_text",
+      "char_start": 605,
+      "char_end": 1078,
+      "anchor_start": 765,
+      "anchor_end": 768,
+      "witness_sha256": "80e1238052afe305ccb782a0e773b051480742cf6567db596505c98d45fe5e2f",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0073486",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109897:155568379:Сюжет:tt0073486:99a16f1c676d",
+      "field": "plot_text",
+      "char_start": 191,
+      "char_end": 667,
+      "anchor_start": 351,
+      "anchor_end": 357,
+      "witness_sha256": "d28d9f5ed8f4c36201759d9b33ccb4c22e4e59c098a69a06b168c0559920f08f",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0073486",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109897:155568379:Сюжет:tt0073486:99a16f1c676d",
+      "field": "plot_text",
+      "char_start": 4530,
+      "char_end": 4792,
+      "anchor_start": 4670,
+      "anchor_end": 4674,
+      "witness_sha256": "f46414df20d398daf7480931eb3bea851ec4667a1a1922ea79100906956920c2",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0075314",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:110384:154164217:Сюжет:tt0075314:0bd4d37ffcb2",
+      "field": "plot_text",
+      "char_start": 984,
+      "char_end": 1459,
+      "anchor_start": 1144,
+      "anchor_end": 1149,
+      "witness_sha256": "8c20c62dd8e9cec3c0e4ca6503f8a43091d5ae6c356a76f21a984418ab3c6256",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0075314",
+      "query_index": 1,
+      "source_type": "subtitle",
+      "document_id": "tt0075314:1954386526:1024:1032",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 161,
+      "anchor_start": 0,
+      "anchor_end": 50,
+      "witness_sha256": "b438cdf0f7732a229350efc358126857cb02da6934a6b651507fc31d53d97297",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Реплики зеркальной репетиции; визуальное положение героя не описано в субтитрах."
+    },
+    {
+      "case_id": "tt0076759",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:196608:155879922:Сюжет:tt0076759:2b13910c0a41",
+      "field": "plot_text",
+      "char_start": 253,
+      "char_end": 726,
+      "anchor_start": 413,
+      "anchor_end": 416,
+      "witness_sha256": "dfb2058ab14353dbc5cc86b8447283c15cbbb7e70babc15f2d2ff8ecf2b741b4",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0076759",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:196608:155879922:Сюжет:tt0076759:2b13910c0a41",
+      "field": "plot_text",
+      "char_start": 5318,
+      "char_end": 5792,
+      "anchor_start": 5478,
+      "anchor_end": 5482,
+      "witness_sha256": "2a324236347df04ab5db198a59c352221fceb81d0696651d2b565b033d25537d",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0078748",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "cmu:23487440:tt0078748:5bfdf36a6e26",
+      "field": "plot_text",
+      "char_start": 2165,
+      "char_end": 2640,
+      "anchor_start": 2325,
+      "anchor_end": 2330,
+      "witness_sha256": "6f26d302a77010791334a8f16fd1a4bd69859aea22771709705c491917e69a93",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0078748",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:109961:155755327:Сюжет:tt0078748:30c74249fabd",
+      "field": "plot_text",
+      "char_start": 5176,
+      "char_end": 5656,
+      "anchor_start": 5336,
+      "anchor_end": 5346,
+      "witness_sha256": "3b0c7c20fd1c49acd5f4fbcfb88972c84604ae9d26ccb8b18c4f936b4de16f6a",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0088247",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:14752:155650617:Сюжет:tt0088247:38282eed6c22",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 333,
+      "anchor_start": 18,
+      "anchor_end": 23,
+      "witness_sha256": "0304c4fddbc7b548c293967da5db6fc0630da66e5ec278faa55e6920da8e27c1",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0088247",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:14752:155650617:Сюжет:tt0088247:38282eed6c22",
+      "field": "plot_text",
+      "char_start": 649,
+      "char_end": 1122,
+      "anchor_start": 809,
+      "anchor_end": 812,
+      "witness_sha256": "1e5176389c59ab94f859996982a63ef17708efa8c2cdefd387fc5d9549cc50b9",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0110912",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:115383:155497636:Сюжет:tt0110912:96e5d89b652f",
+      "field": "plot_text",
+      "char_start": 1027,
+      "char_end": 1504,
+      "anchor_start": 1187,
+      "anchor_end": 1194,
+      "witness_sha256": "9f66324c15a98ff679d16f3a20ab2f71d1ea9aa8b9778373ca5140a6eb2ca03e",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0110912",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:115383:155497636:Сюжет:tt0110912:96e5d89b652f",
+      "field": "plot_text",
+      "char_start": 5663,
+      "char_end": 6142,
+      "anchor_start": 5823,
+      "anchor_end": 5832,
+      "witness_sha256": "3149e10d52ae4ec21061774656b4cfa7dbd2fbec1022d49ca4e81b721599bb70",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0111161",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:115289:155511541:Сюжет:tt0111161:f9ebb30aed1e",
+      "field": "plot_text",
+      "char_start": 6275,
+      "char_end": 6751,
+      "anchor_start": 6435,
+      "anchor_end": 6441,
+      "witness_sha256": "23f4c8cdc3a0c17c26f99cf864bd8dcf9bc1c41b2b8301014e7bd69f179127b4",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0111161",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:115289:155511541:Сюжет:tt0111161:f9ebb30aed1e",
+      "field": "plot_text",
+      "char_start": 2384,
+      "char_end": 2931,
+      "anchor_start": 2524,
+      "anchor_end": 2531,
+      "witness_sha256": "6f207fca71e5c188e0f70af73d0f218994464e55abc0aa9952e46fc20635fd32",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0118767",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "cmu:2502339:tt0118767:bc445a6a8faa",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 352,
+      "anchor_start": 38,
+      "anchor_end": 42,
+      "witness_sha256": "716843673eb6f6f051429e2f71f7b656bc367c8082f230bbcdd9804b4565a9c8",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0118767",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "cmu:2502339:tt0118767:bc445a6a8faa",
+      "field": "plot_text",
+      "char_start": 635,
+      "char_end": 1111,
+      "anchor_start": 795,
+      "anchor_end": 801,
+      "witness_sha256": "67258b3ac4cecc5e5612828a61d15fa12a7d1faa042211171d805f937922a125",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0120338",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:263587:156202347:Сюжет:tt0120338:44f6e525756d",
+      "field": "plot_text",
+      "char_start": 4129,
+      "char_end": 4606,
+      "anchor_start": 4289,
+      "anchor_end": 4296,
+      "witness_sha256": "82ce24e994f3965ba321def1c1495f69393f19e6781ec414253bce3569c7efe3",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0120338",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:263587:156202347:Сюжет:tt0120338:44f6e525756d",
+      "field": "plot_text",
+      "char_start": 936,
+      "char_end": 1411,
+      "anchor_start": 1096,
+      "anchor_end": 1101,
+      "witness_sha256": "e339bc5905ce5cd01d2d451016a7e77266af4f3db4bceb381574f0db86b097ef",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0133093",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:42958:156113195:Сюжет:tt0133093:6616f9624e98",
+      "field": "plot_text",
+      "char_start": 2640,
+      "char_end": 3116,
+      "anchor_start": 2800,
+      "anchor_end": 2806,
+      "witness_sha256": "25b0f2e317f79e9aba8275be48564a0b25bb5e2c4a46bf40984bad1be540fc5e",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0133093",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:42958:156113195:Сюжет:tt0133093:6616f9624e98",
+      "field": "plot_text",
+      "char_start": 69,
+      "char_end": 544,
+      "anchor_start": 229,
+      "anchor_end": 234,
+      "witness_sha256": "a607759c7238db50faf17b1a463a85624753594659ebb8a285bf6c8109020747",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0137523",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:45701:156198165:Сюжет:tt0137523:32e4c9b5f8f5",
+      "field": "plot_text",
+      "char_start": 789,
+      "char_end": 1265,
+      "anchor_start": 949,
+      "anchor_end": 955,
+      "witness_sha256": "5c4806ccce97d45b624681e0aed371d6cd368f9e78700fe4cef9e821441776e3",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0137523",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:45701:156198165:Сюжет:tt0137523:32e4c9b5f8f5",
+      "field": "plot_text",
+      "char_start": 5099,
+      "char_end": 5645,
+      "anchor_start": 5239,
+      "anchor_end": 5245,
+      "witness_sha256": "ffed72cb04af9676c5c1bb1155274ff14098ea5ca7d01bd8bbd621bd4b062b2f",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0241527",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:191148:156248032:Сюжет:tt0241527:2bca255df55f",
+      "field": "plot_text",
+      "char_start": 61,
+      "char_end": 536,
+      "anchor_start": 221,
+      "anchor_end": 226,
+      "witness_sha256": "4110124711a575737dbaef4de31006948615e149bc02f69d14f426b4eae01c17",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0241527",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:191148:156248032:Сюжет:tt0241527:2bca255df55f",
+      "field": "plot_text",
+      "char_start": 4557,
+      "char_end": 5033,
+      "anchor_start": 4717,
+      "anchor_end": 4723,
+      "witness_sha256": "040548ef6963b08a611abfea10cf39b2cee5307a1178a5b9be0ad68d056c4cd6",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1375666",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:1844876:156263858:Сюжет:tt1375666:07d65f5cfc0b",
+      "field": "plot_text",
+      "char_start": 188,
+      "char_end": 663,
+      "anchor_start": 348,
+      "anchor_end": 353,
+      "witness_sha256": "01be71344ed10665de727ddd0955bc96881a84e46581e842737070a4ba02ae7b",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1375666",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:1844876:156263858:Сюжет:tt1375666:07d65f5cfc0b",
+      "field": "plot_text",
+      "char_start": 3090,
+      "char_end": 3568,
+      "anchor_start": 3250,
+      "anchor_end": 3258,
+      "witness_sha256": "f2ac887d12ddd2efade3a9ef556aba4ac482072d560e2e2a65278f333c6ca73c",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0816692",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:4463106:156113896:Сюжет:tt0816692:f44e8600b7fb",
+      "field": "plot_text",
+      "char_start": 171,
+      "char_end": 647,
+      "anchor_start": 331,
+      "anchor_end": 337,
+      "witness_sha256": "6dacde976d6e72889bedc58cf22ab063c8ff299e485140aff51761bc7110cfab",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0816692",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:4463106:156113896:Сюжет:tt0816692:f44e8600b7fb",
+      "field": "plot_text",
+      "char_start": 2562,
+      "char_end": 3034,
+      "anchor_start": 2722,
+      "anchor_end": 2724,
+      "witness_sha256": "db85aab35e4a5d1fe50da66a865fcf73b2c406b6c784e1597a8ffdaca09ede77",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0583459",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:508473:154587473:Сюжет:tt0583459:01def0a53b37",
+      "field": "plot_text",
+      "char_start": 503,
+      "char_end": 977,
+      "anchor_start": 663,
+      "anchor_end": 667,
+      "witness_sha256": "ac89ea5828bf371810a74b22d60d2c3549e5ec7fc4c52145cbfeca4ab2ff4125",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0583459",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:508473:154587473:Сюжет:tt0583459:01def0a53b37",
+      "field": "plot_text",
+      "char_start": 403,
+      "char_end": 878,
+      "anchor_start": 563,
+      "anchor_end": 568,
+      "witness_sha256": "8a77b25474b3f39eecf295831aaa14421af05041b0560ebc33bf441d6b4e6b32",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0583579",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "tvmaze:episode:40652:tt0583579:00ae2c206642",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 108,
+      "anchor_start": 32,
+      "anchor_end": 35,
+      "witness_sha256": "00ae2c206642e3a8a7c94293aa1b946d30b5d595c27b3414afe74949dae8a10a",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0583579",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:7590172:148639745:Сюжет:tt0583579:90d45534812c",
+      "field": "plot_text",
+      "char_start": 1580,
+      "char_end": 2053,
+      "anchor_start": 1740,
+      "anchor_end": 1743,
+      "witness_sha256": "0a049666460853ea8b19b33129d36a312b968232e05f46f57b812d776a6fb1c3",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0583630",
+      "query_index": 0,
+      "source_type": "subtitle",
+      "document_id": "tt0583630:1954287659:52:60",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 199,
+      "anchor_start": 151,
+      "anchor_end": 160,
+      "witness_sha256": "fd36fe9120d4d9366139520317f9b70972ee17e371d076f8aae05a625b97d5ce",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0583630",
+      "query_index": 1,
+      "source_type": "subtitle",
+      "document_id": "tt0583630:1954287659:16:24",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 153,
+      "anchor_start": 83,
+      "anchor_end": 89,
+      "witness_sha256": "b87450ddc644a6d990f4b5e1e0f7cfe5fe757bfcb11560049c5e207a6b0fa385",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0756882",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:348773:151384211:Содержание:tt0756882:1f230894e54a",
+      "field": "plot_text",
+      "char_start": 115,
+      "char_end": 592,
+      "anchor_start": 275,
+      "anchor_end": 282,
+      "witness_sha256": "482a7e12f075b5262b8bbe51b5fc056dbf5fb7ccbf1b503de914a74265269491",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0756882",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:348773:151384211:Содержание:tt0756882:1f230894e54a",
+      "field": "plot_text",
+      "char_start": 344,
+      "char_end": 800,
+      "anchor_start": 504,
+      "anchor_end": 510,
+      "witness_sha256": "702f769e57dccff591257dfe92c4e97cf8275430539c0ec4c33f829c47c589a7",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0756887",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:943584:151384098:Содержание:tt0756887:7fff8174c551",
+      "field": "plot_text",
+      "char_start": 402,
+      "char_end": 877,
+      "anchor_start": 562,
+      "anchor_end": 567,
+      "witness_sha256": "122fa44f22d719ca6d88d322db888dfec96ea60979afd36ad5a36c9573b513bb",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0756887",
+      "query_index": 1,
+      "source_type": "subtitle",
+      "document_id": "tt0756887:213949:428:436",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 118,
+      "anchor_start": 79,
+      "anchor_end": 83,
+      "witness_sha256": "490d60e931b3f39a76c289427b1dc5e04dc37612be8727c745110fd9ac86c203",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Связанные реплики с плачем; визуальное извлечение жидкого императора в этом окне не описано."
+    },
+    {
+      "case_id": "tt0664521",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:4113645:1386306954:Plot:tt0664521:76c5a9e16772",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 706,
+      "anchor_start": 0,
+      "anchor_end": 50,
+      "witness_sha256": "76c5a9e1677245bfc23329e27b5e0347d609f4e77b7d4f6a80e50f7712ce28a4",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "В исправленном запросе оставлены знакомство с работниками и сокращения; неподтверждённое обещание стажёру убрано."
+    },
+    {
+      "case_id": "tt0664521",
+      "query_index": 1,
+      "source_type": "subtitle",
+      "document_id": "tt0664521:1952619616:272:280",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 165,
+      "anchor_start": 78,
+      "anchor_end": 82,
+      "witness_sha256": "1ffb2fe62faccd5fc4f66f4977cf96c7f8dd86ccc224551b533f0f5976239a40",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1752584",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:29668939:1382917717:Synopsis:tt1752584:36693cf1c844",
+      "field": "plot_text",
+      "char_start": 6,
+      "char_end": 481,
+      "anchor_start": 166,
+      "anchor_end": 171,
+      "witness_sha256": "35fa8aabc25ab381d0568d5e03dc2476282842cadb191b23e84c7f2940f649ad",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1752584",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:29668939:1382917717:Synopsis:tt1752584:36693cf1c844",
+      "field": "plot_text",
+      "char_start": 2879,
+      "char_end": 3260,
+      "anchor_start": 3039,
+      "anchor_end": 3046,
+      "witness_sha256": "f1d9622a8013191298a1dbe38355b01b3bab04d36e96143baa6976108c11c016",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1848619",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:31668224:1369934060:Synopsis:tt1848619:5e36fc1176b5",
+      "field": "plot_text",
+      "char_start": 713,
+      "char_end": 1186,
+      "anchor_start": 873,
+      "anchor_end": 876,
+      "witness_sha256": "e301ee7fb507fcfef09a6604ea6f385dfb4a55f05bed5da3f9ae0ccc79cec5ec",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1848619",
+      "query_index": 1,
+      "source_type": "subtitle",
+      "document_id": "tt1848620:1953387600:56:64",
+      "field": "dialogue_text",
+      "char_start": 163,
+      "char_end": 353,
+      "anchor_start": 323,
+      "anchor_end": 326,
+      "witness_sha256": "e445eb786fddbd685e9678f71095546e08431af08cb30392aba6c22b78f9af8c",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Подтверждён код копировального аппарата; исходный document_id сохраняет прежнюю ошибочную метку Search Committee."
+    },
+    {
+      "case_id": "tt1848618",
+      "query_index": 0,
+      "source_type": "subtitle",
+      "document_id": "tt1848619:1953387599:196:204",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 295,
+      "anchor_start": 0,
+      "anchor_end": 50,
+      "witness_sha256": "03af3be3b83beab84325865c2dbcd38d6edc160fc59088a28fa9394f1bac9b63",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Прямое предложение жонглировать без мячей; новый target_id относится к The Inner Circle."
+    },
+    {
+      "case_id": "tt1848618",
+      "query_index": 1,
+      "source_type": "subtitle",
+      "document_id": "tt1848619:1953387599:500:508",
+      "field": "dialogue_text",
+      "char_start": 0,
+      "char_end": 142,
+      "anchor_start": 0,
+      "anchor_end": 50,
+      "witness_sha256": "6e56e4e79f52a24245aae478c4f6c1e186f0421ebfd1a1a17f873fc7e7336e90",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Вызов 911 из баскетбольного финала. Само падение показано визуально и в этой реплике не описано."
+    },
+    {
+      "case_id": "tt0959621",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:6614285:155657751:Сюжет:tt0959621:74b7d5409886",
+      "field": "plot_text",
+      "char_start": 730,
+      "char_end": 1204,
+      "anchor_start": 890,
+      "anchor_end": 894,
+      "witness_sha256": "62213142a7d31b983fa357326252b190ab1de49ae13ebfabd70811a111a74b54",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt0959621",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:6614285:155657751:Сюжет:tt0959621:74b7d5409886",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 378,
+      "anchor_start": 64,
+      "anchor_end": 68,
+      "witness_sha256": "53a902ffc8cb42242ae1123d3ccd96deba2e4e63324b40ff55697a5c9cdd4773",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1683086",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:33217485:1362948619:Plot:tt1683086:1e8d53527892",
+      "field": "plot_text",
+      "char_start": 2497,
+      "char_end": 2978,
+      "anchor_start": 2657,
+      "anchor_end": 2668,
+      "witness_sha256": "c172c63451b35957fba562e040b824d4658b63a02ef5a3007539851547959c04",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1683086",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:33217485:1362948619:Plot:tt1683086:1e8d53527892",
+      "field": "plot_text",
+      "char_start": 1798,
+      "char_end": 2274,
+      "anchor_start": 1958,
+      "anchor_end": 1964,
+      "witness_sha256": "61097f27583886d93ab9d23db93aa65db0fdd80e89b8a84862ceccdfb5e28577",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt2301451",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:6060171:156139211:Сюжет:tt2301451:0775e6baef50",
+      "field": "plot_text",
+      "char_start": 261,
+      "char_end": 735,
+      "anchor_start": 421,
+      "anchor_end": 425,
+      "witness_sha256": "eaf29e9737d61f65a516b40597de2649759a1b746f3392e43d7c18457cad8deb",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt2301451",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:6060171:156139211:Сюжет:tt2301451:0775e6baef50",
+      "field": "plot_text",
+      "char_start": 2595,
+      "char_end": 3068,
+      "anchor_start": 2755,
+      "anchor_end": 2758,
+      "witness_sha256": "d1265e0fbb97139628331488f3cc388acf4076d98d3d9b6d676f9d0b7db5589f",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1665071",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:3673461:156180749:Сюжет:tt1665071:a352d16e5ae3",
+      "field": "plot_text",
+      "char_start": 743,
+      "char_end": 1220,
+      "anchor_start": 903,
+      "anchor_end": 910,
+      "witness_sha256": "4d19e1dee44a91febbefab06ec71ebc5cd35db6a278d5712db3de57881e39058",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1665071",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:3673461:156180749:Сюжет:tt1665071:a352d16e5ae3",
+      "field": "plot_text",
+      "char_start": 3410,
+      "char_end": 3886,
+      "anchor_start": 3570,
+      "anchor_end": 3576,
+      "witness_sha256": "d9b821480d869519cd1b13b59d283f63a00eba7da67eba4f5ebbb87fed81df7b",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1480055",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:3864148:154965935:Сюжет:tt1480055:846265fd4a58",
+      "field": "plot_text",
+      "char_start": 3585,
+      "char_end": 4134,
+      "anchor_start": 3745,
+      "anchor_end": 3824,
+      "witness_sha256": "06f9d1abd1c7059ab115af71bc1d7e53a49b5b320a561a911795f86235fdf3ca",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt1480055",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:3864148:154965935:Сюжет:tt1480055:846265fd4a58",
+      "field": "plot_text",
+      "char_start": 877,
+      "char_end": 1353,
+      "anchor_start": 1037,
+      "anchor_end": 1043,
+      "witness_sha256": "8b2102825bc0b5521e9959947ab7679c68ec698d52c98a9aecf55b6cb280884a",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt2178784",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:5603262:154593498:Сюжет:tt2178784:4d273e975cf5",
+      "field": "plot_text",
+      "char_start": 3820,
+      "char_end": 4294,
+      "anchor_start": 3980,
+      "anchor_end": 3984,
+      "witness_sha256": "c9d336a1884cd26d187fed3f8242f656a662aef7f2dba63ea48f41ff80ff266e",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt2178784",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:5603262:154593498:Сюжет:tt2178784:4d273e975cf5",
+      "field": "plot_text",
+      "char_start": 2961,
+      "char_end": 3434,
+      "anchor_start": 3121,
+      "anchor_end": 3124,
+      "witness_sha256": "4d72fd290818cfe19ef58dd697dbce7f901c9754358c637b0a923717ae452a34",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt2169080",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:8875907:152011736:Сюжет:tt2169080:78d0375e257d",
+      "field": "plot_text",
+      "char_start": 267,
+      "char_end": 742,
+      "anchor_start": 427,
+      "anchor_end": 432,
+      "witness_sha256": "caac4bac133902f9b8aa1652f177a3ebb0464f5aed7b8890f18fdc223a852d79",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt2169080",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:8875907:152011736:Сюжет:tt2169080:78d0375e257d",
+      "field": "plot_text",
+      "char_start": 506,
+      "char_end": 1013,
+      "anchor_start": 646,
+      "anchor_end": 657,
+      "witness_sha256": "aabcdabc7968990da0974db3456321ff7692fd0bea13cab573293aa7a67b38cc",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt5218268",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:8912589:153568874:Сюжет:tt5218268:fed7cf58774f",
+      "field": "plot_text",
+      "char_start": 0,
+      "char_end": 430,
+      "anchor_start": 116,
+      "anchor_end": 120,
+      "witness_sha256": "b09241d2c569477fef6aa693264b9fabf44c615160465ad0c17f5c25b9a9fa2d",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt5218268",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:8912589:153568874:Сюжет:tt5218268:fed7cf58774f",
+      "field": "plot_text",
+      "char_start": 447,
+      "char_end": 921,
+      "anchor_start": 607,
+      "anchor_end": 611,
+      "witness_sha256": "49cc1d6991b5f2333ddff7ff17941b9feced1c85b42dabbde47f8aeaca98f35b",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt3866650",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:45566361:1359385615:Plot:tt3866650:552f6def908b",
+      "field": "plot_text",
+      "char_start": 63,
+      "char_end": 537,
+      "anchor_start": 223,
+      "anchor_end": 227,
+      "witness_sha256": "90167a863a7e76bc4ea204201a4c105e2d05fe2e8717cea02d75ff19000d3504",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt3866650",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:45566361:1359385615:Plot:tt3866650:552f6def908b",
+      "field": "plot_text",
+      "char_start": 1089,
+      "char_end": 1636,
+      "anchor_start": 1229,
+      "anchor_end": 1236,
+      "witness_sha256": "1cb8469f4dba82d39daa3e048507bf52be4c6da4dc2ca6e28eab8789eb66ef57",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt4593118",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:11626404:156166412:Сюжет:tt4593118:80e41a6ab97c",
+      "field": "plot_text",
+      "char_start": 564,
+      "char_end": 1039,
+      "anchor_start": 724,
+      "anchor_end": 729,
+      "witness_sha256": "bfb2f50b7f4511c485fdcbda63c48b5daad710a19bbf04aaa519909c0d68043f",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt4593118",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-ru:11626404:156166412:Сюжет:tt4593118:80e41a6ab97c",
+      "field": "plot_text",
+      "char_start": 968,
+      "char_end": 1443,
+      "anchor_start": 1128,
+      "anchor_end": 1133,
+      "witness_sha256": "190fdacc1bcf5090bba3c7338cacbd229b4782dad0bbce05309ebde8001e037b",
+      "relevance": 1,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt5719536",
+      "query_index": 0,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:54031109:1383480531:Plot:tt5719536:431fd123ce2a",
+      "field": "plot_text",
+      "char_start": 1707,
+      "char_end": 2184,
+      "anchor_start": 1867,
+      "anchor_end": 1874,
+      "witness_sha256": "8993b3a74ef155ee50d0902b199bc8d5fe1fb650ddab221dbbd9ad1b014e00a8",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    },
+    {
+      "case_id": "tt5719536",
+      "query_index": 1,
+      "source_type": "plot",
+      "document_id": "wikipedia-en:54031109:1383480531:Plot:tt5719536:431fd123ce2a",
+      "field": "plot_text",
+      "char_start": 2123,
+      "char_end": 2372,
+      "anchor_start": 2263,
+      "anchor_end": 2269,
+      "witness_sha256": "cf52b73e443fd21655bc06d9f3f1982421b74e5f9a2b17624446b7e298562b1e",
+      "relevance": 2,
+      "reviewer": "AI",
+      "review_scope": "salient_clue_or_associated_dialogue_not_full_video",
+      "review_note": "Сверен контекст отличительного признака; это подтверждение главного события или части запроса, не просмотр видео и не полная проверка пересказа."
+    }
+  ],
+  "absent_work_reviews": [
+    {
+      "case_id": "tt0088763",
+      "page_title": "Back to the Future",
+      "page_id": 42993,
+      "wikidata_id": "Q91540",
+      "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+      "body_sha256": "1f907e9ecd548cafe064e73296c6e3c89d92f5bfca136feea103206ec23479c4",
+      "plot_sha256": "4211070307a4d6c6b62b4628592402d81df16218836c6b1c4c8b294282ad7546",
+      "witnesses": [
+        {
+          "char_start": 582,
+          "char_end": 946,
+          "sha256": "5849a09968f925d92b5340c0baec01268f14072edee0452ff52172dfc795e68e"
+        },
+        {
+          "char_start": 1460,
+          "char_end": 1829,
+          "sha256": "8415895d8a00401e6a9f2d49fbae4883c2591874950470207eb87cadc17c2c8a"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0107048",
+      "page_title": "Groundhog Day (film)",
+      "page_id": 142327,
+      "wikidata_id": "Q488655",
+      "url": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)",
+      "body_sha256": "38f2860307c392c9384ac270d67e7b5905a00b0b51772c5f616f0ea6209d7ab5",
+      "plot_sha256": "40505b5cc5c5e3ac95167350b8d9b92c54f5ef7a517495cf0ba40a1933f4ec7a",
+      "witnesses": [
+        {
+          "char_start": 1130,
+          "char_end": 1499,
+          "sha256": "29c465e6769acf50b694680870e89a2882abc8ecc1856d46f0a32bb17db21ac2"
+        },
+        {
+          "char_start": 2789,
+          "char_end": 3154,
+          "sha256": "30a7e9567821846048e2a3370dd5d52817b1f9d665f3459761d02f4bfcafbd9a"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0120382",
+      "page_title": "The Truman Show",
+      "page_id": 232711,
+      "wikidata_id": "Q214801",
+      "url": "https://en.wikipedia.org/wiki/The_Truman_Show",
+      "body_sha256": "0917688ef890745fa1bb4136a8e0696a77f79a650e0b4f0dbc7bded999c1106d",
+      "plot_sha256": "a073fb1fcec5aef4b9c3a52913bebd0997d36cd6e168e0237f2dae5d39679230",
+      "witnesses": [
+        {
+          "char_start": 0,
+          "char_end": 313,
+          "sha256": "4e6ee966fb23d8e56663bd92c85083c2dbccee493416494eaa36e76e6dd09e39"
+        },
+        {
+          "char_start": 3194,
+          "char_end": 3558,
+          "sha256": "74f5a6db8ffdd8838eadcbd9803cb2705602416cddde22e09e4e560e7c7ef328"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0120689",
+      "page_title": "The Green Mile (film)",
+      "page_id": 946164,
+      "wikidata_id": "Q208263",
+      "url": "https://en.wikipedia.org/wiki/The_Green_Mile_(film)",
+      "body_sha256": "6cca5faa07426e204194b11dcb625f62f9b3d197c5ff66f186475b34f3387b4d",
+      "plot_sha256": "a90a9e12f1a2819138e037bd8b2b96aa967d7ed4650f0d3bc7b24cd5f9a264da",
+      "witnesses": [
+        {
+          "char_start": 693,
+          "char_end": 1060,
+          "sha256": "9d3e65de12cc6e7a7ce5efad62f2dce96daa7dd8e173a59d583303aac53296f4"
+        },
+        {
+          "char_start": 879,
+          "char_end": 1244,
+          "sha256": "af3b8372b0ca353634c8e84ead6de25db60af5b8a6d512cd389d940eef8b3294"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0172495",
+      "page_title": "Gladiator (2000 film)",
+      "page_id": 3616797,
+      "wikidata_id": "Q128518",
+      "url": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+      "body_sha256": "d30da7b8ba695a83e430bd36bdf56091d89167029379b78691c336185ae5b455",
+      "plot_sha256": "8225c52387c87ff160d4d9891e41ff28ed0783c4ba5d42c62edc2a8abe684815",
+      "witnesses": [
+        {
+          "char_start": 681,
+          "char_end": 1046,
+          "sha256": "34e96cc5c18662f8cee3b9f851c3b74eed720553904b17d983648bb87be7607b"
+        },
+        {
+          "char_start": 1393,
+          "char_end": 1758,
+          "sha256": "5acd205d6d1a22006da1a108497697a57fcc20fb95e321d66eb8c609954e62c6"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0482571",
+      "page_title": "The Prestige",
+      "page_id": 2809621,
+      "wikidata_id": "Q46551",
+      "url": "https://en.wikipedia.org/wiki/The_Prestige_(film)",
+      "body_sha256": "2294cf02af769fd01af20b1f1bf97309ea909f3d0f956de61096188d1b86b784",
+      "plot_sha256": "4b5e64ff3ab1823855952f177bbdc69212877f6e5e0e02082d2b6ac5633aa126",
+      "witnesses": [
+        {
+          "char_start": 317,
+          "char_end": 682,
+          "sha256": "3d339838bad55a43d721351db30ce8127b40066ab7c8fa5cdbfba929c1363c16"
+        },
+        {
+          "char_start": 3162,
+          "char_end": 3526,
+          "sha256": "6fba597431d792e505212cd291e675f70f795f33df903744f9c69591b974215a"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0209144",
+      "page_title": "Memento (film)",
+      "page_id": 2750041,
+      "wikidata_id": "Q190525",
+      "url": "https://en.wikipedia.org/wiki/Memento_(film)",
+      "body_sha256": "835278d6d3e034fe66f8f1cc142dd13fb61e82f644343479bb828d95d6070224",
+      "plot_sha256": "dbd94860115992ad2b54ba6b32fb428b7cb72ec828d8192066f893a507441114",
+      "witnesses": [
+        {
+          "char_start": 10,
+          "char_end": 378,
+          "sha256": "7d1e1a8ad5975132d1367d4f7a88bd70c70419954711fe932b5d1fd0082393b4"
+        },
+        {
+          "char_start": 725,
+          "char_end": 1091,
+          "sha256": "cf6f682ed485bb07a140d9c2664e6e3f0cb670e1ac0d016f7e94a04b920ea7a9"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0245429",
+      "page_title": "Spirited Away",
+      "page_id": 70091,
+      "wikidata_id": "Q155653",
+      "url": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "body_sha256": "bd41a00306e37f40e815cb9978a8cb07dcbca469697ec5699a7af4dc51478170",
+      "plot_sha256": "8a83acb6423ac39497cae6166c08f9a962358875a8b62978754253a01305efac",
+      "witnesses": [
+        {
+          "char_start": 513,
+          "char_end": 877,
+          "sha256": "bc102a3dac7483aaf1547b38d90ce6c8ea44f7d33205b9f5a56b05ce59a09ce5"
+        },
+        {
+          "char_start": 1007,
+          "char_end": 1415,
+          "sha256": "ec69484bfadac7c390d5184e46e0fca2a349addaebfb13caf01697ce0a885314"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0382932",
+      "page_title": "Ratatouille (film)",
+      "page_id": 14941280,
+      "wikidata_id": "Q170035",
+      "url": "https://en.wikipedia.org/wiki/Ratatouille_(film)",
+      "body_sha256": "62705683ec90602301e54a19400b35605406faf392308d2f71dc816d72854796",
+      "plot_sha256": "d4bedf99ecf802f00e8d7c1231f77d63b01a8fd93cc0673299c88fa0044279e8",
+      "witnesses": [
+        {
+          "char_start": 1314,
+          "char_end": 1678,
+          "sha256": "cb8fc721b1278ad631add362d93411a92d57362844774298edf9a9b01ea7c0b4"
+        },
+        {
+          "char_start": 3341,
+          "char_end": 3710,
+          "sha256": "c3f8f90a76034672450eb5849c829da0dbb804b8f60d8edb313403f456c20300"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0910970",
+      "page_title": "WALL-E",
+      "page_id": 8980330,
+      "wikidata_id": "Q104905",
+      "url": "https://en.wikipedia.org/wiki/WALL-E",
+      "body_sha256": "077a084af31044ca30f308f40debece65e9231bed4abc200226f2db5419deded",
+      "plot_sha256": "af718b77e52bfb72075ee0c7dc5faa7605d805522551725b27c927a0ab6fae61",
+      "witnesses": [
+        {
+          "char_start": 1457,
+          "char_end": 1822,
+          "sha256": "b2fb8b406e49ed1c35c33dcb50c2e65ec6e3ec61bc72e27e54fae30a9ac8935e"
+        },
+        {
+          "char_start": 1092,
+          "char_end": 1457,
+          "sha256": "e133ee6ea41db42f429a2a979921cbf47a03e3f8e5c454f4854252e6fb47740a"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt1049413",
+      "page_title": "Up (2009 film)",
+      "page_id": 11659396,
+      "wikidata_id": "Q174811",
+      "url": "https://en.wikipedia.org/wiki/Up_(2009_film)",
+      "body_sha256": "d35a09e51a1ad3ebd7c0f21ca1c97c1a54f602dc884a2c0138ab6df33ce24aba",
+      "plot_sha256": "72589b2727e203680f83d39b11c8c52fd6bfcac6928243032918ca7d18844d71",
+      "witnesses": [
+        {
+          "char_start": 1243,
+          "char_end": 1611,
+          "sha256": "22689fd4805a2c7ef17a8717336c27a754fc0b60a5334d565233445e17a90cec"
+        },
+        {
+          "char_start": 1786,
+          "char_end": 2192,
+          "sha256": "af21deeef5474e3bfd1803a26ff40e59774de3e095daeca0e8b44cc1a04fcf84"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0266543",
+      "page_title": "Finding Nemo",
+      "page_id": 239587,
+      "wikidata_id": "Q132863",
+      "url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+      "body_sha256": "69f16771037838336e722675e99958f157edaa4b257407133deb9056f6c94f8a",
+      "plot_sha256": "ed4a6143e0dfbea9e7fb13d6b67a035662307c0d7e9e908e1b46e6ad48394bde",
+      "witnesses": [
+        {
+          "char_start": 733,
+          "char_end": 1098,
+          "sha256": "2b233ccccbb7b1a990a2196b2088154e219a838713772407749284534e8a4931"
+        },
+        {
+          "char_start": 1344,
+          "char_end": 1711,
+          "sha256": "2cfb8d3a09a89d72cfe8d38a8ce23455b2e2dfe648cafaa547bec11932908b3b"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0126029",
+      "page_title": "Shrek",
+      "page_id": 18717177,
+      "wikidata_id": "Q483815",
+      "url": "https://en.wikipedia.org/wiki/Shrek",
+      "body_sha256": "6f93cd96dc9c064005eb9fb13f015532ee22636322334d414d4f13f7c3d99f1f",
+      "plot_sha256": "77e2ccf5fc44819bcc67d98dedde5bc82feddcb5a47ce92bb8ce1dd40b6f1979",
+      "witnesses": [
+        {
+          "char_start": 235,
+          "char_end": 603,
+          "sha256": "2261dd52cabc91970575f80bb8da3384f7bba8af3cde021f3578c43e5d8d1752"
+        },
+        {
+          "char_start": 813,
+          "char_end": 1179,
+          "sha256": "2ed8cb0c144199d7d1e475a01c29a234ee2311542673f5ef5d819d533e33a58a"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0468569",
+      "page_title": "The Dark Knight",
+      "page_id": 4276475,
+      "wikidata_id": "Q163872",
+      "url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+      "body_sha256": "c65345479228fb76e54b48c3d588f01ef612c8e6105893ce31df216913d7e440",
+      "plot_sha256": "67af506b44799efaf5d6a8762fcdc105808837e4719513bd6fcdc1fcfb14e1a3",
+      "witnesses": [
+        {
+          "char_start": 2819,
+          "char_end": 3186,
+          "sha256": "26ef50086498dc4b081ced5eacb73dd780fcedade4121036efa9bcb5a282d0a2"
+        },
+        {
+          "char_start": 2679,
+          "char_end": 3043,
+          "sha256": "3fb529355c961bb346e3c1955a4deb48f5b5897d0aa4d756b70ba968a5bf495e"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0120737",
+      "page_title": "The Lord of the Rings: The Fellowship of the Ring",
+      "page_id": 173941,
+      "wikidata_id": "Q127367",
+      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Fellowship_of_the_Ring",
+      "body_sha256": "68d3583fb852e3a415e14adcd536051e42d0138b97c9f13014910465be469df8",
+      "plot_sha256": "1d6d08d39ac623d1b57d280c74ea92039be37c2155518e7ad76c581e0067957a",
+      "witnesses": [
+        {
+          "char_start": 2437,
+          "char_end": 2807,
+          "sha256": "c62ea96d45a0250b48ab62601e1f590981cfc3752acf7bd4ef07c4220ef161e6"
+        },
+        {
+          "char_start": 2762,
+          "char_end": 3128,
+          "sha256": "6689474a2e160187b878e39caf84d6f508f18278f2182818228c197bf67d14a2"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0109830",
+      "page_title": "Forrest Gump",
+      "page_id": 41528,
+      "wikidata_id": "Q134773",
+      "url": "https://en.wikipedia.org/wiki/Forrest_Gump",
+      "body_sha256": "192a2f6f01ad4cbc17671704adb2cac3bdc1d472b6108b00dd9821d982d47bed",
+      "plot_sha256": "ec43b795942eef9b28f6f712ca9070a8d22be79e6c55378054a3c9ed3cf7edc3",
+      "witnesses": [
+        {
+          "char_start": 0,
+          "char_end": 298,
+          "sha256": "9003e95484491f145cb011b83f9b47b485876ef8a962245a39aa9437628b959e"
+        },
+        {
+          "char_start": 129,
+          "char_end": 499,
+          "sha256": "5f75daa7fa895a6a854d488242f18908767d5562d5e1373c0263adc0831bd028"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0211915",
+      "page_title": "Amélie",
+      "page_id": 44302,
+      "wikidata_id": "Q484048",
+      "url": "https://en.wikipedia.org/wiki/Amélie",
+      "body_sha256": "78d7cbfdfbbe7d8a01a6d076b59c39a2d9d4be1e1211a436d5e6340ca8f2fe4c",
+      "plot_sha256": "d9b7cb1b94bdfee996e6b458a16db86886c475294f2ef48fbeb2e8e0e34e0939",
+      "witnesses": [
+        {
+          "char_start": 936,
+          "char_end": 1299,
+          "sha256": "c7aafa8dea03b0f11c97c7cb2aa18ca7a5b338bf092d96b72096097dc773abb7"
+        },
+        {
+          "char_start": 3249,
+          "char_end": 3614,
+          "sha256": "0aea1a9fccaad6f83d29de8d487149c0f21f37b949e3ece2b558dd409fbce790"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt1675434",
+      "page_title": "The Intouchables",
+      "page_id": 33590333,
+      "wikidata_id": "Q595",
+      "url": "https://en.wikipedia.org/wiki/The_Intouchables",
+      "body_sha256": "54aca0c3c86cad321342a49a0689acad092b4c2ea9040768ff06569a5c21c3ae",
+      "plot_sha256": "94d25cb95d13c9de174cb88fd1032a3ad861d073caf97eca2ee7cd19919710b6",
+      "witnesses": [
+        {
+          "char_start": 466,
+          "char_end": 835,
+          "sha256": "3031481b299b60cd4eb507f2ed81b5f5bf1732a7dffe484ceb1405ccc0557d7e"
+        },
+        {
+          "char_start": 18,
+          "char_end": 384,
+          "sha256": "7b54c1145762018c30b2441a70d7cc9979345b324e0d0ce3424855011d5f9f4a"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt6751668",
+      "page_title": "Parasite (2019 film)",
+      "page_id": 56746570,
+      "wikidata_id": "Q61448040",
+      "url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+      "body_sha256": "dc2dc797b76c05a6ce80f4501c6f907367f32eb4d3fee0576cd216d346ce18b6",
+      "plot_sha256": "115c82778921942cd256620a9ee0d8c21c26ea19935501f696db2225821581da",
+      "witnesses": [
+        {
+          "char_start": 274,
+          "char_end": 639,
+          "sha256": "76ab22e198ae23619502386c583ff0b3241054d4cc74fa34628bfa5d5ccce1ef"
+        },
+        {
+          "char_start": 1330,
+          "char_end": 1736,
+          "sha256": "c54e3bf7939ca3ee7127d512c27140aa6adfec2a5f301acaa5a13cef47d34e6f"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    },
+    {
+      "case_id": "tt0099785",
+      "page_title": "Home Alone",
+      "page_id": 216072,
+      "wikidata_id": "Q105031",
+      "url": "https://en.wikipedia.org/wiki/Home_Alone",
+      "body_sha256": "f8b8c1d6f6fea1460afd1f368a9dad6591e8881b48fda43cb93aa93ad5f15590",
+      "plot_sha256": "b7978560152c95d50f8d73c42b9fd49feac6531d2c60c1d702104e5def588155",
+      "witnesses": [
+        {
+          "char_start": 0,
+          "char_end": 323,
+          "sha256": "be9f4f0970ec8dde8db6cda0cbf5574a7befafea1b4dcf9ba6b11fecbaa20111"
+        },
+        {
+          "char_start": 2512,
+          "char_end": 2877,
+          "sha256": "29eacd4e11df7bd44bf584d64eaf42a427cbe2374fcc7778708e211021b3adef"
+        }
+      ],
+      "identity_check": "Wikipedia_item_P345_equals_intended_IMDb_and_IMDb_bulk_movie_title",
+      "reviewer": "AI",
+      "review_scope": "story_clues_and_reference_identity"
+    }
+  ],
+  "rejected_external_reference": {
+    "case_id": "tt0382932",
+    "url": "https://en.wikipedia.org/wiki/Ratatouille",
+    "reason": "Dish article, not film; corrected via verified movie Wikidata P345."
+  },
+  "split_policy": "family-disjoint; 10 movies and 10 episodes in each proxy partition; all technical quotes from validation families only",
+  "annotation_policy": "Target labels are exact at the curated entity scope. Witness qrels are a sparse manually checked positive pool; missing judgments are not negatives. Underspecified examples test abstention, with no exhaustive movie list claimed.",
+  "reserved_real_world_test": {
+    "status": "not_collected",
+    "training_or_tuning_allowed": false
+  },
+  "excluded_technical_cases": {
+    "tt0241527": "The selected subtitle file was identified as Chamber of Secrets; the intended first film has plot evidence only.",
+    "tt2169080": "Unreadable encoded source preserved but excluded from technical dialogue quotes.",
+    "tt0137523": "Selected source is an explicit director/cast commentary, not character dialogue.",
+    "tt0078748": "Selected source identified as Alien³ rather than the first Alien; first film has plot evidence only."
+  },
+  "technical_case_quotas": {
+    "tt0060196": 3,
+    "tt0068646": 3,
+    "tt0088247": 3,
+    "tt0120338": 3,
+    "tt0816692": 3,
+    "tt0071562": 3,
+    "tt0133093": 3,
+    "tt1848619": 3
+  },
+  "technical_sentence_exclusions": {
+    "tt0133093": [
+      142
+    ]
+  },
+  "source_quality_addendum_sha256": "591e4a760f69e59e4ca71b89ea4b6a0df96c23092b702e46ef374364f26b3f2c",
+  "approved_technical_quotes": [
+    {
+      "source_path": "OpenSubtitles/raw/ru/1966/60196/1955593900.xml",
+      "ordinal": 1143,
+      "text_sha256": "a23336cea25c01dd60421b8b271168348da4c99e0d13cbca5e37c5e6b77f46bb"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1966/60196/1955593900.xml",
+      "ordinal": 943,
+      "text_sha256": "1f013163069365997b1a5aaaa68ba65aabae4e9d221bb1ee663ebb9eb71ab5f8"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1966/60196/1955593900.xml",
+      "ordinal": 206,
+      "text_sha256": "9d77f9b94e7ae55bca9f845c37a1f014ca89fd321a4272e88ebdf9694edee1eb"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1972/68646/1958030326.xml",
+      "ordinal": 838,
+      "text_sha256": "628e6c69c53c0a2285b08ba878f2fe2986122dcc9b059d6ea2af5f546270c8e0"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1972/68646/1958030326.xml",
+      "ordinal": 1736,
+      "text_sha256": "bbc497bea98d84731a1cd6903913e7bb5fedc973d74ba3b46262d273b8ccfd2e"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1972/68646/1958030326.xml",
+      "ordinal": 240,
+      "text_sha256": "f6e7f073af3220d86092e0b109a3c4500f9345e164e4f733a7a1be74e9af87e1"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1974/71562/1953731114.xml",
+      "ordinal": 781,
+      "text_sha256": "ca4dbec8153142568ccea9e4cf3c07360b055911ebd5c00675d186dcfdb9216b"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1974/71562/1953731114.xml",
+      "ordinal": 798,
+      "text_sha256": "ad2322fbf48ed745d228a159c9846792703e5819738de04fd742be2691de4f36"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1974/71562/1953731114.xml",
+      "ordinal": 664,
+      "text_sha256": "468958dc522dfcf910ee37f4ac06a07c2b91a85673487cbeb1d9c322b271b888"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1984/88247/1954376660.xml",
+      "ordinal": 248,
+      "text_sha256": "55cb6a6ecd57484b58face91e5fba3eec562782e75ed2f6bd1978108d3d80dab"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1984/88247/1954376660.xml",
+      "ordinal": 463,
+      "text_sha256": "3a39539709db19141696291727a990e274ed6f4bb2ef59d25f778350ac912901"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1984/88247/1954376660.xml",
+      "ordinal": 705,
+      "text_sha256": "7e5325464faceb0a8cdd631c4ca61ff70b3e2402cc70cd2c1f916e981a11c968"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1997/120338/1961488563.xml",
+      "ordinal": 1522,
+      "text_sha256": "15a399af10b71399fad84c6140bdb8dd196df9b0b2a80f6d0724cfd89e469f6d"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1997/120338/1961488563.xml",
+      "ordinal": 1982,
+      "text_sha256": "51c64798f55b9f712a422d9ae176b35a996949031af30cb9e06e90af682ea45b"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1997/120338/1961488563.xml",
+      "ordinal": 314,
+      "text_sha256": "b69f0c7e7b6b234e03ab41741966d7cf04c9256997c1cd49566073937ebe2d5e"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1999/133093/1957467119.xml",
+      "ordinal": 852,
+      "text_sha256": "488a7fa41b066da3443dccc7c293ac3f65fc40210884bcec5d6de7ae326b68be"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1999/133093/1957467119.xml",
+      "ordinal": 609,
+      "text_sha256": "8d4f65c6537ff65e86becc06a90c8748463beda628b86bd50d21a11c445eedc7"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/1999/133093/1957467119.xml",
+      "ordinal": 845,
+      "text_sha256": "f6e04af5f61e10ab2acfe6160b4b4cdc5bb188f79a64f731b5575277ee620905"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2014/816692/1954665326.xml",
+      "ordinal": 352,
+      "text_sha256": "7833722073f403cd4f5f6bb39f02cd163b6f3b00366204ef18e954b862b067c1"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2014/816692/1954665326.xml",
+      "ordinal": 607,
+      "text_sha256": "a8f2aaa2c665f2933462f871f3f40a50544aadc751e3c4777e26c2c0efacc41d"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2014/816692/1954665326.xml",
+      "ordinal": 412,
+      "text_sha256": "53c4f24fe381d17dc6c7e9c33223c3b44a6fc0052de35bebff7468e57c59c9cb"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2005/664521_386676_1_1/1952619616.xml",
+      "ordinal": 191,
+      "text_sha256": "7b2e555fbb7262fbb65e210c5677a4f383f2ce3bc1afb6a1406f194edd4088af"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2005/664521_386676_1_1/1952619616.xml",
+      "ordinal": 168,
+      "text_sha256": "8834277d7339cc897dc482bfbe4add34739f6279fc5afb4f9c3307b3d36bb2d5"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2010/1752584_386676_7_11/1952678244.xml",
+      "ordinal": 843,
+      "text_sha256": "5d8d5e2035fad1c3c8ffc24b87e1b830b7f8e80add8e0d62a02764c08a320b97"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2010/1752584_386676_7_11/1952678244.xml",
+      "ordinal": 360,
+      "text_sha256": "ab2811242d080493fa6a0e3f827c2889c1492aaae2c0bdfe9b20e309ccff4193"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1848620_386676_7_24/1953387600.xml",
+      "ordinal": 250,
+      "text_sha256": "4f619cd11f44c2de19e14bcb79cdbe1fe548e8beb6c4472814016cf6573d9267"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1848620_386676_7_24/1953387600.xml",
+      "ordinal": 194,
+      "text_sha256": "a809f51c2d0230ba3a23c2bf3dadbbb5f2c856e965776a5e0870ec109457977e"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1848620_386676_7_24/1953387600.xml",
+      "ordinal": 138,
+      "text_sha256": "c11d69f05f63b6c7ef7de42ca886e268b1c94a9caa4d68a5703aab9d872b6bde"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1848619_386676_7_23/1953387599.xml",
+      "ordinal": 393,
+      "text_sha256": "a9071d396846ebdb1e8336dd5fc37fef7985dcdfd882affe5f87b90b15cbfc19"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1848619_386676_7_23/1953387599.xml",
+      "ordinal": 191,
+      "text_sha256": "1b3bf644d3c1746728c437a2ac264af2d08a56683c76e6eb9e17878c7ab097b4"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2008/959621_903747_1_1/1957291837.xml",
+      "ordinal": 74,
+      "text_sha256": "3c2512730b47455e58f4cc4ef406328fa23b03e35b40ab19035bc5d42e2f912a"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2008/959621_903747_1_1/1957291837.xml",
+      "ordinal": 364,
+      "text_sha256": "3e015f282d074015fc3a3e6bf529e97f55ca6915873228a7e2d2955464d34ca2"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1683086_903747_4_11/1953801191.xml",
+      "ordinal": 360,
+      "text_sha256": "cdb1d4854eba074b3428556f426742d2c4a3eaa6744d78052bddcd999a834eb4"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2011/1683086_903747_4_11/1953801191.xml",
+      "ordinal": 248,
+      "text_sha256": "4be830768fa9f3b38a495aa5de2bbfb141f12f4db9040a7c4726ae9b0ac53ffb"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2013/2301451_903747_5_14/1953721367.xml",
+      "ordinal": 330,
+      "text_sha256": "4edd9adcce08e327c2f56a6f7a74091b36d0e73adc7c64f7c92257b8f6c2597d"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2013/2301451_903747_5_14/1953721367.xml",
+      "ordinal": 301,
+      "text_sha256": "aca38025b8acdc7a5946e13f2f4f7e33260da57b133a412444d39a642e3ec16c"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2017/5218268_2861424_3_3/1955643724.xml",
+      "ordinal": 386,
+      "text_sha256": "9774d0294b3342c85cf3dc1518d9eab05f4305729342224233f82564a86d9146"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2017/5218268_2861424_3_3/1955643724.xml",
+      "ordinal": 399,
+      "text_sha256": "42b182e3bdbf869e5aa5279869f8a0ba982b723ecd59fe6f3f260da55ac130f3"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2016/4593118_4574334_1_1/1955269468.xml",
+      "ordinal": 187,
+      "text_sha256": "53bed540b9b671976b6670abbfe595cad6810ecf23551461cfe43ee2737d74d9"
+    },
+    {
+      "source_path": "OpenSubtitles/raw/ru/2016/4593118_4574334_1_1/1955269468.xml",
+      "ordinal": 376,
+      "text_sha256": "0ca1aea2e9763243a4fbe3427bba97abc822dd2ec4992e6b8ad36b2ffddb24a0"
+    }
+  ],
+  "technical_quote_review": {
+    "reviewer": "AI",
+    "reviewed_on": "2026-11-24",
+    "all_40_displayed_and_checked": true,
+    "scope": "readability, dialogue/source membership and explicit exclusion of commentary/known wrong film labels; no uniqueness or real-world realism claim"
+  }
+}

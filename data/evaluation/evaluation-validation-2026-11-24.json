@@ -1,0 +1,26 @@
+{
+  "dataset_id": "shortstamer-evaluation-proxy-v1-2026-11-24",
+  "checked_on": "2026-11-24",
+  "queries_checked": 200,
+  "proxy_validation": 80,
+  "proxy_test": 80,
+  "technical_only": 40,
+  "family_overlap_between_partitions": 0,
+  "normalized_duplicate_queries": 0,
+  "max_cross_partition_character_5gram_jaccard": 0.25,
+  "most_similar_cross_partition_pair": [
+    "stq-0144",
+    "stq-0160"
+  ],
+  "qrel_rows_checked": 167,
+  "qrels_have_existing_eligible_documents": true,
+  "all_absent_reference_ids_absent": true,
+  "technical_quotes_have_exact_source_witnesses": true,
+  "labels_are_separate_from_model_inputs": true,
+  "max_quoted_words_per_subtitle_source": 21,
+  "real_Shorts_quality_measured": false,
+  "independent_human_annotation": false,
+  "search_or_model_execution": false,
+  "checks_passed": true,
+  "dataset_manifest_sha256": "2afc0010db5fecaa6137a697362c42449fb7eed5ce66e387dfd6dcd06072dc64"
+}

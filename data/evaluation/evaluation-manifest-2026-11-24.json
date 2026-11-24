@@ -1,0 +1,50 @@
+{
+  "dataset_id": "shortstamer-evaluation-proxy-v1-2026-11-24",
+  "status": "validated",
+  "created_on": "2026-11-24",
+  "build_script_sha256": "38e8e316cc561d75e73666b309a209f26166e585756a3f5ae8cbca43dcd9883f",
+  "corpus_release_id": "shortstamer-corpus-v1-2026-11-24",
+  "corpus_manifest_sha256": "cee39345b7d98479287bdd2f4234ac6de92a819cbcbe8c22b20206745bc792d4",
+  "curation_sha256": "1d9205f564993f285443ff5d5f874f6d6f6383f19b2f2694b265305d6a8ab024",
+  "files": [
+    {
+      "path": "validation_proxy.jsonl",
+      "sha256": "3c2597857c399d1db9bd09133868a7089ee04775dd69f9a7942431ef892c7ab8"
+    },
+    {
+      "path": "test_proxy.jsonl",
+      "sha256": "77c5e21e008fca15bdafa7519472f6ddf929b5a353e7b812cc4abc4106dee613"
+    },
+    {
+      "path": "technical-only.jsonl",
+      "sha256": "0560f7b0d77458ced95a25e0195b9e9403dd9382529673a4e9ced5d828213e86"
+    },
+    {
+      "path": "queries-all.jsonl",
+      "sha256": "5fb982ba26b711182db6b51c3bb43dd4e3488adc3d8cb28bf79a7cc2ccbb9938"
+    },
+    {
+      "path": "query-inputs.jsonl",
+      "sha256": "df65657c262ab0981bd74d72f06ba2a7268093b7b39f6083b9c691df885cf30d"
+    },
+    {
+      "path": "answers.jsonl",
+      "sha256": "241f178ef2ea05d8e18922fba2a62af91426767ba39852085e4e07791a612bdb"
+    },
+    {
+      "path": "qrels.jsonl",
+      "sha256": "dace53e6680413071a8156e347a91feb5008f3b62a6d54a614957fdde0df1f49"
+    },
+    {
+      "path": "evidence.jsonl",
+      "sha256": "44f1bb0519ffdf8f6a4a09f55871dd618a2efed04782b4de88e62ff167fde2b6"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "39cfce9fe8b560ed9673b9e0e6d4a05281e7a041e301324ad6be9ee7ed31b5cd"
+    }
+  ],
+  "final_real_world_test_eligible": false,
+  "training_eligible": false,
+  "qrels_unjudged_documents_are_not_negatives": true
+}

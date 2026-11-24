@@ -1,0 +1,34 @@
+{
+  "release_id": "shortstamer-corpus-v1-2026-11-24",
+  "checked_on": "2026-11-24",
+  "rows_checked": {
+    "subtitle_sentence": 3918197,
+    "subtitle_fragment": 976374,
+    "plot_summary": 6761,
+    "plot_chunk": 9351
+  },
+  "identity_corrected_rows": {
+    "subtitle_sentence": 4634,
+    "subtitle_fragment": 1156
+  },
+  "episode_group_rows": {
+    "subtitle_sentence": 1051,
+    "subtitle_fragment": 262,
+    "plot_summary": 2,
+    "plot_chunk": 4
+  },
+  "all_original_fields_preserved_except_approved_identity_and_scope": true,
+  "all_file_hashes_verified": true,
+  "original_sources_unchanged": true,
+  "query_or_search_execution": false,
+  "checks_passed": true,
+  "manifest_sha256": "cee39345b7d98479287bdd2f4234ac6de92a819cbcbe8c22b20206745bc792d4",
+  "unreadable_source_rows_preserved": {
+    "subtitle_sentence": 501,
+    "subtitle_fragment": 125
+  },
+  "commentary_source_rows_preserved": {
+    "subtitle_sentence": 2130,
+    "subtitle_fragment": 532
+  }
+}
