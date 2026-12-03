@@ -1,0 +1,6 @@
+# CPU profile for the pinned ONNX models. Python 3.12.
+numpy==2.2.6
+scikit-learn==1.7.2
+onnxruntime==1.23.2
+tokenizers==0.22.1
+pyarrow==20.0.0

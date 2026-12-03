@@ -1,0 +1,10 @@
+# Model, manifest and replay checksums are byte-for-byte, also on Windows.
+*.py text eol=lf
+*.cjs text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.command text eol=lf
+*.png binary

@@ -1,0 +1,264 @@
+{
+  "purpose": "Only exclude previously used catalogue previews from the series evaluation. No images.",
+  "sources": {
+    "TVmaze": "https://www.tvmaze.com/api",
+    "Cinemeta": "https://v3-cinemeta.strem.io/"
+  },
+  "captured_by": "scripts.visual_sources",
+  "source_manifest_sha256": "c437dadb5c208ee91b97fe26fd41c7cf7aa28b94b6735761e20665633e92ea2e",
+  "rows": [
+    {
+      "target_id": "tt0047396",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0047396/img",
+      "sha256": "7458d4991416338a2d398db65c395c3f92a4423b6b0f98c18eec74583b70cf18"
+    },
+    {
+      "target_id": "tt0054215",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0054215/img",
+      "sha256": "18b9d1283ca4f8b8975e35dcd4541173a34a70f28ddbb8a2bd2ca73972de5031"
+    },
+    {
+      "target_id": "tt0060196",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0060196/img",
+      "sha256": "a8a77dca4fead69c0ede8d931042b9e17925ac7a3978f59d59bf7ec66bd06208"
+    },
+    {
+      "target_id": "tt0068646",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0068646/img",
+      "sha256": "382c255e1df177779a21c0bdd626021f12fcaa22d270ec6013d284b7d253385f"
+    },
+    {
+      "target_id": "tt0071562",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0071562/img",
+      "sha256": "2e5d8b5b1adf5ceb48609b7b8e8bc297e5f3c52a86efa8c670063f5676227786"
+    },
+    {
+      "target_id": "tt0073195",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0073195/img",
+      "sha256": "c3dd4b0da74a209b0f4d35d068aacc9bc40dcea6dead8695e1316c32465e579d"
+    },
+    {
+      "target_id": "tt0073486",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0073486/img",
+      "sha256": "0dc24ac9c4172c553cfcb32b1f43dff631f628098ae4d8945a972e33e59c8b56"
+    },
+    {
+      "target_id": "tt0075314",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0075314/img",
+      "sha256": "85e554af6f220f489210e84294bd0cdbb7a1ccf147ccb79018db1dd199398689"
+    },
+    {
+      "target_id": "tt0076759",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0076759/img",
+      "sha256": "f77aed3b2b5d1b65279055d49a7e2d2171ccca2b5fdb3dab670fbee1835201a6"
+    },
+    {
+      "target_id": "tt0078748",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0078748/img",
+      "sha256": "2af822b89821d99eef01ecfd1d04127ba2fd8b9aac437c5362ffecd93c64a986"
+    },
+    {
+      "target_id": "tt0088247",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0088247/img",
+      "sha256": "d2b5ce40c216e0255e084fcce7e79e8caada92197708b34299911c494c5a696f"
+    },
+    {
+      "target_id": "tt0110912",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0110912/img",
+      "sha256": "5643fe78adde870e7082eaf21b833a0aa27f703b73e104c0e6483f9d462da6b1"
+    },
+    {
+      "target_id": "tt0111161",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0111161/img",
+      "sha256": "8b32417edd2bb6cc75b92ee9dbe699761dfdad2757c743a9dcf2ea470879c275"
+    },
+    {
+      "target_id": "tt0118767",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0118767/img",
+      "sha256": "a46b57bad8dfcfd9c1f04e332347e4ebbfa83f1ec9ad024afdbded7f440c1ee2"
+    },
+    {
+      "target_id": "tt0120338",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0120338/img",
+      "sha256": "7d89c0d18ad3b24ae2be466d8d9421323bd74bafdd8874d22c72cab8432d6af0"
+    },
+    {
+      "target_id": "tt0133093",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0133093/img",
+      "sha256": "d5e1ac8eb8ef1652d8ce659689609bbeec2f85f18221362698e3214b03524020"
+    },
+    {
+      "target_id": "tt0137523",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0137523/img",
+      "sha256": "f39d8b8ce61355d0d3145f38b92bd34fd37f13f7ffafddead70a86a2f1880652"
+    },
+    {
+      "target_id": "tt0241527",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0241527/img",
+      "sha256": "d701abd14d6a0dce789d1af0535f11313784144d63c8e41197e78740c2d661cd"
+    },
+    {
+      "target_id": "tt0583459",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/229/572688.jpg",
+      "sha256": "2e36eb2c4235364cfb6fe2b101e690eb8d085fd9d41c15e14f56650b439ef948",
+      "tvmaze_id": 40646
+    },
+    {
+      "target_id": "tt0583579",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/23/59025.jpg",
+      "sha256": "bca59318dde721dfb578b83f1bcd1caabfe749214f00f1c9691183536bd334b8",
+      "tvmaze_id": 40652
+    },
+    {
+      "target_id": "tt0583630",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/23/59027.jpg",
+      "sha256": "d1ef5b82a9b82b4a6c825dc586b51a1669f86b9f27f1b0901c04682ddfde46a9",
+      "tvmaze_id": 40655
+    },
+    {
+      "target_id": "tt0664521",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/49/124795.jpg",
+      "sha256": "68b5e0fa7406ca16d8aa7494f55956dc9bca780c0263914c506d761607fa3875",
+      "tvmaze_id": 47640
+    },
+    {
+      "target_id": "tt0756882",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195022.jpg",
+      "sha256": "8821807aceb8868d07b307faaa66d4069437ddf3b455dec3827d27beb62beb58",
+      "tvmaze_id": 49290
+    },
+    {
+      "target_id": "tt0756887",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195030.jpg",
+      "sha256": "93130f275e0042595d92b92cbaed34f85de8866e6b15c8045ac66fa567b0dfeb",
+      "tvmaze_id": 49294
+    },
+    {
+      "target_id": "tt0816692",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt0816692/img",
+      "sha256": "4f2a556a4628cf7ad7043e04ff5041fb22910a4874428e85d1204c62769096d7"
+    },
+    {
+      "target_id": "tt0959621",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012681.jpg",
+      "sha256": "c54f70cf48c9a46b85c85dbedcdb31e86b8d745bf9648274bd65c215b64e4498",
+      "tvmaze_id": 12192
+    },
+    {
+      "target_id": "tt1375666",
+      "source": "Cinemeta",
+      "source_url": "https://images.metahub.space/background/medium/tt1375666/img",
+      "sha256": "2d75d4638d4e7f63f70e04996e5cd57b7d0f8dedc9b48a7a665e8576ab4f1425"
+    },
+    {
+      "target_id": "tt1480055",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195111.jpg",
+      "sha256": "31af7132cb282d2bea681a9005416ec9204c736da53ccf7efa0bc3b27321e13c",
+      "tvmaze_id": 4952
+    },
+    {
+      "target_id": "tt1665071",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/432/1082204.jpg",
+      "sha256": "7f4af1127281812b31b36b11223e49213b03e82e0a475a2dc07de915a66591ee",
+      "tvmaze_id": 32178
+    },
+    {
+      "target_id": "tt1683086",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012761.jpg",
+      "sha256": "2ee3801264a301ee49ba1ef41916c16f3e33ed46a12610f021c4ae11f2978606",
+      "tvmaze_id": 12235
+    },
+    {
+      "target_id": "tt1848618",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/487698.jpg",
+      "sha256": "4e36c97cc7801dd65764e9abfda4314df7531d5d80f22681149ce33167f131f7",
+      "tvmaze_id": 47788
+    },
+    {
+      "target_id": "tt1848619",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/487699.jpg",
+      "sha256": "9b97233e77e72e61ab6c5304e03597da06b858876e59ed9fe4839e0dac0895c1",
+      "tvmaze_id": 47789
+    },
+    {
+      "target_id": "tt2169080",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/292/730352.jpg",
+      "sha256": "affce70b59a4f2adfdd4f00ce43c97050b4a1697287d09b93ee82218682fc52f",
+      "tvmaze_id": 14308
+    },
+    {
+      "target_id": "tt2178784",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195045.jpg",
+      "sha256": "e7bbebe1812cfc510fae4c0082ba21fa062740f497be3a0133595785c3fea6c1",
+      "tvmaze_id": 4980
+    },
+    {
+      "target_id": "tt2301451",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012787.jpg",
+      "sha256": "d61f760e363fd83c57200b25f71a1eb2b73a6f0f784b9f6aab5c45fbaa5ae69e",
+      "tvmaze_id": 12251
+    },
+    {
+      "target_id": "tt3866650",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998487.jpg",
+      "sha256": "76b03103bd83c936a9cc912ba7c71ad922793867f1e8f3dc0fcfd810028bd5cd",
+      "tvmaze_id": 109593
+    },
+    {
+      "target_id": "tt4593118",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/342/855786.jpg",
+      "sha256": "05bb226f06c4da6fc7b50815cb5062c81f787c467cd052e26f0e9e7d31c40b92",
+      "tvmaze_id": 553946
+    },
+    {
+      "target_id": "tt5218268",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/123/308859.jpg",
+      "sha256": "d6878793380b800cea5c97b02ce9b5e3fb83b394d041b0b4c59a9793d6462673",
+      "tvmaze_id": 1247370
+    },
+    {
+      "target_id": "tt5719536",
+      "source": "TVmaze",
+      "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998507.jpg",
+      "sha256": "9ecb8eec6bb098313fa3b081f5073ac8aa79b8360ddda17f5d7d93b75bd5fba3",
+      "tvmaze_id": 1051914
+    }
+  ]
+}
