@@ -1,0 +1,5 @@
+-r requirements.txt
+Pillow==11.3.0
+av==19.1.0
+ctranslate2==4.9.2
+faster-whisper==1.2.1

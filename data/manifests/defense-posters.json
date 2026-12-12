@@ -1,0 +1,32 @@
+[
+  {
+    "target_id": "wiki:74830",
+    "imdb_id": "tt0073195",
+    "title": "Jaws",
+    "year": 1975,
+    "metadata": "https://v3-cinemeta.strem.io/meta/movie/tt0073195.json",
+    "url": "https://images.metahub.space/poster/small/tt0073195/img",
+    "sha256": "eab2894853db6b47183ca8994338f4484230d082def9b65bfa9856dd9392aafc",
+    "ext": "jpg"
+  },
+  {
+    "target_id": "wiki:216072",
+    "imdb_id": "tt0099785",
+    "title": "Home Alone",
+    "year": 1990,
+    "metadata": "https://v3-cinemeta.strem.io/meta/movie/tt0099785.json",
+    "url": "https://images.metahub.space/poster/small/tt0099785/img",
+    "sha256": "12f750d2fb6d689ea2fa95353d832d67ae764bad2699a5ecb3c5ebc373385dd6",
+    "ext": "webp"
+  },
+  {
+    "target_id": "wiki:142327",
+    "imdb_id": "tt0107048",
+    "title": "Groundhog Day",
+    "year": 1993,
+    "metadata": "https://v3-cinemeta.strem.io/meta/movie/tt0107048.json",
+    "url": "https://images.metahub.space/poster/small/tt0107048/img",
+    "sha256": "7781f9a98b70e0b4827f0d525657683c8c1776cd21584ab04b6e30733f5cee6a",
+    "ext": "webp"
+  }
+]

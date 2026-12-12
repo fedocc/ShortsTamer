@@ -1,0 +1,958 @@
+{
+  "version": 1,
+  "source": "TVmaze",
+  "api": "https://www.tvmaze.com/api",
+  "metadata_license": "CC BY-SA",
+  "metadata_terms": "https://www.tvmaze.com/api#licensing",
+  "notice": "Selected and grouped TVmaze API records with added digests. No image content or rights to redistribute images included.",
+  "selection": "Exclude existing TVmaze episode IDs and URLs. For regular episodes with unique medium JPEGs ordered by SHA256(series-visual-v1/{imdb}/{episode}), take the first min(12,floor(2N/3)) for the gallery and up to 8 following rows for testing.",
+  "target_scope": "series",
+  "pilot": "plot-pilot-93dab0b2debf24",
+  "shows": [
+    {
+      "series_imdb_id": "tt0108778",
+      "tvmaze_show_id": 431,
+      "title": "Friends",
+      "catalogue": "https://api.tvmaze.com/shows/431/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 40735,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/45/114644.jpg",
+          "sha256": "d61c2232cb7e901e2cc6c95c42ca20853c3af2d94842d19b0ceb24ce46c39e25"
+        },
+        {
+          "tvmaze_episode_id": 40817,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/193/484362.jpg",
+          "sha256": "1dcd89c2b3920bfc2b256c4d725254ea23112cc6e2f49c8ff15e5491cb02a890"
+        },
+        {
+          "tvmaze_episode_id": 40787,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/155/389872.jpg",
+          "sha256": "8a4905d848e96ee32d41f8d78b4487374e27b7772e52833ce30bf52e08fb2432"
+        },
+        {
+          "tvmaze_episode_id": 40729,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/45/114638.jpg",
+          "sha256": "ef4130ee400399c5d6e541562a0dc21aacd2f18f8d619f4c9925324727c61924"
+        },
+        {
+          "tvmaze_episode_id": 40788,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/155/389875.jpg",
+          "sha256": "7a8d5d3b69eccf49cbae0f08ecf1ae9165e8944ca2f1b77949a4c299ba1b9a4f"
+        },
+        {
+          "tvmaze_episode_id": 40879,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/197/492534.jpg",
+          "sha256": "fa0bcac62b9d8b171b502b257532ec60ee9bb258a4cb4b4db26b633ecade34e3"
+        },
+        {
+          "tvmaze_episode_id": 40846,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/489962.jpg",
+          "sha256": "1b8cbd01baff8c590098ef76d620f5b52d241ec5f7a0ede16bb4337a4a274c85"
+        },
+        {
+          "tvmaze_episode_id": 40671,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/23/59128.jpg",
+          "sha256": "05df96f2e6481fbc66511e4a253b8fc350b967c1a2f2b9e2b3994f775d510707"
+        },
+        {
+          "tvmaze_episode_id": 40675,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/23/59132.jpg",
+          "sha256": "08e026b7be9a60d0fd2119ea8876c7a54a5fc4cd600faeae2f1796912f919320"
+        },
+        {
+          "tvmaze_episode_id": 40808,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/159/398746.jpg",
+          "sha256": "74e9d6cbb4ad933984e7414f9cd835f4f00fb6fc6ad253142510d7b5d680f8ea"
+        },
+        {
+          "tvmaze_episode_id": 40781,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/155/389538.jpg",
+          "sha256": "6fd0d6af3439932db7e29211c6a805a8edb5d4e0011562b1f0156f007f4dce72"
+        },
+        {
+          "tvmaze_episode_id": 40806,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/159/398567.jpg",
+          "sha256": "2d01688940ad182b0719b95525a739d5762054093ebee82106ffa1ff8ae21731"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 40686,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/23/59278.jpg",
+          "sha256": "4368e4225d1189d7f2b100b2a98d3037b7182607841722924d35ab6eb2a63547"
+        },
+        {
+          "tvmaze_episode_id": 40785,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/155/389709.jpg",
+          "sha256": "d69b8531b6817791053b2da9def4266f883ff43d601976c971491e98e5fb22a0"
+        },
+        {
+          "tvmaze_episode_id": 40774,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/154/386754.jpg",
+          "sha256": "482ce7343654b3ecd2535714a0b568db555e374718ab645ebd72847c03d12f40"
+        },
+        {
+          "tvmaze_episode_id": 40757,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/46/115068.jpg",
+          "sha256": "7c70394b0998e3dfae68d7000d5f8df8966cc247c33d18c9a6f034cb3b2fcf03"
+        },
+        {
+          "tvmaze_episode_id": 40719,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/45/114628.jpg",
+          "sha256": "ad4d32b6458bc52589991aef862e2f9610a342067e912e28330f240c66d43e8b"
+        },
+        {
+          "tvmaze_episode_id": 40664,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/23/59122.jpg",
+          "sha256": "0bf265260acdefad40d9a7e7dfe0e12570575520ed573fd050625393fd9bc3ef"
+        },
+        {
+          "tvmaze_episode_id": 40843,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/489686.jpg",
+          "sha256": "b6e3d8b35bbf262b080d5017364a93935267bc94e279519cf5c1fbefbcecb0f9"
+        },
+        {
+          "tvmaze_episode_id": 40750,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/46/115061.jpg",
+          "sha256": "6c9c7d2794dd7a4e77234299a9d9ac0ce33b8d4498d911184e2b42a428d26c08"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt0149460",
+      "tvmaze_show_id": 538,
+      "title": "Futurama",
+      "catalogue": "https://api.tvmaze.com/shows/538/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 2557090,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/469/1172680.jpg",
+          "sha256": "b5ae0903292ad2d07f48eab99fb3f610df52c8428d5780259887e89278230947"
+        },
+        {
+          "tvmaze_episode_id": 49395,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195537.jpg",
+          "sha256": "b6f5b58d7eb62116c5635a7a6844020cf6934d26248e73424478db7cdff58b16"
+        },
+        {
+          "tvmaze_episode_id": 3691307,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/639/1597953.jpg",
+          "sha256": "482f2f517da8a9bb1012bc6a8dcbd92c3e299f81a481b36ab9bfa67925a6a890"
+        },
+        {
+          "tvmaze_episode_id": 49364,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195484.jpg",
+          "sha256": "41d4f7f4f9fc6bea8d1bad031db83a841d1f7098926aca1978e5b3a0e52acf23"
+        },
+        {
+          "tvmaze_episode_id": 3308256,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/588/1470041.jpg",
+          "sha256": "322c8b48030eb0a8a623b4ac978591168a5e784bc15d4d8aa5183fac2f046b2a"
+        },
+        {
+          "tvmaze_episode_id": 2557095,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/475/1188739.jpg",
+          "sha256": "0e8da4a68ca26a02dab655a7edc8403ef75a19cc3b67d8bbc9fb449b21aae059"
+        },
+        {
+          "tvmaze_episode_id": 49311,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195147.jpg",
+          "sha256": "6c3b1d800c093e26d3a477e6fa59e44e268f2d9ad910fb8f67c63c99607fa97a"
+        },
+        {
+          "tvmaze_episode_id": 49305,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195140.jpg",
+          "sha256": "4369424fd1b578c5e6f287622e4c2e31ff0668f3f3343b2c42ecc53ef922864f"
+        },
+        {
+          "tvmaze_episode_id": 49301,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195133.jpg",
+          "sha256": "2affd9e3d72678761855581f3d84fadb93f269638540f9b1dbb888e481cdbe0a"
+        },
+        {
+          "tvmaze_episode_id": 49401,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195636.jpg",
+          "sha256": "177b947a8eda0478a1e2aeb74691e7d58e05cd6b578b9db728f9aabd7f14edd2"
+        },
+        {
+          "tvmaze_episode_id": 2557096,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/475/1188757.jpg",
+          "sha256": "1d4847418a6b7624fd9110c28fa4973e4a80ecf4e4116a20dc05b579f63b4449"
+        },
+        {
+          "tvmaze_episode_id": 49332,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195396.jpg",
+          "sha256": "2b12d2839eef306f8da2bdbd9da83b30848e0905a59be365a80d0b6367c3f024"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 49343,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195411.jpg",
+          "sha256": "0c8e2546a0cd24ada72cf2e3be387b98224d79cc2e8e6d7b237c029ca7196142"
+        },
+        {
+          "tvmaze_episode_id": 49381,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195502.jpg",
+          "sha256": "0ba548e638c1faf2056fe30cecadd37819cf96c803d20550298f8ead180477a6"
+        },
+        {
+          "tvmaze_episode_id": 49302,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195134.jpg",
+          "sha256": "5f124d1be605c15c9deb14494d6409f20618fb85315c67fc934719e76f9d08d4"
+        },
+        {
+          "tvmaze_episode_id": 3691310,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/642/1605917.jpg",
+          "sha256": "48588906efa8ecc8cd0639df22bb9192bd642cad8b091d50e8af491acecb7f31"
+        },
+        {
+          "tvmaze_episode_id": 49409,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195649.jpg",
+          "sha256": "d47f5a7833f7d6c79c496aa9a5d4871bb3daede502f55620e00be12fc5f819b4"
+        },
+        {
+          "tvmaze_episode_id": 49308,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195143.jpg",
+          "sha256": "3d536c9e23d0ea7792c9fe22ae0487ba9b78eeedfb775f2d6ec6df689ff3e9a7"
+        },
+        {
+          "tvmaze_episode_id": 49402,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195545.jpg",
+          "sha256": "57676957b48a5619b0b1229da66045b7635e1d264187e9c4000f155f7b53e28d"
+        },
+        {
+          "tvmaze_episode_id": 3691311,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/643/1608316.jpg",
+          "sha256": "d667599c7031ef7743abbf04ec1be533c2f718f58db5f5b392807b2bbb793bd6"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt0386676",
+      "tvmaze_show_id": 526,
+      "title": "The Office",
+      "catalogue": "https://api.tvmaze.com/shows/526/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 47716,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486910.jpg",
+          "sha256": "76c0ccf9aa26f4c5b3fc8f796c815e659ff50d6054a3a0aeaf07bad97fec3ac0"
+        },
+        {
+          "tvmaze_episode_id": 47803,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488754.jpg",
+          "sha256": "bd2df60e4981b1668bd49cbcd7e58c6a1a3fb7ecee4b19528bddd877e62345fc"
+        },
+        {
+          "tvmaze_episode_id": 47736,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486932.jpg",
+          "sha256": "2dc53349236ac3ee93ea11093ee8b7df1d918b1d73af19ec43b05ebbb37f8fec"
+        },
+        {
+          "tvmaze_episode_id": 47827,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488779.jpg",
+          "sha256": "aac1b17f5008d99c88ac7905f762930710830d5989f7d2cb10ac95ee2777dcd5"
+        },
+        {
+          "tvmaze_episode_id": 47830,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488782.jpg",
+          "sha256": "c82f59e7339c6b4e0c8605bd7f5aedefa1ef4056ca5ce7d9657a9d784dc07ae2"
+        },
+        {
+          "tvmaze_episode_id": 47801,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488580.jpg",
+          "sha256": "4da7a9f1abfb4a2b4adaf3c8bc1a8e49cfb691201cb5653bff5db72acd43eb62"
+        },
+        {
+          "tvmaze_episode_id": 711203,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488816.jpg",
+          "sha256": "524f58d78d4c546ce2ebc67db092ec611f526b806505afd8882cacceef7b2a6e"
+        },
+        {
+          "tvmaze_episode_id": 47689,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/245/612723.jpg",
+          "sha256": "746fa6fe83a5c0f2eaf409dbdf0efafd8b66d71a32b7e59df9d4f99f67365ff3"
+        },
+        {
+          "tvmaze_episode_id": 47642,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/50/125614.jpg",
+          "sha256": "50c739470ee3d0dc3f5b1cdd22b818ad497dace3687f36ee98c78acc2e50db32"
+        },
+        {
+          "tvmaze_episode_id": 47726,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486921.jpg",
+          "sha256": "72d57dfd17f1b336abcda319c5f04449936bf68848df6d812648a1adff260668"
+        },
+        {
+          "tvmaze_episode_id": 47748,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486944.jpg",
+          "sha256": "bc5b4ba46d6a3261382b7b05bcc86547fc45394779a435317933282ab8d9cdf4"
+        },
+        {
+          "tvmaze_episode_id": 47730,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486926.jpg",
+          "sha256": "46761dff1f552919f6c57066b97678207a4331712918e62a7ef2c4e7fec5ba75"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 47714,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486907.jpg",
+          "sha256": "9f554ce51a1138dbfc6131b1326acb67249ad7f1a5b3d54b97a47073db1ea29f"
+        },
+        {
+          "tvmaze_episode_id": 47836,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488788.jpg",
+          "sha256": "50e60ec14f85127c24f4f82256371d502e6f14a1c70d109cfc168ab5e95f9b00"
+        },
+        {
+          "tvmaze_episode_id": 47833,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/488785.jpg",
+          "sha256": "f5bbf2c4cab1f2022c3dfa74d250cb726df957d05eb1fb5893c87615db0b16d4"
+        },
+        {
+          "tvmaze_episode_id": 47747,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486943.jpg",
+          "sha256": "9d7c9d6d7e0ff18af147c865e4daacbdf3aae4609d242e86802b262e06d6add2"
+        },
+        {
+          "tvmaze_episode_id": 47732,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486928.jpg",
+          "sha256": "ca5b1db1ecd4bc49b7435d51e625a59786ba876998cc15c4585ba35e9c864a2e"
+        },
+        {
+          "tvmaze_episode_id": 47720,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486914.jpg",
+          "sha256": "ee2c55321aaef26c32330257f45b9207da4dcab6cedba30537a2a31fd7c6356d"
+        },
+        {
+          "tvmaze_episode_id": 47657,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/384/962431.jpg",
+          "sha256": "3cb21dac6be8cbac7978e0fe2ffb49766097de70dacf38cd94b91011d78ba186"
+        },
+        {
+          "tvmaze_episode_id": 47651,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/194/486288.jpg",
+          "sha256": "14e5b6e7a867df37eb04e2fdc3f192d52117f78aff999fb686754cb0d968395f"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt0903747",
+      "tvmaze_show_id": 169,
+      "title": "Breaking Bad",
+      "catalogue": "https://api.tvmaze.com/shows/169/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 12250,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012786.jpg",
+          "sha256": "85c1e73638d0156a7a5c0e5d52994e792570eeb03341cb735ccef08f99ea6183"
+        },
+        {
+          "tvmaze_episode_id": 12194,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012683.jpg",
+          "sha256": "5a49e238441dfa09530086a586ae9767412047da10038a282c2549416aa03907"
+        },
+        {
+          "tvmaze_episode_id": 12218,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012739.jpg",
+          "sha256": "138c52177a8eef718639065176ddc0de25fbe90eaf8b862af358b3e750ccaf18"
+        },
+        {
+          "tvmaze_episode_id": 12227,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012753.jpg",
+          "sha256": "406fa0b25947607249786c3cc8acf9467f000024073f49d88ee75eb1aab68520"
+        },
+        {
+          "tvmaze_episode_id": 12219,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012740.jpg",
+          "sha256": "dd123520dcb0010197d24deeec4ec274b59e98ed8144b18bd531a95699598c2c"
+        },
+        {
+          "tvmaze_episode_id": 12217,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012738.jpg",
+          "sha256": "c9a4ff6e9aef06db8f3bc07905f11c0282b2158634a44a6450ea369eb94a7439"
+        },
+        {
+          "tvmaze_episode_id": 12213,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012734.jpg",
+          "sha256": "a0095cd68f143c59b8e4840c160c887b47738db312d79f1441da9e2a4a33abcf"
+        },
+        {
+          "tvmaze_episode_id": 12252,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012788.jpg",
+          "sha256": "0969af98261eddcae7511e9a6a8eb7ba5fd51fc22d9a7ef8d246990d1690ae1e"
+        },
+        {
+          "tvmaze_episode_id": 12239,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012775.jpg",
+          "sha256": "4e329b9d76f5e86f93d8820a45c533b9ae56c025406efa12373f6616e6273e82"
+        },
+        {
+          "tvmaze_episode_id": 12211,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012721.jpg",
+          "sha256": "c5193765793621237bdf5e3a90e29bc6cc71ca7bf739462e786bd5ab2bc759df"
+        },
+        {
+          "tvmaze_episode_id": 12244,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012780.jpg",
+          "sha256": "d780e8b5136e7880b9139022b6859ab46a7652ce8dc76d055431294ffd9fdf46"
+        },
+        {
+          "tvmaze_episode_id": 12199,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012709.jpg",
+          "sha256": "00a8fb4cbd742223efdf4e1a9c051ab78b61197b504fb009ead73edcd28b9478"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 12237,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012763.jpg",
+          "sha256": "9c1aedfbffe4a884dc16350c54922fe096df75c88cc99d3e8d299c7d924221c4"
+        },
+        {
+          "tvmaze_episode_id": 12231,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012757.jpg",
+          "sha256": "f78393259f9302cd2ca4b55ed136f99103e1aea5c1da094f2c22695015ff4113"
+        },
+        {
+          "tvmaze_episode_id": 12208,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012718.jpg",
+          "sha256": "2be078063f435d01f8613dbe30341098959de214b6108836b3b7ee80a453c984"
+        },
+        {
+          "tvmaze_episode_id": 12200,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012710.jpg",
+          "sha256": "dea8503bd0d1c4b3e77eefef97e8f3b7136244d7f8746d192f4d2ea3719baf6f"
+        },
+        {
+          "tvmaze_episode_id": 12248,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012784.jpg",
+          "sha256": "8ca21d86814febe19d8ea98239b043540e8ef8986d8b609f0d5b14f7f2bbe094"
+        },
+        {
+          "tvmaze_episode_id": 12198,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012687.jpg",
+          "sha256": "39a973f3b9764902f7526fb6e1f608d9f83a02eb978cd1242e48dc3284ed341e"
+        },
+        {
+          "tvmaze_episode_id": 12223,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012744.jpg",
+          "sha256": "5b57fba4497655322b823101a7dc5309dd970758bb0edc331aab7b9e3862d45a"
+        },
+        {
+          "tvmaze_episode_id": 12236,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1012762.jpg",
+          "sha256": "63b7fb16b4a816800fcee8b504918d7d14abadd150169ddc499269dedf501716"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt0944947",
+      "tvmaze_show_id": 82,
+      "title": "Game of Thrones",
+      "catalogue": "https://api.tvmaze.com/shows/82/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 1623968,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/198/495648.jpg",
+          "sha256": "cd71198a59d90871117a67e090016828d065c20d173d2982afeb4b2fc858f518"
+        },
+        {
+          "tvmaze_episode_id": 4971,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195128.jpg",
+          "sha256": "c68d3034e8ad2b3a8a48c7b5e90895879fe4859a9735fd7c1eb6a3d9ecf07654"
+        },
+        {
+          "tvmaze_episode_id": 4981,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195047.jpg",
+          "sha256": "1234943336705a313afca3391208b8b264142d7c7d4a0df5ab637e4f7046e5b5"
+        },
+        {
+          "tvmaze_episode_id": 4978,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195043.jpg",
+          "sha256": "8c71db8503936c6a04f24b8d25d8ad2326683cf42cab518b13701b6bfbd78ecc"
+        },
+        {
+          "tvmaze_episode_id": 1623966,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/195/487839.jpg",
+          "sha256": "c187765bab2396fececa448c25862fad273807d5c42af6a2c0ddcddf6be6bc3e"
+        },
+        {
+          "tvmaze_episode_id": 144329,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195082.jpg",
+          "sha256": "35057c959d4638004dc6ebdfa64e1f6c8029c85560ba7f82d1e7f73640bcba45"
+        },
+        {
+          "tvmaze_episode_id": 4964,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195120.jpg",
+          "sha256": "6a816bc3c1dea3280034580d58f9f80ad0634214507f3ebfa1ca8d7f7735c8a8"
+        },
+        {
+          "tvmaze_episode_id": 1221411,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/122/306938.jpg",
+          "sha256": "b847973d9e89eb1dc3030447cb6c2bc2e8799eaf52008b6a6e79090fcd517fe2"
+        },
+        {
+          "tvmaze_episode_id": 4987,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195075.jpg",
+          "sha256": "4541bfb345995c1cf70ce6dd1237332883403339ad8bcb59496c8a52d484f60a"
+        },
+        {
+          "tvmaze_episode_id": 4976,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195041.jpg",
+          "sha256": "e9acbb476233e80a4215f019a67d1055a1b9fc23ad4da256eb41744d86fc1f6a"
+        },
+        {
+          "tvmaze_episode_id": 4959,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195097.jpg",
+          "sha256": "21e73d4f1e82030369c88834fe60780db4f814f8c78751a588e4e854dc83f2e4"
+        },
+        {
+          "tvmaze_episode_id": 4989,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195077.jpg",
+          "sha256": "617a63878cbe1f37ae3586317ebc7792dffdfe2c45a0045c3884281cf31a9ea5"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 4986,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195073.jpg",
+          "sha256": "1dcd3af3bbf1672935dd2b448d367effd382bbc3264f7a29da1754d2c6b3c6f1"
+        },
+        {
+          "tvmaze_episode_id": 4990,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195078.jpg",
+          "sha256": "7130ee1dc40d670532d70410c255f719dab54bbfc20e95f0a6856d947601d7de"
+        },
+        {
+          "tvmaze_episode_id": 4970,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195127.jpg",
+          "sha256": "2ad967fb9243d6e15e60f4967cfbf7e33b605d6c0b14e32f875c89e6468b9f68"
+        },
+        {
+          "tvmaze_episode_id": 1623967,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/196/491994.jpg",
+          "sha256": "6a5c38f09df0bd61f7680c03f7e85d5d821aaa4e80d31d7234129f5ac4a91b23"
+        },
+        {
+          "tvmaze_episode_id": 152766,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195085.jpg",
+          "sha256": "ef0310c9ed2d3324c570eafaea08b8ce1d03939bd2e159bbe964931a30014469"
+        },
+        {
+          "tvmaze_episode_id": 4979,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195044.jpg",
+          "sha256": "165d698f0ec8a353034497747584715abddd86b025d1eedff4492394341422b4"
+        },
+        {
+          "tvmaze_episode_id": 4961,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/478/1195102.jpg",
+          "sha256": "87af4ed84521790d6c90b03411c68c3426d2c9fa6487ee788f2d8966897b32b8"
+        },
+        {
+          "tvmaze_episode_id": 1221415,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/125/314502.jpg",
+          "sha256": "87bdd313e5c7bfea0c0d1b570d2f46c3cf600b5743452c0996e6171a1971e21a"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt1475582",
+      "tvmaze_show_id": 335,
+      "title": "Sherlock",
+      "catalogue": "https://api.tvmaze.com/shows/335/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 32181,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587222.jpg",
+          "sha256": "288311285d9517363aabe5dedc5a8078367606e549a78a6dcdbce61eabea328d"
+        },
+        {
+          "tvmaze_episode_id": 941297,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587215.jpg",
+          "sha256": "171cb5670a1b19fac4acb9bbb0878840cc672223d24f6fc16f213e42b11c44bc"
+        },
+        {
+          "tvmaze_episode_id": 941298,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587214.jpg",
+          "sha256": "52945e43476550dd5dca9de3343e700ccfcc73cfd91feb8e7382d8f0ae8f1c8b"
+        },
+        {
+          "tvmaze_episode_id": 32183,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587220.jpg",
+          "sha256": "6a47f1b6720d194d82ecdbe59e1ca20bbc94c9d2d25549a8216cb5ca0aa233a2"
+        },
+        {
+          "tvmaze_episode_id": 32184,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587219.jpg",
+          "sha256": "daa04fe96abd25133dd6a5a64e71cf59198b0aa41fabda495088c88baac2e0be"
+        },
+        {
+          "tvmaze_episode_id": 1004191,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587213.jpg",
+          "sha256": "41726f0fc52f8e3c287db6eeac6686dc14ed522a7dd0d0e5479c6fb589d8a119"
+        },
+        {
+          "tvmaze_episode_id": 32185,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587218.jpg",
+          "sha256": "573f1fa6b09759887636d52e306fac041bad7783a32dd22ddb9218b29cbc5e7e"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 32182,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587221.jpg",
+          "sha256": "3f95fb0f6cb5f407fb997caabff7e52dfbdd3b6843301755b2fd30e4320aeeac"
+        },
+        {
+          "tvmaze_episode_id": 32186,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/234/587217.jpg",
+          "sha256": "c4a21fa186b8b24e1c9027ae9570911260fed4f315b806a3a820371bd59a691f"
+        },
+        {
+          "tvmaze_episode_id": 32180,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/432/1082206.jpg",
+          "sha256": "952e9a56d6549a5a152fb0d02374037aaa4ccd19a499462fd4e6a11c06b1f403"
+        },
+        {
+          "tvmaze_episode_id": 32179,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/432/1082205.jpg",
+          "sha256": "9d7f25a856d51f323411b9986815669770e41f1bf0a254266d69f12fc7fe5bb4"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt2861424",
+      "tvmaze_show_id": 216,
+      "title": "Rick and Morty",
+      "catalogue": "https://api.tvmaze.com/shows/216/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 1729610,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/221/553800.jpg",
+          "sha256": "7d9b00c0526e94582257d6da1bfe51434f92b14d0b6bbeb629255280cc6751ed"
+        },
+        {
+          "tvmaze_episode_id": 1247371,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/123/309507.jpg",
+          "sha256": "28d193f3a239c0d74f51d4802063afa43ad26b8f9f0ae28f7cc6d330d83ba017"
+        },
+        {
+          "tvmaze_episode_id": 2667020,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/489/1222952.jpg",
+          "sha256": "e47131b7d68d537b4c13d6e993e66aa7d333e4744c66787c58c920a366d8882e"
+        },
+        {
+          "tvmaze_episode_id": 2125581,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/341/854180.jpg",
+          "sha256": "7a3e634dd7239e2f70a7d304532a365863ee860e01caf0f5a7f8a2b75813a86a"
+        },
+        {
+          "tvmaze_episode_id": 3596679,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/629/1574270.jpg",
+          "sha256": "e84b13368696311b7d770f2c61f5dfd7cfab34d96775d69ee16bb45b45122f99"
+        },
+        {
+          "tvmaze_episode_id": 3193105,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/568/1422040.jpg",
+          "sha256": "3562be19807defba1fba78d4bfd924a43c7473a14a28fe8040c3e6867d19a548"
+        },
+        {
+          "tvmaze_episode_id": 2629188,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/481/1203461.jpg",
+          "sha256": "850586b6701e2bd108506f6de7098c7b8009b20e4312d28a57425ed4d0b88c88"
+        },
+        {
+          "tvmaze_episode_id": 3203319,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/576/1441651.jpg",
+          "sha256": "be75053264c901bb5d6a7a2fdfc04e8a5dc624db7329fa86619d28953ad53fac"
+        },
+        {
+          "tvmaze_episode_id": 183053,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/15/37924.jpg",
+          "sha256": "d7bb935b635bd63dd88d270f9b631e59c66882862df15fc6631c1c03a6f3f449"
+        },
+        {
+          "tvmaze_episode_id": 2639834,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/482/1206935.jpg",
+          "sha256": "64783555732f893a8e4509acbe81b7f818c0397c1888bf16a49717dc5ca921b9"
+        },
+        {
+          "tvmaze_episode_id": 201179,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/15/38412.jpg",
+          "sha256": "4adab7027c383caa2703feb40430e29252398c4fa1015c62da001d59e4f1ff7d"
+        },
+        {
+          "tvmaze_episode_id": 3596681,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/631/1578426.jpg",
+          "sha256": "780baf775f739beef8f761a54f97146bc7d865235ef0e66152576aa49c5db5c3"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 2667017,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/484/1211100.jpg",
+          "sha256": "6403294fb6eada10a2e4736feb003b3f873c4c343a64ec004eb9ee13b42aa2bc"
+        },
+        {
+          "tvmaze_episode_id": 1144079,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/122/306764.jpg",
+          "sha256": "941e5eb6866178bf4488c4eb39b45f9655e3aca56ad9dcc6d3f238ea1f4091d4"
+        },
+        {
+          "tvmaze_episode_id": 2130798,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/347/868292.jpg",
+          "sha256": "07133822683602d957d9f37c48c38fa7756a90779fb8afbb689130311ece0af2"
+        },
+        {
+          "tvmaze_episode_id": 2127407,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/343/859276.jpg",
+          "sha256": "45ea15ae1fdf6041522ffd1eea68953a3e23a4f1809fffcc206d4380b402a15c"
+        },
+        {
+          "tvmaze_episode_id": 1751879,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/227/568855.jpg",
+          "sha256": "3cead7214ac80e2f63376f6d73076c515d586328045767c17395bed14f6f500a"
+        },
+        {
+          "tvmaze_episode_id": 14311,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/15/37915.jpg",
+          "sha256": "512ce270777bfc32fff7d9f791bafac48225cc7d4136de34e64589e495ebf2cd"
+        },
+        {
+          "tvmaze_episode_id": 1269494,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/128/320259.jpg",
+          "sha256": "2712e3cc9830e0a77ed8f0dc47fc1f83c7745383ec1935a0bb21720ee9bde2cb"
+        },
+        {
+          "tvmaze_episode_id": 3203321,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/578/1445979.jpg",
+          "sha256": "c488e4f0371b29eee9b0f8d4078b34220d128bbf916e02360aafef2be5c42033"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt3032476",
+      "tvmaze_show_id": 618,
+      "title": "Better Call Saul",
+      "catalogue": "https://api.tvmaze.com/shows/618/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 1794670,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/250/627471.jpg",
+          "sha256": "fa6f8fac3189bdb972fd287dfdfc344225831a0d58bb3d5f3122a7d0a7114f49"
+        },
+        {
+          "tvmaze_episode_id": 1051913,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998506.jpg",
+          "sha256": "8fda069c2f18739b201c0c1f5fc95072d88df7f678b75396003faab0486f870e"
+        },
+        {
+          "tvmaze_episode_id": 2273428,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/415/1038965.jpg",
+          "sha256": "3c68abfcba43bd41be34aa45c317cda2f51155cbed2db9260be6d5a4068f735e"
+        },
+        {
+          "tvmaze_episode_id": 1051912,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998505.jpg",
+          "sha256": "0270568731b7ffe99727db37612a73560fa2e39bdd542ba547e18e8890eb8040"
+        },
+        {
+          "tvmaze_episode_id": 57360,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998482.jpg",
+          "sha256": "ba80e4abb0b4de6ef76eea3aec4524e4c719c8b335cdb755029d53cbc22e328c"
+        },
+        {
+          "tvmaze_episode_id": 109596,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998490.jpg",
+          "sha256": "a56450cfb1f7dc6a2552b3dfe5d8393ee3d1e4f06cad4ad3b95fc459296251b7"
+        },
+        {
+          "tvmaze_episode_id": 2355728,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/417/1042767.jpg",
+          "sha256": "0dcb858aee435b6acb2d9897b95100f90224c2cfa00996bc2ca7cc84d33d9a37"
+        },
+        {
+          "tvmaze_episode_id": 2355731,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/418/1047113.jpg",
+          "sha256": "4eb8ab5bf285820342ae6c963bb2e5cb7c158d79e95914f2b6f26e823e6e756d"
+        },
+        {
+          "tvmaze_episode_id": 1794668,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/248/621615.jpg",
+          "sha256": "28a6282821a57615a3a348e59e25df42c1314d1bd21969303ff42b6d574da74b"
+        },
+        {
+          "tvmaze_episode_id": 1494753,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/164/410839.jpg",
+          "sha256": "8f1fcf0a7e472a06580254df375c7b4b46ff4f3724b564070a3eb6e05f7f7560"
+        },
+        {
+          "tvmaze_episode_id": 109594,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998488.jpg",
+          "sha256": "26e0c86f6b8029c0524da43246624afc038691179d94ab45abac4e3f5f3d8eb5"
+        },
+        {
+          "tvmaze_episode_id": 1514807,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998518.jpg",
+          "sha256": "2e2b8b905b528c6c8e7238f309fe8d8ff4008d9391d95349e5c0589933ab0569"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 633518,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998497.jpg",
+          "sha256": "d2c3d4110d11715aa41b6c7cadfb93704cfcc92bc0d08187b31388312e37e690"
+        },
+        {
+          "tvmaze_episode_id": 1794671,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/252/631632.jpg",
+          "sha256": "18fec7996105bb1561c397b0af790d7229faf53905cdd71da48ae4029f1fd8e7"
+        },
+        {
+          "tvmaze_episode_id": 109595,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998489.jpg",
+          "sha256": "ff4ea629492d60bedce175664705d2a8bf98fbef71637bd220bdf1047278876a"
+        },
+        {
+          "tvmaze_episode_id": 2273422,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/405/1013169.jpg",
+          "sha256": "e1505180f2021a92d26d54083996c81dc15a09b89ef997fc3b91f8eec636f802"
+        },
+        {
+          "tvmaze_episode_id": 1512972,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/167/417665.jpg",
+          "sha256": "a9277c47229a3023204bdff6e565ece185f01d0fb39b8848499bf82042b60928"
+        },
+        {
+          "tvmaze_episode_id": 2273426,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/409/1022730.jpg",
+          "sha256": "a6f160167acedeb4a50cdef09ee33cf4ab1237633d97957a4092f6225a64c0de"
+        },
+        {
+          "tvmaze_episode_id": 1794669,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/250/625584.jpg",
+          "sha256": "34f96f5a9f6f5249f398b2f787c78b28fbe337061fc6cd9c8ddc2a0f0dc8ae13"
+        },
+        {
+          "tvmaze_episode_id": 1494756,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998517.jpg",
+          "sha256": "e37a81c03231ee0b533335a546eb1d0a703f284cb6f2665e8d7f060cb66220e4"
+        }
+      ]
+    },
+    {
+      "series_imdb_id": "tt4574334",
+      "tvmaze_show_id": 2993,
+      "title": "Stranger Things",
+      "catalogue": "https://api.tvmaze.com/shows/2993/episodes",
+      "gallery": [
+        {
+          "tvmaze_episode_id": 909342,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/342/855795.jpg",
+          "sha256": "f8aa93f9970db74d5a7e200f4bfd29bd4e0fc3795d982642ed91dec22a7d3349"
+        },
+        {
+          "tvmaze_episode_id": 1576474,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/204/510103.jpg",
+          "sha256": "ceeaf63914fffeac2780ca89da5b59b52d7dc1cad913648a080818c64740afa5"
+        },
+        {
+          "tvmaze_episode_id": 1949379,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/410/1025650.jpg",
+          "sha256": "203edeb4222a44b4daf662ff780c76921a08d5f1686f2a6a2d9c12cc93617379"
+        },
+        {
+          "tvmaze_episode_id": 909349,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998473.jpg",
+          "sha256": "fb1176a8d11a089a0f22ad59e8b477bc932d5009c2a67ecf2db7a9a280758b17"
+        },
+        {
+          "tvmaze_episode_id": 3046154,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/600/1501463.jpg",
+          "sha256": "40e870f19a8e41e1e04006d001c2f39bbce204d54d8156e817c68d562a973fb4"
+        },
+        {
+          "tvmaze_episode_id": 909344,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998469.jpg",
+          "sha256": "eb443831fc56bde8be5f5d50d71a2cdc731755a5e85b8663cb63af987df195a1"
+        },
+        {
+          "tvmaze_episode_id": 578663,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/342/855787.jpg",
+          "sha256": "5c4aba2110f5cb74a231ed7161a32c38adad50915e4efa474da9368f0156e60c"
+        },
+        {
+          "tvmaze_episode_id": 578667,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/342/855791.jpg",
+          "sha256": "301fc109cd3ea8adc98e933b579ff670c64df117c210b7afb2c48e94c06c4815"
+        },
+        {
+          "tvmaze_episode_id": 909347,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998471.jpg",
+          "sha256": "e415306d74c194afde2f5a13c54df3c5d14d4570025c6a7cf8ff02474b2edc46"
+        },
+        {
+          "tvmaze_episode_id": 909343,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998468.jpg",
+          "sha256": "2514505cecde67110d3ef9a8234e95bb0378becb67e8003b43b8d446b013cefd"
+        },
+        {
+          "tvmaze_episode_id": 2209854,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/410/1025840.jpg",
+          "sha256": "6d0dd32ca537de38019d68d9bffe0c33ca77eea6456ef14403e611cbe7016195"
+        },
+        {
+          "tvmaze_episode_id": 1576476,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/204/510105.jpg",
+          "sha256": "f370b37ca0fef1a34c7db1a8ac493f83a34c34382d915adbd4b6976c650b25a8"
+        }
+      ],
+      "test": [
+        {
+          "tvmaze_episode_id": 2209855,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/410/1025841.jpg",
+          "sha256": "18c33f8df47d03ec6ebb2e639cf462f5ff2e70fd677237f68f2f97f79942864e"
+        },
+        {
+          "tvmaze_episode_id": 2209856,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/414/1036274.jpg",
+          "sha256": "f0a238339841dfc1ad529d3eb366c1731043b2e857731d87cefd69a9b59f35b9"
+        },
+        {
+          "tvmaze_episode_id": 1752754,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/410/1026083.jpg",
+          "sha256": "8cc1cf53ec1e94d04a239ce82fa293a44d5e2ff6fa7a80e359013a6d0b00c08d"
+        },
+        {
+          "tvmaze_episode_id": 3046157,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/605/1513119.jpg",
+          "sha256": "3090b77c05e1835d8a8d0199b69642fa2d7fac3e932326ec63c7d36ed6ac3d03"
+        },
+        {
+          "tvmaze_episode_id": 909340,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/342/855794.jpg",
+          "sha256": "b3fa3038d7bc9eb697998f1e718c780fcb590120a7ff1169154dbf0331b783ab"
+        },
+        {
+          "tvmaze_episode_id": 1576475,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/204/510104.jpg",
+          "sha256": "46458dfd64558e3a01b82e3adc8d4c530621b000b8da65cabfb6a5dd81da2136"
+        },
+        {
+          "tvmaze_episode_id": 1576472,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/399/998477.jpg",
+          "sha256": "d65b26f6cafb3c756007bf9b78d5acd96bcff351ba8de6c56810dbeceeca6b56"
+        },
+        {
+          "tvmaze_episode_id": 3046156,
+          "source_url": "https://static.tvmaze.com/uploads/images/medium_landscape/605/1513118.jpg",
+          "sha256": "3f02c88c4ef77511ff00de1e8116146b4a3d9337217b8ef320bd6636a1726042"
+        }
+      ]
+    }
+  ]
+}
