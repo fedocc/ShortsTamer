@@ -1,0 +1,228 @@
+{
+  "scope": "target-selected plot pilot",
+  "independent_test": false,
+  "release_id": "plot-pilot-93dab0b2debf24",
+  "documents": 9193,
+  "linked_sha256": "c2594d1e36f0d3ed9ca7d9feee2d377d800d2345e68edec77e5921eb9e4c4a28",
+  "plots_jsonl_sha256": "cf27ffc33418e60930cfec3e49b0635a566bc78ac1989d8ea32c3b263c3467bf",
+  "background": {
+    "dataset": "https://huggingface.co/datasets/B1KO1L/movie-plots-from-wikipedia-in-russian",
+    "revision": "b1e40f8e0a53d6e135381574d59d5f0d7b0a6373",
+    "sha256": "f4b7d1abd2f40ba9ede557f1d1899df3f1bfb7b65a85388fa192dfb507a3e65b",
+    "count": 1200,
+    "seed": 20260605
+  },
+  "wikipedia": [
+    {
+      "source_document_id": "wikipedia-en:29668939:1382917717:Synopsis:tt1752584:36693cf1c844",
+      "title": "Classy Christmas",
+      "text_sha256": "36693cf1c8449e5f05e78f02dbeb10da73b2b4a1a60d44bd70834f61c6a822cf"
+    },
+    {
+      "source_document_id": "wikipedia-en:31668224:1369934060:Synopsis:tt1848619:5e36fc1176b5",
+      "title": "Dwight K. Schrute, (Acting) Manager",
+      "text_sha256": "5e36fc1176b53f0655a9861c9f0ee030363492f37d539f44601f08c0062d33d9"
+    },
+    {
+      "source_document_id": "wikipedia-en:33217485:1362948619:Plot:tt1683086:1e8d53527892",
+      "title": "Crawl Space (Breaking Bad)",
+      "text_sha256": "1e8d53527892aa39610ce23504def20c12c9e468533d5329f89abc47b125450d"
+    },
+    {
+      "source_document_id": "wikipedia-en:4113645:1386306954:Plot:tt0664521:76c5a9e16772",
+      "title": "Pilot (The Office)",
+      "text_sha256": "76c5a9e1677245bfc23329e27b5e0347d609f4e77b7d4f6a80e50f7712ce28a4"
+    },
+    {
+      "source_document_id": "wikipedia-en:45566361:1359385615:Plot:tt3866650:552f6def908b",
+      "title": "Five-O (Better Call Saul)",
+      "text_sha256": "7645b4c7feb41e96ec4f2c9b9e83420385166aa83c9662eb3f214ae0cad10c32"
+    },
+    {
+      "source_document_id": "wikipedia-en:54031109:1383480531:Plot:tt5719536:431fd123ce2a",
+      "title": "Chicanery (Better Call Saul)",
+      "text_sha256": "ab66a01582d9ca7f971de6830a61502312dc7cc6c49b07274f16265629939204"
+    },
+    {
+      "source_document_id": "wikipedia-ru:109897:155568379:Сюжет:tt0073486:99a16f1c676d",
+      "title": "Пролетая над гнездом кукушки (фильм)",
+      "text_sha256": "99a16f1c676d3f2e681641b6b67b224edd39f98c752057185e63e2702d406fd9"
+    },
+    {
+      "source_document_id": "wikipedia-ru:109908:155210913:Сюжет:tt0073195:200a836a587e",
+      "title": "Челюсти (фильм)",
+      "text_sha256": "200a836a587e220ffa8f48dcc68a64233784ce9ae0688d819d239a3b355377e8"
+    },
+    {
+      "source_document_id": "wikipedia-ru:109961:155755327:Сюжет:tt0078748:30c74249fabd",
+      "title": "Чужой (фильм)",
+      "text_sha256": "30c74249fabd488b5d0eb82877d40b79b5dabff85459e24586ff915290e262d3"
+    },
+    {
+      "source_document_id": "wikipedia-ru:109993:156027464:Сюжет:tt0060196:ad1aef394c40",
+      "title": "Хороший, плохой, злой",
+      "text_sha256": "ef0a01aa5d88a4ee2599d513478559681225af269bfdfbcadf828b78952a4e82"
+    },
+    {
+      "source_document_id": "wikipedia-ru:110062:156230594:Сюжет:tt0068646:c16318163dc1",
+      "title": "Крёстный отец (фильм)",
+      "text_sha256": "79b68fc9e1278b9d8160dfc6c30158200fa16a826ca1652a4b62a0dc81a40fc5"
+    },
+    {
+      "source_document_id": "wikipedia-ru:110063:154551728:Сюжет:tt0071562:5acd562561f8",
+      "title": "Крёстный отец 2",
+      "text_sha256": "5acd562561f85632068d9592dbec741e1213325b4a67121d889f7489b1a44fd8"
+    },
+    {
+      "source_document_id": "wikipedia-ru:110384:154164217:Сюжет:tt0075314:0bd4d37ffcb2",
+      "title": "Таксист (фильм, 1976)",
+      "text_sha256": "0bd4d37ffcb2c490f994f8c4163427dc53b805c1662906a82c0d56908022b202"
+    },
+    {
+      "source_document_id": "wikipedia-ru:115289:155511541:Сюжет:tt0111161:f9ebb30aed1e",
+      "title": "Побег из Шоушенка",
+      "text_sha256": "f9ebb30aed1e15f2b2880f3b510b83d8973912d55ce54e1dac1bf362ff53c97a"
+    },
+    {
+      "source_document_id": "wikipedia-ru:115383:155497636:Сюжет:tt0110912:96e5d89b652f",
+      "title": "Криминальное чтиво",
+      "text_sha256": "03dc0eaaece977c2850e3cc06a114e830e5950175bc496649efcf9d45f21e0a2"
+    },
+    {
+      "source_document_id": "wikipedia-ru:11626404:156166412:Сюжет:tt4593118:80e41a6ab97c",
+      "title": "Chapter One: The Vanishing of Will Byers",
+      "text_sha256": "80e41a6ab97c9df19c2a33838079e3a1c756b85cb026886790007073d7be3397"
+    },
+    {
+      "source_document_id": "wikipedia-ru:116512:148486741:Сюжет:tt0047396:32ac59801ae2",
+      "title": "Окно во двор",
+      "text_sha256": "32ac59801ae2a2743dd4674b7e06a5a35ced922ed35946c24d7e64abbbf0c93c"
+    },
+    {
+      "source_document_id": "wikipedia-ru:14752:155650617:Сюжет:tt0088247:38282eed6c22",
+      "title": "Терминатор (фильм)",
+      "text_sha256": "38282eed6c226212d0f92d153de7d5b8b13e9e07df2461ca88021eb01784986f"
+    },
+    {
+      "source_document_id": "wikipedia-ru:1844876:156263858:Сюжет:tt1375666:07d65f5cfc0b",
+      "title": "Начало (фильм, 2010)",
+      "text_sha256": "fd19cd74e4b8c31a0bc66d2343684880785b2b3eda81b23049519ca13380aad7"
+    },
+    {
+      "source_document_id": "wikipedia-ru:191148:156248032:Сюжет:tt0241527:2bca255df55f",
+      "title": "Гарри Поттер и философский камень (фильм)",
+      "text_sha256": "2bca255df55f861c9eaef1f76c0896054dfc832df4404eb6301c51063dfbdf95"
+    },
+    {
+      "source_document_id": "wikipedia-ru:196608:155879922:Сюжет:tt0076759:2b13910c0a41",
+      "title": "Звёздные войны. Эпизод IV: Новая надежда",
+      "text_sha256": "918fc59996c38907a8c7b28d8f619867c8474a968a879af37602147a503b8d2d"
+    },
+    {
+      "source_document_id": "wikipedia-ru:263587:156202347:Сюжет:tt0120338:44f6e525756d",
+      "title": "Титаник (фильм, 1997)",
+      "text_sha256": "44f6e525756df8199ea567e1a658dd504b783d78c57fb57b18f3fd6b7918a230"
+    },
+    {
+      "source_document_id": "wikipedia-ru:348773:151384211:Содержание:tt0756882:1f230894e54a",
+      "title": "I, Roommate",
+      "text_sha256": "1f230894e54a668e7353bc917360cdb31b4751dedf31fbda5e2448e97b1727f6"
+    },
+    {
+      "source_document_id": "wikipedia-ru:3673461:156180749:Сюжет:tt1665071:a352d16e5ae3",
+      "title": "Этюд в розовых тонах",
+      "text_sha256": "a352d16e5ae37180f23e612f27a7ed29692751f4e1d5b0c11bb1ea88e1b61b1a"
+    },
+    {
+      "source_document_id": "wikipedia-ru:3864148:154965935:Сюжет:tt1480055:846265fd4a58",
+      "title": "Зима близко",
+      "text_sha256": "75aa1e9ac0ad46070ac3c9ed117a9bb2b46957072ae311b904799a4607a5d6a9"
+    },
+    {
+      "source_document_id": "wikipedia-ru:42958:156113195:Сюжет:tt0133093:6616f9624e98",
+      "title": "Матрица (фильм)",
+      "text_sha256": "6616f9624e9882b428644d49263ef5ae28224637ef755a7ac608647573d212d8"
+    },
+    {
+      "source_document_id": "wikipedia-ru:4463106:156113896:Сюжет:tt0816692:f44e8600b7fb",
+      "title": "Интерстеллар",
+      "text_sha256": "f44e8600b7fb7b77a34f73f65e40a3468f2dcc72b03a450be8a9e1de8834da94"
+    },
+    {
+      "source_document_id": "wikipedia-ru:45701:156198165:Сюжет:tt0137523:32e4c9b5f8f5",
+      "title": "Бойцовский клуб (фильм)",
+      "text_sha256": "30d740d898db0a835be78ae5e717173f05c21350c5960eb70038262201257631"
+    },
+    {
+      "source_document_id": "wikipedia-ru:508473:154587473:Сюжет:tt0583459:01def0a53b37",
+      "title": "Пилотный эпизод (Друзья)",
+      "text_sha256": "01def0a53b37c03509ae165510868ccff0a6bd1d7a6d8059c1d1c822d3daf721"
+    },
+    {
+      "source_document_id": "wikipedia-ru:5603262:154593498:Сюжет:tt2178784:4d273e975cf5",
+      "title": "Рейны из Кастамере",
+      "text_sha256": "4522c50f65dc22a1efe0200f63dbefc34b2113544c7a45ad2fbdb74b3c21b774"
+    },
+    {
+      "source_document_id": "wikipedia-ru:6060171:156139211:Сюжет:tt2301451:0775e6baef50",
+      "title": "Озимандия (Во все тяжкие)",
+      "text_sha256": "0775e6baef509cc16da35d9b3c4a5e9169c0a1d8116c1359c7900eca99ab9a19"
+    },
+    {
+      "source_document_id": "wikipedia-ru:6614285:155657751:Сюжет:tt0959621:74b7d5409886",
+      "title": "Пилот (Во все тяжкие)",
+      "text_sha256": "74b7d540988663688d21afa9ee6b44cb5f75aa18cda9c5918a30bbd340e6eb15"
+    },
+    {
+      "source_document_id": "wikipedia-ru:7590172:148639745:Сюжет:tt0583579:90d45534812c",
+      "title": "Эпизод, в котором выключается свет",
+      "text_sha256": "90d45534812cf9d677d53cd8862af6804be3392a172e328dd8851a2a60c052e5"
+    },
+    {
+      "source_document_id": "wikipedia-ru:8875907:152011736:Сюжет:tt2169080:78d0375e257d",
+      "title": "Пилот (Рик и Морти)",
+      "text_sha256": "78d0375e257db0675991ed14ff08ae55f8d707807d632569d6f04f3aa51ca368"
+    },
+    {
+      "source_document_id": "wikipedia-ru:8912589:153568874:Сюжет:tt5218268:fed7cf58774f",
+      "title": "Огурчик Рик",
+      "text_sha256": "fed7cf58774f75c7e5b5d201876f30f434401f4ddd1ef1724f89213b23362a12"
+    },
+    {
+      "source_document_id": "wikipedia-ru:943584:151384098:Содержание:tt0756887:7fff8174c551",
+      "title": "My Three Suns",
+      "text_sha256": "7fff8174c5518add3f7669952eb78f1acedcc783eb5ec43ec77127607abecb60"
+    },
+    {
+      "source_document_id": "wikipedia-ru:98981:154897465:Сюжет:tt0054215:d491111132e8",
+      "title": "Психо",
+      "text_sha256": "81e1741068c97f100388e29abf31dd5ad3b7fd03aff497e47fb1e9bf03e27161"
+    }
+  ],
+  "tvmaze": [
+    {
+      "media": "tt0583579",
+      "episode_id": 40652,
+      "url": "https://www.tvmaze.com/episodes/40652/friends-1x07-the-one-with-the-blackout",
+      "text_sha256": "00ae2c206642e3a8a7c94293aa1b946d30b5d595c27b3414afe74949dae8a10a"
+    },
+    {
+      "media": "tt1848618",
+      "episode_id": 47788,
+      "url": "https://www.tvmaze.com/episodes/47788/the-office-7x24-the-inner-circle",
+      "text_sha256": "8769b6e456f6fc2c7a8dacf9961419247ca6a17c0aa0959442a5e21da17e3211"
+    },
+    {
+      "media": "tt0583630",
+      "episode_id": 40655,
+      "url": "https://www.tvmaze.com/episodes/40655/friends-1x10-the-one-with-the-monkey",
+      "text_sha256": "892f458ecf3aa51fb7826743909ad3e75d61adfcb45127a139eb80646f40ff98"
+    }
+  ],
+  "replacement": {
+    "replaces_source_document_id": "cmu:2502339:tt0118767:bc445a6a8faa",
+    "title": "Brother (1997 film)",
+    "oldid": 1388912823,
+    "text_sha256": "5ff14fcfb46e833fc5e1d4f23f633599cf6e675e9d9f7ddc75d5203042669b39"
+  }
+}

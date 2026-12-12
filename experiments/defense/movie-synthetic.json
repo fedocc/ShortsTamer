@@ -1,0 +1,643 @@
+{
+  "questions": 71,
+  "distinct_targets": 71,
+  "all_questions": 149,
+  "hit1_all": {
+    "archive": 0.30201342281879195,
+    "enriched": 0.40268456375838924,
+    "e5": 0.0,
+    "sections": 0.0,
+    "cmu_e5": 0.0,
+    "movie_ltr": 0.38926174496644295,
+    "no_prior": 0.38926174496644295,
+    "no_neural": 0.33557046979865773,
+    "no_lexical": 0.0,
+    "no_metadata": 0.31543624161073824,
+    "no_split": 0.38926174496644295,
+    "no_lead_cast": 0.38926174496644295,
+    "balanced": 0.33557046979865773,
+    "rank_fusion": 0.16778523489932887,
+    "bm25": 0.046979865771812075,
+    "plot_bm25": 0.22818791946308725,
+    "ltr": 0.18120805369127516
+  },
+  "missing": [
+    {
+      "query_id": "tot24-2009",
+      "correct": "wiki:39693688"
+    },
+    {
+      "query_id": "tot24-2020",
+      "correct": "wiki:55738008"
+    },
+    {
+      "query_id": "tot24-2030",
+      "correct": "wiki:67180678"
+    },
+    {
+      "query_id": "tot24-2037",
+      "correct": "wiki:57963342"
+    },
+    {
+      "query_id": "tot24-2047",
+      "correct": "wiki:40038204"
+    },
+    {
+      "query_id": "tot24-2061",
+      "correct": "wiki:43962278"
+    },
+    {
+      "query_id": "tot24-2066",
+      "correct": "wiki:59183162"
+    },
+    {
+      "query_id": "tot24-2089",
+      "correct": "wiki:33668481"
+    },
+    {
+      "query_id": "tot24-2093",
+      "correct": "wiki:35307857"
+    },
+    {
+      "query_id": "tot24-2105",
+      "correct": "wiki:43530847"
+    },
+    {
+      "query_id": "tot24-2106",
+      "correct": "wiki:63000177"
+    },
+    {
+      "query_id": "tot24-2109",
+      "correct": "wiki:66841486"
+    },
+    {
+      "query_id": "tot24-2142",
+      "correct": "wiki:43718681"
+    },
+    {
+      "query_id": "tot24-2146",
+      "correct": "wiki:60573399"
+    },
+    {
+      "query_id": "tot24-2152",
+      "correct": "wiki:63390409"
+    },
+    {
+      "query_id": "tot24-2157",
+      "correct": "wiki:43592182"
+    },
+    {
+      "query_id": "tot24-2165",
+      "correct": "wiki:65866314"
+    },
+    {
+      "query_id": "tot24-2166",
+      "correct": "wiki:45086775"
+    },
+    {
+      "query_id": "tot24-2172",
+      "correct": "wiki:62038827"
+    },
+    {
+      "query_id": "tot24-2177",
+      "correct": "wiki:71547248"
+    },
+    {
+      "query_id": "tot24-2193",
+      "correct": "wiki:67274336"
+    },
+    {
+      "query_id": "tot24-2194",
+      "correct": "wiki:55821945"
+    },
+    {
+      "query_id": "tot24-2201",
+      "correct": "wiki:60599040"
+    },
+    {
+      "query_id": "tot24-2202",
+      "correct": "wiki:45462608"
+    },
+    {
+      "query_id": "tot24-2209",
+      "correct": "wiki:56285089"
+    },
+    {
+      "query_id": "tot24-2213",
+      "correct": "wiki:39462005"
+    },
+    {
+      "query_id": "tot24-2226",
+      "correct": "wiki:71740082"
+    },
+    {
+      "query_id": "tot24-2227",
+      "correct": "wiki:57627587"
+    },
+    {
+      "query_id": "tot24-2240",
+      "correct": "wiki:48226417"
+    },
+    {
+      "query_id": "tot24-2260",
+      "correct": "wiki:62858789"
+    },
+    {
+      "query_id": "tot24-2270",
+      "correct": "wiki:66383123"
+    },
+    {
+      "query_id": "tot24-2272",
+      "correct": "wiki:60620058"
+    },
+    {
+      "query_id": "tot24-2285",
+      "correct": "wiki:72185009"
+    },
+    {
+      "query_id": "tot24-2288",
+      "correct": "wiki:58152262"
+    },
+    {
+      "query_id": "tot24-2299",
+      "correct": "wiki:47819324"
+    },
+    {
+      "query_id": "tot24-2300",
+      "correct": "wiki:37584615"
+    },
+    {
+      "query_id": "tot24-2318",
+      "correct": "wiki:72067971"
+    },
+    {
+      "query_id": "tot24-2325",
+      "correct": "wiki:48359197"
+    },
+    {
+      "query_id": "tot24-2349",
+      "correct": "wiki:60755404"
+    },
+    {
+      "query_id": "tot24-2353",
+      "correct": "wiki:55011530"
+    },
+    {
+      "query_id": "tot24-2359",
+      "correct": "wiki:58932491"
+    },
+    {
+      "query_id": "tot24-2367",
+      "correct": "wiki:1471831"
+    },
+    {
+      "query_id": "tot24-2369",
+      "correct": "wiki:71457009"
+    },
+    {
+      "query_id": "tot24-2372",
+      "correct": "wiki:37376866"
+    },
+    {
+      "query_id": "tot24-2388",
+      "correct": "wiki:59948461"
+    },
+    {
+      "query_id": "tot24-2389",
+      "correct": "wiki:156745"
+    },
+    {
+      "query_id": "tot24-2391",
+      "correct": "wiki:43389156"
+    },
+    {
+      "query_id": "tot24-2402",
+      "correct": "wiki:54829874"
+    },
+    {
+      "query_id": "tot24-2414",
+      "correct": "wiki:15072865"
+    },
+    {
+      "query_id": "tot24-2415",
+      "correct": "wiki:65825243"
+    },
+    {
+      "query_id": "tot24-2423",
+      "correct": "wiki:45051683"
+    },
+    {
+      "query_id": "tot24-2425",
+      "correct": "wiki:62412040"
+    },
+    {
+      "query_id": "tot24-2447",
+      "correct": "wiki:72108003"
+    },
+    {
+      "query_id": "tot24-2448",
+      "correct": "wiki:69236234"
+    },
+    {
+      "query_id": "tot24-2449",
+      "correct": "wiki:18594320"
+    },
+    {
+      "query_id": "tot24-2453",
+      "correct": "wiki:46585079"
+    },
+    {
+      "query_id": "tot24-2461",
+      "correct": "wiki:46296657"
+    },
+    {
+      "query_id": "tot24-2469",
+      "correct": "wiki:70150378"
+    },
+    {
+      "query_id": "tot24-2476",
+      "correct": "wiki:53923310"
+    },
+    {
+      "query_id": "tot24-2483",
+      "correct": "wiki:30043437"
+    },
+    {
+      "query_id": "tot24-2489",
+      "correct": "wiki:64704775"
+    },
+    {
+      "query_id": "tot24-2490",
+      "correct": "wiki:65893026"
+    },
+    {
+      "query_id": "tot24-2510",
+      "correct": "wiki:51552400"
+    },
+    {
+      "query_id": "tot24-2512",
+      "correct": "wiki:67042012"
+    },
+    {
+      "query_id": "tot24-2521",
+      "correct": "wiki:430216"
+    },
+    {
+      "query_id": "tot24-2524",
+      "correct": "wiki:67894564"
+    },
+    {
+      "query_id": "tot24-2545",
+      "correct": "wiki:50781870"
+    },
+    {
+      "query_id": "tot24-2552",
+      "correct": "wiki:49834236"
+    },
+    {
+      "query_id": "tot24-2568",
+      "correct": "wiki:35249972"
+    },
+    {
+      "query_id": "tot24-2576",
+      "correct": "wiki:70086878"
+    },
+    {
+      "query_id": "tot24-2579",
+      "correct": "wiki:39820244"
+    },
+    {
+      "query_id": "tot24-2583",
+      "correct": "wiki:71831742"
+    },
+    {
+      "query_id": "tot24-2585",
+      "correct": "wiki:133671"
+    },
+    {
+      "query_id": "tot24-2586",
+      "correct": "wiki:39246316"
+    },
+    {
+      "query_id": "tot24-2592",
+      "correct": "wiki:50356122"
+    },
+    {
+      "query_id": "tot24-2594",
+      "correct": "wiki:55732404"
+    },
+    {
+      "query_id": "tot24-2597",
+      "correct": "wiki:42089078"
+    },
+    {
+      "query_id": "tot24-2599",
+      "correct": "wiki:39306741"
+    }
+  ],
+  "results": {
+    "archive": {
+      "ndcg_at_10": 0.7306593450874052,
+      "map_at_10": 0.702112676056338,
+      "mrr_at_10": 0.702112676056338,
+      "hit_at_1": 0.6338028169014085,
+      "hit_at_3": 0.7605633802816901,
+      "hit_at_10": 0.8169014084507042
+    },
+    "enriched": {
+      "ndcg_at_10": 0.8965443488430603,
+      "map_at_10": 0.8849765258215962,
+      "mrr_at_10": 0.8849765258215962,
+      "hit_at_1": 0.8450704225352113,
+      "hit_at_3": 0.9295774647887324,
+      "hit_at_10": 0.9295774647887324
+    },
+    "e5": {
+      "ndcg_at_10": 0.0,
+      "map_at_10": 0.0,
+      "mrr_at_10": 0.0,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "hit_at_10": 0
+    },
+    "sections": {
+      "ndcg_at_10": 0.024694759341164486,
+      "map_at_10": 0.015157612340710933,
+      "mrr_at_10": 0.015157612340710933,
+      "hit_at_1": 0,
+      "hit_at_3": 0.028169014084507043,
+      "hit_at_10": 0.056338028169014086
+    },
+    "cmu_e5": {
+      "ndcg_at_10": 0.007042253521126761,
+      "map_at_10": 0.004694835680751174,
+      "mrr_at_10": 0.004694835680751174,
+      "hit_at_1": 0,
+      "hit_at_3": 0.014084507042253521,
+      "hit_at_10": 0.014084507042253521
+    },
+    "movie_ltr": {
+      "ndcg_at_10": 0.8805251419037482,
+      "map_at_10": 0.8642410015649452,
+      "mrr_at_10": 0.8642410015649452,
+      "hit_at_1": 0.8169014084507042,
+      "hit_at_3": 0.9014084507042254,
+      "hit_at_10": 0.9295774647887324
+    },
+    "no_prior": {
+      "ndcg_at_10": 0.8805251419037482,
+      "map_at_10": 0.8642410015649452,
+      "mrr_at_10": 0.8642410015649452,
+      "hit_at_1": 0.8169014084507042,
+      "hit_at_3": 0.9014084507042254,
+      "hit_at_10": 0.9295774647887324
+    },
+    "no_neural": {
+      "ndcg_at_10": 0.8033763506801395,
+      "map_at_10": 0.7793427230046949,
+      "mrr_at_10": 0.7793427230046949,
+      "hit_at_1": 0.704225352112676,
+      "hit_at_3": 0.8450704225352113,
+      "hit_at_10": 0.8732394366197183
+    },
+    "no_lexical": {
+      "ndcg_at_10": 0.0,
+      "map_at_10": 0.0,
+      "mrr_at_10": 0.0,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "hit_at_10": 0
+    },
+    "no_metadata": {
+      "ndcg_at_10": 0.753212881502043,
+      "map_at_10": 0.7312206572769953,
+      "mrr_at_10": 0.7312206572769953,
+      "hit_at_1": 0.6619718309859155,
+      "hit_at_3": 0.8028169014084507,
+      "hit_at_10": 0.8169014084507042
+    },
+    "no_split": {
+      "ndcg_at_10": 0.8756680468825815,
+      "map_at_10": 0.8619718309859155,
+      "mrr_at_10": 0.8619718309859155,
+      "hit_at_1": 0.8169014084507042,
+      "hit_at_3": 0.9014084507042254,
+      "hit_at_10": 0.9154929577464789
+    },
+    "no_lead_cast": {
+      "ndcg_at_10": 0.8524770337823893,
+      "map_at_10": 0.8412139503688799,
+      "mrr_at_10": 0.8412139503688799,
+      "hit_at_1": 0.8169014084507042,
+      "hit_at_3": 0.8591549295774648,
+      "hit_at_10": 0.8873239436619719
+    },
+    "balanced": {
+      "ndcg_at_10": 0.812400454516413,
+      "map_at_10": 0.7792253521126761,
+      "mrr_at_10": 0.7792253521126761,
+      "hit_at_1": 0.704225352112676,
+      "hit_at_3": 0.8450704225352113,
+      "hit_at_10": 0.9154929577464789
+    },
+    "rank_fusion": {
+      "ndcg_at_10": 0.6615158584797532,
+      "map_at_10": 0.572300469483568,
+      "mrr_at_10": 0.572300469483568,
+      "hit_at_1": 0.352112676056338,
+      "hit_at_3": 0.7464788732394366,
+      "hit_at_10": 0.9295774647887324
+    },
+    "bm25": {
+      "ndcg_at_10": 0.18375240952925784,
+      "map_at_10": 0.15704225352112677,
+      "mrr_at_10": 0.15704225352112677,
+      "hit_at_1": 0.09859154929577464,
+      "hit_at_3": 0.19718309859154928,
+      "hit_at_10": 0.2676056338028169
+    },
+    "plot_bm25": {
+      "ndcg_at_10": 0.5871125762213495,
+      "map_at_10": 0.5577464788732395,
+      "mrr_at_10": 0.5577464788732395,
+      "hit_at_1": 0.4788732394366197,
+      "hit_at_3": 0.6197183098591549,
+      "hit_at_10": 0.676056338028169
+    },
+    "ltr": {
+      "ndcg_at_10": 0.5042458396885522,
+      "map_at_10": 0.4595238095238095,
+      "mrr_at_10": 0.4595238095238095,
+      "hit_at_1": 0.38028169014084506,
+      "hit_at_3": 0.5211267605633803,
+      "hit_at_10": 0.647887323943662
+    }
+  },
+  "selected": "movie_ltr",
+  "paired_final_vs_bm25": {
+    "delta": 0.6967727323744903,
+    "p_value": 4.999750012499375e-05,
+    "method": "paired_sign_flip_monte_carlo",
+    "n": 71,
+    "metric": "ndcg_at_10",
+    "seed": 20260605,
+    "bootstrap_draws": 10000,
+    "ci95": [
+      0.6030732866652345,
+      0.7855788786128705
+    ],
+    "wins": 58,
+    "ties": 13,
+    "losses": 0
+  },
+  "other_tests": {
+    "plot_bm25": {
+      "delta": 0.29341256568239865,
+      "p_value": 4.999750012499375e-05,
+      "method": "paired_sign_flip_monte_carlo",
+      "n": 71,
+      "metric": "ndcg_at_10",
+      "seed": 20260605,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        0.20562510404676046,
+        0.38471229864194784
+      ],
+      "wins": 31,
+      "ties": 40,
+      "losses": 0
+    },
+    "ltr": {
+      "delta": 0.376279302215196,
+      "p_value": 4.999750012499375e-05,
+      "method": "paired_sign_flip_monte_carlo",
+      "n": 71,
+      "metric": "ndcg_at_10",
+      "seed": 20260605,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        0.28324174232526117,
+        0.46979701032085125
+      ],
+      "wins": 39,
+      "ties": 31,
+      "losses": 1
+    },
+    "enriched": {
+      "delta": -0.016019206939312226,
+      "p_value": 0.4680765961701915,
+      "method": "paired_sign_flip_monte_carlo",
+      "n": 71,
+      "metric": "ndcg_at_10",
+      "seed": 20260605,
+      "bootstrap_draws": 10000,
+      "ci95": [
+        -0.05651926589069608,
+        0.021678457584803756
+      ],
+      "wins": 4,
+      "ties": 61,
+      "losses": 6
+    }
+  },
+  "delta_vs_full": {
+    "no_prior": {
+      "ndcg_at_10": 0.0,
+      "map_at_10": 0.0,
+      "mrr_at_10": 0.0,
+      "hit_at_1": 0.0,
+      "hit_at_3": 0.0,
+      "hit_at_10": 0.0
+    },
+    "no_neural": {
+      "ndcg_at_10": -0.07714879122360874,
+      "map_at_10": -0.08489827856025034,
+      "mrr_at_10": -0.08489827856025034,
+      "hit_at_1": -0.11267605633802824,
+      "hit_at_3": -0.05633802816901412,
+      "hit_at_10": -0.05633802816901412
+    },
+    "no_lexical": {
+      "ndcg_at_10": -0.8805251419037482,
+      "map_at_10": -0.8642410015649452,
+      "mrr_at_10": -0.8642410015649452,
+      "hit_at_1": -0.8169014084507042,
+      "hit_at_3": -0.9014084507042254,
+      "hit_at_10": -0.9295774647887324
+    },
+    "no_metadata": {
+      "ndcg_at_10": -0.12731226040170518,
+      "map_at_10": -0.13302034428794995,
+      "mrr_at_10": -0.13302034428794995,
+      "hit_at_1": -0.15492957746478875,
+      "hit_at_3": -0.09859154929577463,
+      "hit_at_10": -0.11267605633802813
+    },
+    "no_split": {
+      "ndcg_at_10": -0.004857095021166713,
+      "map_at_10": -0.0022691705790297556,
+      "mrr_at_10": -0.0022691705790297556,
+      "hit_at_1": 0.0,
+      "hit_at_3": 0.0,
+      "hit_at_10": -0.014084507042253502
+    },
+    "no_lead_cast": {
+      "ndcg_at_10": -0.02804810812135894,
+      "map_at_10": -0.023027051196065296,
+      "mrr_at_10": -0.023027051196065296,
+      "hit_at_1": 0.0,
+      "hit_at_3": -0.04225352112676062,
+      "hit_at_10": -0.04225352112676051
+    }
+  },
+  "errors": [
+    {
+      "query_id": "tot24-2031",
+      "ndcg": 0.0,
+      "correct": "wiki:1075838",
+      "found": "wiki:6650769",
+      "rank": null,
+      "bm25_rank": null
+    },
+    {
+      "query_id": "tot24-2033",
+      "ndcg": 0.0,
+      "correct": "wiki:3186725",
+      "found": "wiki:4616225",
+      "rank": null,
+      "bm25_rank": null
+    },
+    {
+      "query_id": "tot24-2108",
+      "ndcg": 0.0,
+      "correct": "wiki:14277334",
+      "found": "wiki:15269954",
+      "rank": null,
+      "bm25_rank": null
+    },
+    {
+      "query_id": "tot24-2181",
+      "ndcg": 0.0,
+      "correct": "wiki:441280",
+      "found": "wiki:1133403",
+      "rank": null,
+      "bm25_rank": null
+    },
+    {
+      "query_id": "tot24-2551",
+      "ndcg": 0.0,
+      "correct": "wiki:31724592",
+      "found": "wiki:12044494",
+      "rank": null,
+      "bm25_rank": null
+    }
+  ],
+  "latency": {
+    "warm": true,
+    "exact_top3_matches": 71,
+    "first_ms": 132.395292,
+    "p50_ms": 99.981166,
+    "p95_ms": 123.187208,
+    "scope": "text only with side-by-side comparisons, no network, UI or media decoding"
+  }
+}

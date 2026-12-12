@@ -1,0 +1,251 @@
+{
+  "seed": 20260605,
+  "questions": 98,
+  "vector_count": 156046,
+  "width": 384,
+  "scope": "E5 single query vs all sections",
+  "trial_schema": [
+    "top10_vector_offsets",
+    "vectors_scanned",
+    "nanoseconds"
+  ],
+  "ivf_clusters": 256,
+  "build_seconds": {
+    "int8": 0.20700979200046277,
+    "ivf": 4.535846125007083,
+    "pq": 6.120565165998414
+  },
+  "timings_exclude": "encoding the query and disk preparation",
+  "index_bytes_exclude": "lexical postings, model weights, process overhead and temporary buffers",
+  "int8_rmse": 0.0002962555414034073,
+  "geometry": {
+    "requested_variance": 0.95,
+    "min_dimensions": 304,
+    "dimensions": 320,
+    "variance": 0.9658176957123719,
+    "sample_rows": 10000,
+    "components_at": {
+      "0.5": 81,
+      "0.9": 264,
+      "0.95": 304,
+      "0.99": 354
+    },
+    "mean_norm": 0.8737284896610753,
+    "top_variance": 0.07440248740379986,
+    "cosine": {
+      "mean": 0.7636405825614929,
+      "std": 0.029313238337635994,
+      "pairs": 10000
+    },
+    "centered_cosine": {
+      "mean": 0.0011802366934716702,
+      "std": 0.0962301567196846,
+      "pairs": 10000
+    },
+    "subspaces": 32,
+    "centroids_per_subspace": 256
+  },
+  "results": {
+    "exact": {
+      "recall_at_10": 1.0,
+      "mean_scanned": 156046,
+      "vector_index_bytes": 239686656,
+      "p50_ms": 16.744666,
+      "p95_ms": 21.627917,
+      "coarse_comparisons": 0,
+      "exact_rescore_cap": 0
+    },
+    "ivf_1": {
+      "recall_at_10": 0.4928571428571429,
+      "mean_scanned": 1304.8367346938776,
+      "vector_index_bytes": 241331320,
+      "p50_ms": 2.23225,
+      "p95_ms": 3.186917,
+      "coarse_comparisons": 256,
+      "exact_rescore_cap": 0
+    },
+    "ivf_4": {
+      "recall_at_10": 0.7612244897959184,
+      "mean_scanned": 3918.285714285714,
+      "vector_index_bytes": 241331320,
+      "p50_ms": 4.555125,
+      "p95_ms": 5.686042,
+      "coarse_comparisons": 256,
+      "exact_rescore_cap": 0
+    },
+    "ivf_16": {
+      "recall_at_10": 0.9214285714285715,
+      "mean_scanned": 13230.07142857143,
+      "vector_index_bytes": 241331320,
+      "p50_ms": 11.87275,
+      "p95_ms": 15.080292,
+      "coarse_comparisons": 256,
+      "exact_rescore_cap": 0
+    },
+    "ivf_64": {
+      "recall_at_10": 0.9663265306122449,
+      "mean_scanned": 46663.30612244898,
+      "vector_index_bytes": 241331320,
+      "p50_ms": 26.849666,
+      "p95_ms": 29.66025,
+      "coarse_comparisons": 256,
+      "exact_rescore_cap": 0
+    },
+    "int8": {
+      "recall_at_10": 0.963265306122449,
+      "mean_scanned": 156046,
+      "vector_index_bytes": 60545848,
+      "p50_ms": 21.407,
+      "p95_ms": 23.741875,
+      "coarse_comparisons": 0,
+      "exact_rescore_cap": 0
+    },
+    "pq": {
+      "recall_at_10": 0.25204081632653064,
+      "mean_scanned": 156046,
+      "vector_index_bytes": 5814208,
+      "p50_ms": 8.47475,
+      "p95_ms": 9.417375,
+      "coarse_comparisons": 0,
+      "exact_rescore_cap": 0
+    },
+    "ivfpq_16": {
+      "recall_at_10": 0.2530612244897959,
+      "mean_scanned": 13230.07142857143,
+      "vector_index_bytes": 7458872,
+      "p50_ms": 1.525042,
+      "p95_ms": 1.867625,
+      "coarse_comparisons": 256,
+      "exact_rescore_cap": 0
+    },
+    "ivfpq_16_rescore": {
+      "recall_at_10": 0.6785714285714286,
+      "mean_scanned": 13230.07142857143,
+      "vector_index_bytes": 247145528,
+      "p50_ms": 1.588,
+      "p95_ms": 1.978584,
+      "coarse_comparisons": 256,
+      "exact_rescore_cap": 100
+    }
+  },
+  "frequency": {
+    "original": {
+      "passage": {
+        "entities_seen": 446,
+        "missing": 155600,
+        "maximum": 25,
+        "skewness": 65.14967582320729,
+        "top5": [
+          [
+            100133,
+            25
+          ],
+          [
+            90450,
+            23
+          ],
+          [
+            13584,
+            17
+          ],
+          [
+            138948,
+            16
+          ],
+          [
+            14714,
+            16
+          ]
+        ]
+      },
+      "film": {
+        "entities_seen": 388,
+        "missing": 41819,
+        "maximum": 27,
+        "skewness": 40.246067165846505,
+        "top5": [
+          [
+            3669,
+            27
+          ],
+          [
+            24454,
+            26
+          ],
+          [
+            27073,
+            25
+          ],
+          [
+            37524,
+            16
+          ],
+          [
+            3979,
+            16
+          ]
+        ]
+      },
+      "known_movie_in_ten_passages": 3
+    },
+    "centered": {
+      "passage": {
+        "entities_seen": 583,
+        "missing": 155463,
+        "maximum": 13,
+        "skewness": 46.85536177100893,
+        "top5": [
+          [
+            73741,
+            13
+          ],
+          [
+            49226,
+            13
+          ],
+          [
+            314,
+            13
+          ],
+          [
+            106219,
+            12
+          ],
+          [
+            47165,
+            12
+          ]
+        ]
+      },
+      "film": {
+        "entities_seen": 498,
+        "missing": 41709,
+        "maximum": 14,
+        "skewness": 27.260107280465217,
+        "top5": [
+          [
+            37990,
+            14
+          ],
+          [
+            19939,
+            13
+          ],
+          [
+            13298,
+            13
+          ],
+          [
+            82,
+            13
+          ],
+          [
+            12747,
+            12
+          ]
+        ]
+      },
+      "known_movie_in_ten_passages": 5
+    }
+  }
+}

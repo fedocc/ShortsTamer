@@ -1,0 +1,156 @@
+{
+  "release_id": "plot-pilot-93dab0b2debf24",
+  "quality": "target_selected_plot_pilot",
+  "errors": [
+    {
+      "query_id": "stq-0010",
+      "target_ids": [
+        "tt0071562"
+      ],
+      "target_ranks_at_20": {
+        "bm25": 2,
+        "dense": 19,
+        "hybrid": 1,
+        "final": 14,
+        "dense_reranked": 18
+      },
+      "selected_document": {
+        "bm25": "pilot:wikipedia-ru:110063:154551728:tt0071562:5acd562561f8:494",
+        "dense": "pilot:wikipedia-ru:110063:154551728:tt0071562:5acd562561f8:0",
+        "hybrid": "pilot:wikipedia-ru:110063:154551728:tt0071562:5acd562561f8:494",
+        "final": "pilot:wikipedia-ru:110063:154551728:tt0071562:5acd562561f8:494",
+        "dense_reranked": "pilot:wikipedia-ru:110063:154551728:tt0071562:5acd562561f8:0"
+      },
+      "rank_1": {
+        "bm25": "Объезд (фильм, 2016)",
+        "dense": "Корабль приплывает",
+        "hybrid": "The Godfather Part II",
+        "final": "Джипси 83",
+        "dense_reranked": "Сурикаты (фильм)"
+      }
+    },
+    {
+      "query_id": "stq-0032",
+      "target_ids": [
+        "tt0133093"
+      ],
+      "target_ranks_at_20": {
+        "bm25": null,
+        "dense": 12,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": 5
+      },
+      "selected_document": {
+        "bm25": null,
+        "dense": "pilot:wikipedia-ru:42958:156113195:tt0133093:6616f9624e98:760",
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": "pilot:wikipedia-ru:42958:156113195:tt0133093:6616f9624e98:760"
+      },
+      "rank_1": {
+        "bm25": "Тринадцатый воин",
+        "dense": "Всё или ничего (фильм, 2005)",
+        "hybrid": "Демоны 2",
+        "final": "Каратэ-пацан",
+        "dense_reranked": "Каратэ-пацан"
+      }
+    },
+    {
+      "query_id": "stq-0033",
+      "target_ids": [
+        "tt0137523"
+      ],
+      "target_ranks_at_20": {
+        "bm25": 2,
+        "dense": 20,
+        "hybrid": 1,
+        "final": 11,
+        "dense_reranked": 1
+      },
+      "selected_document": {
+        "bm25": "pilot:wikipedia-ru:45701:156198165:tt0137523:30d740d898db:114",
+        "dense": "pilot:wikipedia-ru:45701:156198165:tt0137523:30d740d898db:266",
+        "hybrid": "pilot:wikipedia-ru:45701:156198165:tt0137523:30d740d898db:114",
+        "final": "pilot:wikipedia-ru:45701:156198165:tt0137523:30d740d898db:114",
+        "dense_reranked": "pilot:wikipedia-ru:45701:156198165:tt0137523:30d740d898db:266"
+      },
+      "rank_1": {
+        "bm25": "Берлин-Александерплац (фильм)",
+        "dense": "Строгий выговор (фильм)",
+        "hybrid": "Fight Club",
+        "final": "Калькутта (фильм, 1946)",
+        "dense_reranked": "Fight Club"
+      }
+    },
+    {
+      "query_id": "stq-0052",
+      "target_ids": [
+        "tt0664521"
+      ],
+      "target_ranks_at_20": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null
+      },
+      "selected_document": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null
+      },
+      "rank_1": {
+        "bm25": "За пределами закона",
+        "dense": "На следующий день (фильм, 2017)",
+        "hybrid": "Pilot",
+        "final": "Она (фильм, 2016)",
+        "dense_reranked": "Клуб «Завтрак»"
+      }
+    },
+    {
+      "query_id": "stq-0055",
+      "target_ids": [
+        "tt1848619"
+      ],
+      "target_ranks_at_20": {
+        "bm25": null,
+        "dense": 13,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": 1
+      },
+      "selected_document": {
+        "bm25": null,
+        "dense": "pilot:wikipedia-en:31668224:1369934060:tt1848619:5e36fc1176b5:304",
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": "pilot:wikipedia-en:31668224:1369934060:tt1848619:5e36fc1176b5:304"
+      },
+      "rank_1": {
+        "bm25": "По версии Барни",
+        "dense": "Капитан Волконогов бежал",
+        "hybrid": "Долгое ожидание",
+        "final": "Странный треугольник",
+        "dense_reranked": "Dwight K. Schrute, (Acting) Manager"
+      }
+    }
+  ],
+  "exploratory_hybrid_vs_bm25": {
+    "metric": "target_mrr_at_10",
+    "by_query": {
+      "delta": 0.17691468253968254,
+      "p_value": 0.00024998750062496874,
+      "method": "paired_sign_flip_monte_carlo",
+      "n": 40
+    },
+    "by_family": {
+      "delta": 0.1620446682946683,
+      "p_value": 0.0048828125,
+      "method": "paired_sign_flip_exact",
+      "n": 13
+    }
+  }
+}

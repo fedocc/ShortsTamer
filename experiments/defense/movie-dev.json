@@ -1,0 +1,314 @@
+{
+  "questions": 107,
+  "distinct_targets": 107,
+  "all_questions": 144,
+  "hit1_all": {
+    "archive": 0.027777777777777776,
+    "enriched": 0.05555555555555555,
+    "e5": 0.006944444444444444,
+    "sections": 0.013888888888888888,
+    "cmu_e5": 0.013888888888888888,
+    "movie_ltr": 0.0625,
+    "no_prior": 0.0625,
+    "no_neural": 0.05555555555555555,
+    "no_lexical": 0.0,
+    "no_metadata": 0.048611111111111105,
+    "no_split": 0.0625,
+    "no_lead_cast": 0.048611111111111105,
+    "balanced": 0.048611111111111105,
+    "rank_fusion": 0.034722222222222224
+  },
+  "missing": [
+    {
+      "query_id": "tot23-test-662",
+      "correct": "wiki:32467228"
+    },
+    {
+      "query_id": "tot23-test-852",
+      "correct": "wiki:1039329"
+    },
+    {
+      "query_id": "tot23-test-505",
+      "correct": "wiki:1037237"
+    },
+    {
+      "query_id": "tot23-test-960",
+      "correct": "wiki:49210347"
+    },
+    {
+      "query_id": "tot23-test-869",
+      "correct": "wiki:37702401"
+    },
+    {
+      "query_id": "tot23-test-743",
+      "correct": "wiki:32635420"
+    },
+    {
+      "query_id": "tot23-test-361",
+      "correct": "wiki:30658381"
+    },
+    {
+      "query_id": "tot23-test-232",
+      "correct": "wiki:13290"
+    },
+    {
+      "query_id": "tot23-test-884",
+      "correct": "wiki:43983853"
+    },
+    {
+      "query_id": "tot23-test-1067",
+      "correct": "wiki:39469456"
+    },
+    {
+      "query_id": "tot23-test-277",
+      "correct": "wiki:42797977"
+    },
+    {
+      "query_id": "tot23-test-370",
+      "correct": "wiki:37112272"
+    },
+    {
+      "query_id": "tot23-test-740",
+      "correct": "wiki:17525955"
+    },
+    {
+      "query_id": "tot23-test-334",
+      "correct": "wiki:37063588"
+    },
+    {
+      "query_id": "tot23-test-302",
+      "correct": "wiki:47180975"
+    },
+    {
+      "query_id": "tot23-test-572",
+      "correct": "wiki:10386770"
+    },
+    {
+      "query_id": "tot23-test-667",
+      "correct": "wiki:2217742"
+    },
+    {
+      "query_id": "tot23-test-630",
+      "correct": "wiki:33477611"
+    },
+    {
+      "query_id": "tot23-test-970",
+      "correct": "wiki:35944844"
+    },
+    {
+      "query_id": "tot23-test-460",
+      "correct": "wiki:53897619"
+    },
+    {
+      "query_id": "tot23-test-275",
+      "correct": "wiki:12061556"
+    },
+    {
+      "query_id": "tot23-test-190",
+      "correct": "wiki:5590094"
+    },
+    {
+      "query_id": "tot23-test-750",
+      "correct": "wiki:357233"
+    },
+    {
+      "query_id": "tot23-test-979",
+      "correct": "wiki:44389218"
+    },
+    {
+      "query_id": "tot23-test-661",
+      "correct": "wiki:2706186"
+    },
+    {
+      "query_id": "tot23-test-729",
+      "correct": "wiki:20319956"
+    },
+    {
+      "query_id": "tot23-test-616",
+      "correct": "wiki:32289796"
+    },
+    {
+      "query_id": "tot23-test-582",
+      "correct": "wiki:2883615"
+    },
+    {
+      "query_id": "tot23-test-526",
+      "correct": "wiki:40141710"
+    },
+    {
+      "query_id": "tot23-test-931",
+      "correct": "wiki:43983853"
+    },
+    {
+      "query_id": "tot23-test-691",
+      "correct": "wiki:3353973"
+    },
+    {
+      "query_id": "tot23-test-327",
+      "correct": "wiki:39137596"
+    },
+    {
+      "query_id": "tot23-test-452",
+      "correct": "wiki:36321904"
+    },
+    {
+      "query_id": "tot23-test-508",
+      "correct": "wiki:36476543"
+    },
+    {
+      "query_id": "tot23-test-650",
+      "correct": "wiki:12417140"
+    },
+    {
+      "query_id": "tot23-test-539",
+      "correct": "wiki:5533869"
+    },
+    {
+      "query_id": "tot23-test-263",
+      "correct": "wiki:4634823"
+    }
+  ],
+  "results": {
+    "archive": {
+      "ndcg_at_10": 0.06835852363597916,
+      "map_at_10": 0.05500667556742323,
+      "mrr_at_10": 0.05500667556742323,
+      "hit_at_1": 0.037383177570093455,
+      "hit_at_3": 0.056074766355140186,
+      "hit_at_10": 0.11214953271028037
+    },
+    "enriched": {
+      "ndcg_at_10": 0.09773145167839777,
+      "map_at_10": 0.08785046728971962,
+      "mrr_at_10": 0.08785046728971962,
+      "hit_at_1": 0.07476635514018691,
+      "hit_at_3": 0.08411214953271028,
+      "hit_at_10": 0.1308411214953271
+    },
+    "e5": {
+      "ndcg_at_10": 0.016003872656224712,
+      "map_at_10": 0.012461059190031152,
+      "mrr_at_10": 0.012461059190031152,
+      "hit_at_1": 0.009345794392523364,
+      "hit_at_3": 0.009345794392523364,
+      "hit_at_10": 0.028037383177570093
+    },
+    "sections": {
+      "ndcg_at_10": 0.025349667048748078,
+      "map_at_10": 0.021806853582554516,
+      "mrr_at_10": 0.021806853582554516,
+      "hit_at_1": 0.018691588785046728,
+      "hit_at_3": 0.018691588785046728,
+      "hit_at_10": 0.037383177570093455
+    },
+    "cmu_e5": {
+      "ndcg_at_10": 0.03515756548731696,
+      "map_at_10": 0.03115264797507788,
+      "mrr_at_10": 0.03115264797507788,
+      "hit_at_1": 0.018691588785046728,
+      "hit_at_3": 0.04672897196261682,
+      "hit_at_10": 0.04672897196261682
+    },
+    "movie_ltr": {
+      "ndcg_at_10": 0.12873619836546488,
+      "map_at_10": 0.11117415813677496,
+      "mrr_at_10": 0.11117415813677496,
+      "hit_at_1": 0.08411214953271028,
+      "hit_at_3": 0.12149532710280374,
+      "hit_at_10": 0.18691588785046728
+    },
+    "no_prior": {
+      "ndcg_at_10": 0.12873619836546488,
+      "map_at_10": 0.11117415813677496,
+      "mrr_at_10": 0.11117415813677496,
+      "hit_at_1": 0.08411214953271028,
+      "hit_at_3": 0.12149532710280374,
+      "hit_at_10": 0.18691588785046728
+    },
+    "no_neural": {
+      "ndcg_at_10": 0.08738944988750223,
+      "map_at_10": 0.08037383177570094,
+      "mrr_at_10": 0.08037383177570094,
+      "hit_at_1": 0.07476635514018691,
+      "hit_at_3": 0.07476635514018691,
+      "hit_at_10": 0.11214953271028037
+    },
+    "no_lexical": {
+      "ndcg_at_10": 0.0,
+      "map_at_10": 0.0,
+      "mrr_at_10": 0.0,
+      "hit_at_1": 0,
+      "hit_at_3": 0,
+      "hit_at_10": 0
+    },
+    "no_metadata": {
+      "ndcg_at_10": 0.10475982872923323,
+      "map_at_10": 0.09049844236760124,
+      "mrr_at_10": 0.09049844236760124,
+      "hit_at_1": 0.06542056074766354,
+      "hit_at_3": 0.102803738317757,
+      "hit_at_10": 0.14953271028037382
+    },
+    "no_split": {
+      "ndcg_at_10": 0.12916950390200985,
+      "map_at_10": 0.11187509271621421,
+      "mrr_at_10": 0.11187509271621421,
+      "hit_at_1": 0.08411214953271028,
+      "hit_at_3": 0.12149532710280374,
+      "hit_at_10": 0.18691588785046728
+    },
+    "no_lead_cast": {
+      "ndcg_at_10": 0.11768593655775673,
+      "map_at_10": 0.10133511348464619,
+      "mrr_at_10": 0.10133511348464619,
+      "hit_at_1": 0.06542056074766354,
+      "hit_at_3": 0.12149532710280374,
+      "hit_at_10": 0.16822429906542055
+    },
+    "balanced": {
+      "ndcg_at_10": 0.12270065943701525,
+      "map_at_10": 0.10277406912920932,
+      "mrr_at_10": 0.10277406912920932,
+      "hit_at_1": 0.06542056074766354,
+      "hit_at_3": 0.12149532710280374,
+      "hit_at_10": 0.18691588785046728
+    },
+    "rank_fusion": {
+      "ndcg_at_10": 0.08892618247312138,
+      "map_at_10": 0.07562305295950156,
+      "mrr_at_10": 0.07562305295950156,
+      "hit_at_1": 0.04672897196261682,
+      "hit_at_3": 0.102803738317757,
+      "hit_at_10": 0.1308411214953271
+    }
+  },
+  "split": {
+    "train": {
+      "original": 150,
+      "original_in_catalog": 103,
+      "unique_split": 150,
+      "covered": 103,
+      "outside": 47,
+      "covered_movies": 99
+    },
+    "dev": {
+      "original": 150,
+      "original_in_catalog": 101,
+      "unique_split": 143,
+      "covered": 98,
+      "outside": 45,
+      "earlier_target": 7,
+      "covered_movies": 97
+    },
+    "test": {
+      "original": 150,
+      "original_in_catalog": 113,
+      "unique_split": 144,
+      "covered": 107,
+      "outside": 37,
+      "earlier_target": 6,
+      "covered_movies": 107
+    }
+  },
+  "training_seconds": 16.41632829199807
+}

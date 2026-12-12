@@ -1,0 +1,29 @@
+{
+  "methods": [
+    "bm25",
+    "dense",
+    "hybrid"
+  ],
+  "corpus_release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+  "documents": {
+    "plot_chunk": 581809
+  },
+  "layer": "all",
+  "encoder": "models/encoder",
+  "reranker": null,
+  "candidate_depth": 512,
+  "vector_bytes": 893658624,
+  "encoder_bytes": 118308126,
+  "reranker_bytes": null,
+  "lexical_index_bytes": 465313792,
+  "lexical_seconds": 10.071795041003497,
+  "cache": {
+    "lexical": false,
+    "dense": false
+  },
+  "peak_process_bytes": 2010333184,
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu": "arm",
+  "index_seconds": 1955.6849882079987,
+  "median_combined_query_ms": null
+}

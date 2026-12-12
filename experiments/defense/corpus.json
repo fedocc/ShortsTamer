@@ -1,0 +1,43 @@
+{
+  "raw_plots": 42306,
+  "movies": 42207,
+  "words": 13110935,
+  "documents": 581809,
+  "missing_title_or_text": 99,
+  "distinct_casefolded_texts": 581750,
+  "release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+  "status": "validated",
+  "scope": "CMU plot passages",
+  "source": "https://www.cs.cmu.edu/~ark/personas/data/MovieSummaries.tar.gz",
+  "source_sha256": "6c3bd3d42046c4b87e2267f2e2599ba6f651b8ad23a8998237c3d2bb338ac559",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+  "attribution": "English Wikipedia via D. Bamman, B. O'Connor and N. Smith, CMU Movie Summary Corpus",
+  "decades": {
+    "1010": 1,
+    "1890": 30,
+    "1900": 39,
+    "1910": 428,
+    "1920": 812,
+    "1930": 2079,
+    "1940": 2133,
+    "1950": 2642,
+    "1960": 2666,
+    "1970": 3175,
+    "1980": 4237,
+    "1990": 5827,
+    "2000": 12247,
+    "2010": 3273,
+    "unknown": 2618
+  },
+  "window_words": 40,
+  "stride": 22,
+  "content_sha256": "1500eddf435d6ab13feb6ff19798080d21be5091b5ef62e0d893d867359d5b98",
+  "files": [
+    {
+      "record_type": "plot_chunk",
+      "path": "scenes.jsonl.gz",
+      "sha256": "c9c516b5714c66ca54a7932cb16a0283a946f74f5e06f89fa597a75e3329c6a0",
+      "rows": 581809
+    }
+  ]
+}

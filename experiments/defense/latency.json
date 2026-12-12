@@ -1,0 +1,8 @@
+{
+  "questions": 107,
+  "first_call_ms": 148.463042,
+  "p50_ms": 112.492458,
+  "p95_ms": 160.867084,
+  "scope": "warm index, selected text ranker incl. evidence fetch, UI and ASR excluded",
+  "exact_top3_matches": 107
+}

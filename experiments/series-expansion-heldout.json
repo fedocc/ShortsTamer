@@ -1,0 +1,145 @@
+{
+  "source": "https://www.tvmaze.com/api",
+  "scope": "series",
+  "architecture": "arm64",
+  "gallery": 295,
+  "references": 3469,
+  "manifest": "e70e710483ea814e12d0fab6ae62fddd59895a08254aa664aafcc1a0be83c5a5",
+  "supplement": "79294fbba26e0e807313e38ebbbe84a73bbb4ba8a1b54e0cc28da2562a3e02e7",
+  "titles": 907,
+  "posters": 884,
+  "results": {
+    "test": {
+      "shows": 132,
+      "views": {
+        "landscape": {
+          "queries": 393,
+          "small_prototype": 129,
+          "large_prototype": 214,
+          "large_nearest_three": 201,
+          "correct": 178,
+          "wrong": 48,
+          "abstained": 167,
+          "clear_correct": 125,
+          "clear_wrong": 15,
+          "visual_correct": 83,
+          "visual_wrong": 6,
+          "title_support_correct": 122,
+          "title_support_wrong": 28,
+          "title_support_without_vote_correct": 22,
+          "title_support_without_vote_wrong": 20
+        },
+        "vertical_crop": {
+          "queries": 393,
+          "small_prototype": 77,
+          "large_prototype": 144,
+          "large_nearest_three": 138,
+          "correct": 114,
+          "wrong": 62,
+          "abstained": 217,
+          "clear_correct": 67,
+          "clear_wrong": 12,
+          "visual_correct": 36,
+          "visual_wrong": 7,
+          "title_support_correct": 88,
+          "title_support_wrong": 21,
+          "title_support_without_vote_correct": 19,
+          "title_support_without_vote_wrong": 13
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 786,
+        "p50_ms": 135.51,
+        "p95_ms": 142.86
+      }
+    },
+    "additional_test": {
+      "shows": 154,
+      "views": {
+        "landscape": {
+          "queries": 452,
+          "small_prototype": 124,
+          "large_prototype": 193,
+          "large_nearest_three": 210,
+          "correct": 158,
+          "wrong": 77,
+          "abstained": 217,
+          "clear_correct": 104,
+          "clear_wrong": 18,
+          "visual_correct": 69,
+          "visual_wrong": 8,
+          "title_support_correct": 86,
+          "title_support_wrong": 38,
+          "title_support_without_vote_correct": 19,
+          "title_support_without_vote_wrong": 28
+        },
+        "vertical_crop": {
+          "queries": 452,
+          "small_prototype": 46,
+          "large_prototype": 109,
+          "large_nearest_three": 116,
+          "correct": 74,
+          "wrong": 71,
+          "abstained": 307,
+          "clear_correct": 38,
+          "clear_wrong": 23,
+          "visual_correct": 20,
+          "visual_wrong": 9,
+          "title_support_correct": 44,
+          "title_support_wrong": 25,
+          "title_support_without_vote_correct": 14,
+          "title_support_without_vote_wrong": 13
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 904,
+        "p50_ms": 135.93,
+        "p95_ms": 144.87
+      }
+    },
+    "outside": {
+      "shows": 16,
+      "views": {
+        "landscape": {
+          "queries": 93,
+          "small_prototype": 0,
+          "large_prototype": 0,
+          "large_nearest_three": 0,
+          "correct": 0,
+          "wrong": 20,
+          "abstained": 73,
+          "clear_correct": 0,
+          "clear_wrong": 5,
+          "visual_correct": 0,
+          "visual_wrong": 3,
+          "title_support_correct": 0,
+          "title_support_wrong": 4,
+          "title_support_without_vote_correct": 0,
+          "title_support_without_vote_wrong": 3
+        },
+        "vertical_crop": {
+          "queries": 93,
+          "small_prototype": 0,
+          "large_prototype": 0,
+          "large_nearest_three": 0,
+          "correct": 0,
+          "wrong": 14,
+          "abstained": 79,
+          "clear_correct": 0,
+          "clear_wrong": 1,
+          "visual_correct": 0,
+          "visual_wrong": 0,
+          "title_support_correct": 0,
+          "title_support_wrong": 3,
+          "title_support_without_vote_correct": 0,
+          "title_support_without_vote_wrong": 3
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 186,
+        "p50_ms": 135.47,
+        "p95_ms": 143.0
+      }
+    }
+  }
+}

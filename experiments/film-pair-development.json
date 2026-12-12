@@ -1,0 +1,62 @@
+{
+  "scope": "development only, two views per image, posters and names only",
+  "film_manifest": "4a812fb2b4d7a747d9a5b99eb6157099e5cfe9f75d21ee96332a4c75b880f2b2",
+  "tv_manifest": "e70e710483ea814e12d0fab6ae62fddd59895a08254aa664aafcc1a0be83c5a5",
+  "index": "03ce30228957c063fe7d8b8f212bfeeb4263c8433ddf04d8dad10ac596fdd032",
+  "posters": 816,
+  "titles": 1577,
+  "images": {
+    "dev": 211,
+    "outside": 34,
+    "tv": 393
+  },
+  "queries": 1276,
+  "rows": 55915,
+  "positives": 422,
+  "min_negative": 2.25,
+  "C": 0.15,
+  "folds": 4,
+  "sklearn": "1.7.2",
+  "channels": [
+    "poster_large",
+    "poster_small",
+    "name_large",
+    "name_small"
+  ],
+  "top1_before_filters": {
+    "poster_large": {
+      "landscape": 122,
+      "vertical_crop": 97
+    },
+    "poster_small": {
+      "landscape": 87,
+      "vertical_crop": 58
+    },
+    "name_large": {
+      "landscape": 65,
+      "vertical_crop": 68
+    },
+    "name_small": {
+      "landscape": 35,
+      "vertical_crop": 32
+    },
+    "joint": {
+      "landscape": 132,
+      "vertical_crop": 110
+    }
+  },
+  "coefficients": [
+    1.172625,
+    0.205427,
+    0.723305,
+    -0.006928
+  ],
+  "intercept": -9.28451,
+  "normalized_rounded": [
+    0.55,
+    0.1,
+    0.35,
+    0.0
+  ],
+  "matches_frozen_weights": true
+}

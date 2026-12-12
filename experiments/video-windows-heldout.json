@@ -1,0 +1,32 @@
+{
+  "scope": "outside the scene gallery only, one sequence per show, first button vs no clicks",
+  "server_version": "0.7.17",
+  "shows": 16,
+  "frames_per_view": 93,
+  "views": {
+    "native_vertical": {
+      "automatic": {
+        "correct": 0,
+        "wrong_or_unlinked": 1,
+        "abstained": 15
+      },
+      "first_available": {
+        "correct": 0,
+        "wrong_or_unlinked": 1,
+        "abstained": 15
+      }
+    },
+    "letterboxed": {
+      "automatic": {
+        "correct": 0,
+        "wrong_or_unlinked": 0,
+        "abstained": 16
+      },
+      "first_available": {
+        "correct": 0,
+        "wrong_or_unlinked": 1,
+        "abstained": 15
+      }
+    }
+  }
+}

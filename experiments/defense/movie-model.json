@@ -1,0 +1,179 @@
+{
+  "release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+  "selected": "movie_ltr",
+  "models": {
+    "movie_ltr": {
+      "features": [
+        "archive",
+        "plot",
+        "metadata",
+        "enriched",
+        "e5",
+        "sections",
+        "lead",
+        "detail"
+      ],
+      "weights": [
+        0.0,
+        1.0480608385868948,
+        0.0,
+        0.7792815515061494,
+        0.0,
+        0.36940667991589726,
+        0.5344543930213319,
+        0.0
+      ],
+      "pairs": 15087,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    },
+    "no_prior": {
+      "features": [
+        "archive",
+        "plot",
+        "metadata",
+        "enriched",
+        "e5",
+        "sections",
+        "lead"
+      ],
+      "weights": [
+        0.0,
+        1.0480574818038544,
+        0.0,
+        0.7792846630009571,
+        0.0,
+        0.369407254773743,
+        0.5344541881248086
+      ],
+      "pairs": 15087,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    },
+    "no_neural": {
+      "features": [
+        "archive",
+        "plot",
+        "metadata",
+        "enriched",
+        "detail"
+      ],
+      "weights": [
+        0.060610091123926825,
+        1.1633124322652328,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pairs": 10644,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    },
+    "no_lexical": {
+      "features": [
+        "e5",
+        "sections",
+        "lead",
+        "detail"
+      ],
+      "weights": [
+        0.0,
+        0.0,
+        0.5199032065791028,
+        2.8260217004662698
+      ],
+      "pairs": 9314,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    },
+    "no_metadata": {
+      "features": [
+        "archive",
+        "cmu_e5",
+        "cmu_sections"
+      ],
+      "weights": [
+        1.04286748791584,
+        0.0,
+        0.39774735430311653
+      ],
+      "pairs": 9401,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    },
+    "no_split": {
+      "features": [
+        "archive",
+        "plot",
+        "metadata",
+        "enriched",
+        "e5",
+        "lead",
+        "detail"
+      ],
+      "weights": [
+        0.0,
+        1.0836812290597664,
+        0.0,
+        0.7067861163117173,
+        0.4133046045719551,
+        0.49670213060922586,
+        0.0
+      ],
+      "pairs": 14500,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    },
+    "no_lead_cast": {
+      "features": [
+        "archive",
+        "plot",
+        "e5",
+        "sections"
+      ],
+      "weights": [
+        0.19545689950588369,
+        1.168410152823103,
+        0.0,
+        0.5715715058721447
+      ],
+      "pairs": 10769,
+      "questions": 201,
+      "penalty": 0.003,
+      "iterations": 600,
+      "hard_per_channel": 10,
+      "random_per_topic": 24
+    }
+  },
+  "candidates": [
+    "movie_ltr",
+    "no_prior",
+    "balanced",
+    "rank_fusion"
+  ],
+  "seed": 20260605,
+  "fit": [
+    "tot23-train",
+    "tot23-dev"
+  ],
+  "selection": "tot23-test",
+  "movie_order_sha256": "6492f4895562613534c208a5b61f57fe8da514b814dd8083e0f9ddbf2d0fdad4"
+}

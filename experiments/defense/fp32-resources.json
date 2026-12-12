@@ -1,0 +1,13 @@
+{
+  "encoder": "models/encoder-fp32",
+  "lexical_seconds": 0.4443922089994885,
+  "dense_seconds": 1.199128334003035,
+  "plot_index_seconds": 5.912115291001101,
+  "lexical_cached": true,
+  "dense_cached": true,
+  "lexical_bytes": 465313792,
+  "vector_bytes": 893658624,
+  "vector_sha256": "6f78eb33a79d9698922f85960c3180c31b45507c971270bc4dded624a37cd958",
+  "release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+  "peak_process_bytes": 4494376960
+}

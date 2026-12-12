@@ -1,0 +1,73 @@
+{
+  "base": {
+    "articles": {
+      "release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+      "key": "41e63b013c8b55a4021e82d098a6a6c0acfcf230ca3e4267628104d36dfc4985",
+      "sha256": "e4e09780acce93ecb538010fd84c55b1f6089125296b4a07b72de032aaec732a",
+      "article_sha256": "5bcccf1df55d08f24e8cd7a09d8f0ab53bc00876ce40cba9e10c2d5c61280e4d",
+      "article_source": "https://surfdrive.surf.nl/files/index.php/s/sWLysSXtFRLz8R1/download",
+      "cmu_films": 42207,
+      "article_records": 231852,
+      "matched": {
+        "page_title": 40605,
+        "lead": 40451,
+        "article_plot": 40073,
+        "cast": 4368
+      },
+      "article_ids": 231848,
+      "duplicate_rows_in_join": 3,
+      "ambiguous_joins": 3,
+      "preparation_seconds": 20.51708833399607,
+      "file_bytes": 66567258
+    },
+    "e5": {
+      "key": "ddc0200c306475ac649869a682b01b89419d2a47f951ce73b83fcfe2beef7d5e",
+      "sha256": "b9f95f624ad7d072a68afc19a1af55033bc6b6a04489ed9583badf3582d24350",
+      "rows": 156046,
+      "width": 384,
+      "movies": 42207,
+      "model": "intfloat/multilingual-e5-small",
+      "doc_prefix": "passage: ",
+      "query_prefix": "query: ",
+      "token_limit": 256,
+      "build_seconds": 2444.012564375,
+      "bytes": 239686656
+    },
+    "control": null,
+    "words": {
+      "movies_with_credits": 37762,
+      "build_seconds": 32.854276958998526,
+      "key": "afeff0825357f92ac8c3abbc8c0616983e281ddf3d8399ba9a49954a53eade45",
+      "sha256": "e4f6bcae3d8619be3f8e6ef49bd7e625bf7e10e356e9a90ff6d0d9dc2e2e7a6d"
+    },
+    "word_bytes": 214028288,
+    "words_cache_hit": true,
+    "start_seconds": 2.9806862920013373
+  },
+  "links": {
+    "key": "b028fa961c6237288a6748d6e0c70a030c744380d71d40c2a7cda0ab33ce6667",
+    "sha256": "4aa6b0648ade0292d2cd33b0777a0bf90b35f826cdce975c051834a4b864e67b",
+    "sources": 231848,
+    "distinct_titles": 40605,
+    "links": 129946,
+    "nonzero": 24672,
+    "build_seconds": 34.274256625001726,
+    "bytes": 129533
+  },
+  "bge": {
+    "key": "4f758e4eb265e449f8868c33c6de8eeab9aa33d92c2206efede909bd4b2eddc7",
+    "sha256": "b4ab626367b954da817cd04196ffea7b5c68fc8e4b637a5d528ed79a52a19001",
+    "rows": 156046,
+    "width": 384,
+    "movies": 42207,
+    "model": "BAAI/bge-small-en-v1.5",
+    "doc_prefix": "",
+    "query_prefix": "Represent this sentence for searching relevant passages: ",
+    "token_limit": 256,
+    "build_seconds": 2661.668179291999,
+    "bytes": 239686656
+  },
+  "startup_seconds": 3.5271302920009475,
+  "training_peak_bytes": 3103277056,
+  "peak_process_bytes": 3974643712
+}

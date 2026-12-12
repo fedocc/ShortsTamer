@@ -1,0 +1,75 @@
+{
+  "source": "Cinemeta / MetaHub",
+  "scope": "backdrop to poster and name only",
+  "architecture": "arm64",
+  "manifest": "4a812fb2b4d7a747d9a5b99eb6157099e5cfe9f75d21ee96332a4c75b880f2b2",
+  "index": "03ce30228957c063fe7d8b8f212bfeeb4263c8433ddf04d8dad10ac596fdd032",
+  "posters": 816,
+  "wiki": 472,
+  "titles": 1577,
+  "backdrops_in_search": 0,
+  "results": {
+    "test": {
+      "views": {
+        "landscape": {
+          "queries": 127,
+          "poster_large": 55,
+          "poster_small": 40,
+          "name_large": 29,
+          "correct": 19,
+          "wrong": 0,
+          "abstained": 108,
+          "clear_correct": 14,
+          "clear_wrong": 0
+        },
+        "vertical_crop": {
+          "queries": 127,
+          "poster_large": 51,
+          "poster_small": 20,
+          "name_large": 30,
+          "correct": 18,
+          "wrong": 1,
+          "abstained": 108,
+          "clear_correct": 17,
+          "clear_wrong": 0
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 254,
+        "p50_ms": 137.16,
+        "p95_ms": 143.61
+      }
+    },
+    "outside": {
+      "views": {
+        "landscape": {
+          "queries": 12,
+          "poster_large": 0,
+          "poster_small": 0,
+          "name_large": 0,
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 12,
+          "clear_correct": 0,
+          "clear_wrong": 0
+        },
+        "vertical_crop": {
+          "queries": 12,
+          "poster_large": 0,
+          "poster_small": 0,
+          "name_large": 1,
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 12,
+          "clear_correct": 0,
+          "clear_wrong": 0
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 24,
+        "p50_ms": 137.15,
+        "p95_ms": 143.74
+      }
+    }
+  }
+}

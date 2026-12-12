@@ -1,0 +1,85 @@
+{
+  "scope": "single edited frame, no temporal rules, no movie backdrops in search",
+  "geometry_only": false,
+  "split": "dev",
+  "platform": "arm64",
+  "manifests": [
+    "4a812fb2b4d7a747d9a5b99eb6157099e5cfe9f75d21ee96332a4c75b880f2b2",
+    "e70e710483ea814e12d0fab6ae62fddd59895a08254aa664aafcc1a0be83c5a5",
+    "79294fbba26e0e807313e38ebbbe84a73bbb4ba8a1b54e0cc28da2562a3e02e7"
+  ],
+  "posters": 816,
+  "series": 295,
+  "detection_ms_p50_p95": [
+    0.745,
+    0.922
+  ],
+  "groups": {
+    "movie": {
+      "n": 211,
+      "native_cropped": 1,
+      "black": 103,
+      "blur": 108,
+      "found": 174,
+      "precise": 167,
+      "before": {
+        "correct": 31,
+        "wrong": 4,
+        "abstained": 176
+      },
+      "after": {
+        "correct": 51,
+        "wrong": 2,
+        "abstained": 158
+      },
+      "rescued": 20,
+      "lost": 0,
+      "introduced_error": 0,
+      "removed_error": 2
+    },
+    "movie_outside": {
+      "n": 34,
+      "native_cropped": 0,
+      "black": 12,
+      "blur": 22,
+      "found": 30,
+      "precise": 29,
+      "before": {
+        "correct": 0,
+        "wrong": 2,
+        "abstained": 32
+      },
+      "after": {
+        "correct": 0,
+        "wrong": 1,
+        "abstained": 33
+      },
+      "rescued": 0,
+      "lost": 0,
+      "introduced_error": 0,
+      "removed_error": 1
+    },
+    "show": {
+      "n": 845,
+      "native_cropped": 1,
+      "black": 457,
+      "blur": 388,
+      "found": 758,
+      "precise": 745,
+      "before": {
+        "correct": 131,
+        "wrong": 44,
+        "abstained": 670
+      },
+      "after": {
+        "correct": 307,
+        "wrong": 101,
+        "abstained": 437
+      },
+      "rescued": 186,
+      "lost": 10,
+      "introduced_error": 86,
+      "removed_error": 29
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "source": "https://www.tvmaze.com/api",
+  "scope": "series",
+  "architecture": "arm64",
+  "gallery": 141,
+  "references": 1663,
+  "manifest": "e70e710483ea814e12d0fab6ae62fddd59895a08254aa664aafcc1a0be83c5a5",
+  "results": {
+    "test": {
+      "shows": 132,
+      "views": {
+        "landscape": {
+          "queries": 393,
+          "small_prototype": 157,
+          "large_prototype": 240,
+          "large_nearest_three": 228,
+          "correct": 203,
+          "wrong": 48,
+          "abstained": 142,
+          "clear_correct": 146,
+          "clear_wrong": 13,
+          "visual_correct": 107,
+          "visual_wrong": 4
+        },
+        "vertical_crop": {
+          "queries": 393,
+          "small_prototype": 91,
+          "large_prototype": 171,
+          "large_nearest_three": 163,
+          "correct": 126,
+          "wrong": 45,
+          "abstained": 222,
+          "clear_correct": 75,
+          "clear_wrong": 10,
+          "visual_correct": 44,
+          "visual_wrong": 2
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 786,
+        "p50_ms": 136.69,
+        "p95_ms": 138.41
+      }
+    },
+    "outside": {
+      "shows": 16,
+      "views": {
+        "landscape": {
+          "queries": 93,
+          "small_prototype": 0,
+          "large_prototype": 0,
+          "large_nearest_three": 0,
+          "correct": 0,
+          "wrong": 24,
+          "abstained": 69,
+          "clear_correct": 0,
+          "clear_wrong": 6,
+          "visual_correct": 0,
+          "visual_wrong": 4
+        },
+        "vertical_crop": {
+          "queries": 93,
+          "small_prototype": 0,
+          "large_prototype": 0,
+          "large_nearest_three": 0,
+          "correct": 0,
+          "wrong": 8,
+          "abstained": 85,
+          "clear_correct": 0,
+          "clear_wrong": 0,
+          "visual_correct": 0,
+          "visual_wrong": 1
+        }
+      },
+      "encoding_and_vote": {
+        "samples": 186,
+        "p50_ms": 136.65,
+        "p95_ms": 138.54
+      }
+    }
+  }
+}

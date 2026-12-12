@@ -1,0 +1,144 @@
+{
+  "clips": 29,
+  "known": 26,
+  "absent": 3,
+  "results": {
+    "captions": {
+      "correct1": 9,
+      "correct3": 10,
+      "hit1": 0.34615384615384615,
+      "hit3": 0.38461538461538464,
+      "hit1_all": 0.3103448275862069,
+      "hit3_all": 0.3448275862068966,
+      "accepted": 28,
+      "abstained": 1,
+      "false_accepts": 3,
+      "precision1_accepted": 0.32142857142857145,
+      "latency": {
+        "p50_ms": 46.909083,
+        "p95_ms": 96.90875
+      }
+    },
+    "speech": {
+      "correct1": 2,
+      "correct3": 4,
+      "hit1": 0.07692307692307693,
+      "hit3": 0.15384615384615385,
+      "hit1_all": 0.06896551724137931,
+      "hit3_all": 0.13793103448275862,
+      "accepted": 28,
+      "abstained": 1,
+      "false_accepts": 3,
+      "precision1_accepted": 0.07142857142857142,
+      "latency": {
+        "p50_ms": 1965.490333,
+        "p95_ms": 3094.5855
+      }
+    },
+    "frames": {
+      "correct1": 0,
+      "correct3": 1,
+      "hit1": 0.0,
+      "hit3": 0.038461538461538464,
+      "hit1_all": 0.0,
+      "hit3_all": 0.034482758620689655,
+      "accepted": 29,
+      "abstained": 0,
+      "false_accepts": 3,
+      "precision1_accepted": 0.0,
+      "latency": {
+        "p50_ms": 375.569042,
+        "p95_ms": 514.184833
+      }
+    },
+    "rrf": {
+      "correct1": 2,
+      "correct3": 3,
+      "hit1": 0.07692307692307693,
+      "hit3": 0.11538461538461539,
+      "hit1_all": 0.06896551724137931,
+      "hit3_all": 0.10344827586206896,
+      "accepted": 29,
+      "abstained": 0,
+      "false_accepts": 3,
+      "precision1_accepted": 0.06896551724137931,
+      "latency": {
+        "p50_ms": 2378.925416,
+        "p95_ms": 3438.572458
+      }
+    },
+    "consensus": {
+      "correct1": 0,
+      "correct3": 0,
+      "hit1": 0.0,
+      "hit3": 0.0,
+      "hit1_all": 0.0,
+      "hit3_all": 0.0,
+      "accepted": 0,
+      "abstained": 29,
+      "false_accepts": 0,
+      "precision1_accepted": null,
+      "latency": {
+        "p50_ms": 2378.911999,
+        "p95_ms": 3438.559167
+      }
+    }
+  },
+  "stages": {
+    "decode": {
+      "p50_ms": 879.466958,
+      "p95_ms": 2263.790125
+    },
+    "transcribe": {
+      "p50_ms": 1929.185208,
+      "p95_ms": 3045.356
+    },
+    "speech_search": {
+      "p50_ms": 36.953833,
+      "p95_ms": 85.800417
+    },
+    "fusion": {
+      "p50_ms": 0.014083,
+      "p95_ms": 0.023583
+    },
+    "agreement": {
+      "p50_ms": 0.0005,
+      "p95_ms": 0.000916
+    }
+  },
+  "config": {
+    "model_sha256": "9e6f22443a501d88e332e88846a0015ee41c8f01a99fd94f00366f3c6b7965da",
+    "corpus": "cmu-scenes-v1-40-22-6c3bd3d420",
+    "manifest_sha256": "5cda6e7e57b3755fa979cfb2e27bff541318d3fe0784f63a192010dcfb738900",
+    "movie_hashes_sha256": "e4cb1c74cd69796504febe44c1c055e8f47211c476903446ee9a8b4b03313570",
+    "packages": {
+      "av": "19.1.0",
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.2",
+      "onnxruntime": "1.23.2",
+      "Pillow": "11.3.0"
+    },
+    "seconds": 12,
+    "fps": 1,
+    "rate": 16000,
+    "beam": 3,
+    "captions": "English, SRT with overlapping intervals",
+    "visual": "CLIP ViT-B/32, average of 12 normalized frames, two prompts per film",
+    "rrf_constant": 60,
+    "vision_open_s": 1.319664416994783,
+    "vision": {
+      "key": "2d078f398b1f3106c86978e9d0dd267312a44468588594fc21b0853915a0616e",
+      "sha256": "7487cb797353eb9eb40c7241cc2dbbc657c6978e81bcf8f479bf63c1e89b50ad",
+      "movies": 42207,
+      "width": 512,
+      "prompts": 2,
+      "build_seconds": 108.07670499999949,
+      "index_bytes": 86439936,
+      "cached": true
+    },
+    "peak_process_bytes": 4206723072,
+    "generation": 3,
+    "method": "half_bge",
+    "shared_inputs": "video-ranks.jsonl"
+  }
+}

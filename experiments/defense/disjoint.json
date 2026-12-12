@@ -1,0 +1,149 @@
+{
+  "questions": 98,
+  "results": {
+    "bm25": {
+      "ndcg_at_10": 0.013335177419631498,
+      "map_at_10": 0.00816326530612245,
+      "mrr_at_10": 0.00816326530612245,
+      "hit_at_1": 0,
+      "hit_at_3": 0.01020408163265306,
+      "hit_at_10": 0.030612244897959183
+    },
+    "plot_bm25": {
+      "ndcg_at_10": 0.08928050116880994,
+      "map_at_10": 0.08225623582766439,
+      "mrr_at_10": 0.08225623582766439,
+      "hit_at_1": 0.07142857142857142,
+      "hit_at_3": 0.08163265306122448,
+      "hit_at_10": 0.11224489795918367
+    },
+    "dense": {
+      "ndcg_at_10": 0.017786326472883304,
+      "map_at_10": 0.013945578231292517,
+      "mrr_at_10": 0.013945578231292517,
+      "hit_at_1": 0.01020408163265306,
+      "hit_at_3": 0.01020408163265306,
+      "hit_at_10": 0.030612244897959183
+    },
+    "multi_dense": {
+      "ndcg_at_10": 0.02972165516106309,
+      "map_at_10": 0.019655004859086493,
+      "mrr_at_10": 0.019655004859086493,
+      "hit_at_1": 0,
+      "hit_at_3": 0.030612244897959183,
+      "hit_at_10": 0.061224489795918366
+    },
+    "rrf": {
+      "ndcg_at_10": 0.01767047503813647,
+      "map_at_10": 0.013888888888888888,
+      "mrr_at_10": 0.013888888888888888,
+      "hit_at_1": 0.01020408163265306,
+      "hit_at_3": 0.01020408163265306,
+      "hit_at_10": 0.030612244897959183
+    },
+    "four_rrf": {
+      "ndcg_at_10": 0.05852390677613069,
+      "map_at_10": 0.045408163265306126,
+      "mrr_at_10": 0.045408163265306126,
+      "hit_at_1": 0.030612244897959183,
+      "hit_at_3": 0.04081632653061224,
+      "hit_at_10": 0.10204081632653061
+    },
+    "ltr": {
+      "ndcg_at_10": 0.0679811906556886,
+      "map_at_10": 0.05419501133786848,
+      "mrr_at_10": 0.05419501133786848,
+      "hit_at_1": 0.030612244897959183,
+      "hit_at_3": 0.07142857142857142,
+      "hit_at_10": 0.11224489795918367
+    },
+    "without_lexical": {
+      "ndcg_at_10": 0.011270711256159352,
+      "map_at_10": 0.005697278911564626,
+      "mrr_at_10": 0.005697278911564626,
+      "hit_at_1": 0,
+      "hit_at_3": 0.01020408163265306,
+      "hit_at_10": 0.030612244897959183
+    },
+    "without_neural": {
+      "ndcg_at_10": 0.013153722717529468,
+      "map_at_10": 0.00782312925170068,
+      "mrr_at_10": 0.00782312925170068,
+      "hit_at_1": 0,
+      "hit_at_3": 0.02040816326530612,
+      "hit_at_10": 0.030612244897959183
+    },
+    "without_plot": {
+      "ndcg_at_10": 0.051418354051406684,
+      "map_at_10": 0.03898607061872368,
+      "mrr_at_10": 0.03898607061872368,
+      "hit_at_1": 0.02040816326530612,
+      "hit_at_3": 0.05102040816326531,
+      "hit_at_10": 0.09183673469387756
+    },
+    "without_multi": {
+      "ndcg_at_10": 0.053691498835465507,
+      "map_at_10": 0.04594671201814059,
+      "mrr_at_10": 0.04594671201814059,
+      "hit_at_1": 0.04081632653061224,
+      "hit_at_3": 0.04081632653061224,
+      "hit_at_10": 0.08163265306122448
+    }
+  },
+  "pipeline_all_methods_ms": {
+    "p50_ms": 148.234792,
+    "p95_ms": 209.004
+  },
+  "stage_timings": {
+    "bm25": {
+      "p50_ms": 31.579292,
+      "p95_ms": 48.381792
+    },
+    "plot_bm25": {
+      "p50_ms": 6.912542,
+      "p95_ms": 12.6175
+    },
+    "dense": {
+      "p50_ms": 34.134917,
+      "p95_ms": 58.085709
+    },
+    "multi_extra": {
+      "p50_ms": 64.668167,
+      "p95_ms": 111.193375
+    }
+  },
+  "corpus": {
+    "documents": 680568,
+    "short_plots": 3,
+    "movies": 42207,
+    "words": 13110935,
+    "release_id": "cmu-disjoint-v1-5-40-6c3bd3d420",
+    "status": "validated",
+    "scope": "CMU disjoint punctuation units",
+    "repeated_source_positions": 0,
+    "source": "https://www.cs.cmu.edu/~ark/personas/data/MovieSummaries.tar.gz",
+    "source_sha256": "6c3bd3d42046c4b87e2267f2e2599ba6f651b8ad23a8998237c3d2bb338ac559",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+    "attribution": "English Wikipedia via D. Bamman, B. O'Connor and N. Smith, CMU Movie Summary Corpus",
+    "distinct_casefolded_texts": 679843,
+    "content_sha256": "9d5b2cfc272c4053ab70cb11a66fedab94f2eaacfacaec5abd666df41d091782",
+    "files": [
+      {
+        "record_type": "plot_chunk",
+        "path": "parts.jsonl.gz",
+        "sha256": "7c6fc5861ee05bf0c15bedc366741bab6033247860f03a75eda6b54d5546419a",
+        "rows": 680568
+      }
+    ]
+  },
+  "model_sha256": "a6a70b8c6d23646541428a48deb7d85317e28faf347b8f1286cd7ee1246b10d3",
+  "split": "tot23-dev",
+  "lexical_cached": false,
+  "dense_cached": false,
+  "lexical_seconds": 11.802762708000955,
+  "dense_seconds": 3266.4012220840013,
+  "lexical_bytes": 370872320,
+  "vector_bytes": 1045352448,
+  "vector_sha256": "d53c86e2266767aa7430834821123c717fa32c22a1a50974801a1c4aa1695238",
+  "peak_process_bytes": 2484895744
+}

@@ -1,0 +1,107 @@
+{
+  "scope": "single edited frame, no temporal rules, no movie backdrops in search",
+  "geometry_only": false,
+  "split": "test",
+  "platform": "arm64",
+  "manifests": [
+    "4a812fb2b4d7a747d9a5b99eb6157099e5cfe9f75d21ee96332a4c75b880f2b2",
+    "e70e710483ea814e12d0fab6ae62fddd59895a08254aa664aafcc1a0be83c5a5",
+    "79294fbba26e0e807313e38ebbbe84a73bbb4ba8a1b54e0cc28da2562a3e02e7"
+  ],
+  "posters": 816,
+  "series": 295,
+  "detection_ms_p50_p95": [
+    0.739,
+    0.918
+  ],
+  "groups": {
+    "movie": {
+      "n": 127,
+      "native_cropped": 2,
+      "black": 74,
+      "blur": 53,
+      "found": 114,
+      "precise": 109,
+      "before": {
+        "correct": 13,
+        "wrong": 2,
+        "abstained": 112
+      },
+      "after": {
+        "correct": 23,
+        "wrong": 2,
+        "abstained": 102
+      },
+      "rescued": 11,
+      "lost": 1,
+      "introduced_error": 2,
+      "removed_error": 2
+    },
+    "movie_outside": {
+      "n": 12,
+      "native_cropped": 0,
+      "black": 6,
+      "blur": 6,
+      "found": 11,
+      "precise": 10,
+      "before": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 12
+      },
+      "after": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 12
+      },
+      "rescued": 0,
+      "lost": 0,
+      "introduced_error": 0,
+      "removed_error": 0
+    },
+    "show": {
+      "n": 845,
+      "native_cropped": 0,
+      "black": 410,
+      "blur": 435,
+      "found": 745,
+      "precise": 725,
+      "before": {
+        "correct": 110,
+        "wrong": 42,
+        "abstained": 693
+      },
+      "after": {
+        "correct": 286,
+        "wrong": 102,
+        "abstained": 457
+      },
+      "rescued": 187,
+      "lost": 11,
+      "introduced_error": 85,
+      "removed_error": 25
+    },
+    "show_outside": {
+      "n": 93,
+      "native_cropped": 0,
+      "black": 46,
+      "blur": 47,
+      "found": 83,
+      "precise": 78,
+      "before": {
+        "correct": 0,
+        "wrong": 2,
+        "abstained": 91
+      },
+      "after": {
+        "correct": 0,
+        "wrong": 16,
+        "abstained": 77
+      },
+      "rescued": 0,
+      "lost": 0,
+      "introduced_error": 16,
+      "removed_error": 2
+    }
+  }
+}

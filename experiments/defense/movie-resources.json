@@ -1,0 +1,59 @@
+{
+  "articles": {
+    "release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+    "key": "41e63b013c8b55a4021e82d098a6a6c0acfcf230ca3e4267628104d36dfc4985",
+    "sha256": "e4e09780acce93ecb538010fd84c55b1f6089125296b4a07b72de032aaec732a",
+    "article_sha256": "5bcccf1df55d08f24e8cd7a09d8f0ab53bc00876ce40cba9e10c2d5c61280e4d",
+    "article_source": "https://surfdrive.surf.nl/files/index.php/s/sWLysSXtFRLz8R1/download",
+    "cmu_films": 42207,
+    "article_records": 231852,
+    "matched": {
+      "page_title": 40605,
+      "lead": 40451,
+      "article_plot": 40073,
+      "cast": 4368
+    },
+    "article_ids": 231848,
+    "duplicate_rows_in_join": 3,
+    "ambiguous_joins": 3,
+    "preparation_seconds": 20.51708833399607,
+    "file_bytes": 66567258
+  },
+  "e5": {
+    "key": "ddc0200c306475ac649869a682b01b89419d2a47f951ce73b83fcfe2beef7d5e",
+    "sha256": "b9f95f624ad7d072a68afc19a1af55033bc6b6a04489ed9583badf3582d24350",
+    "rows": 156046,
+    "width": 384,
+    "movies": 42207,
+    "model": "intfloat/multilingual-e5-small",
+    "doc_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "token_limit": 256,
+    "build_seconds": 2444.012564375,
+    "bytes": 239686656
+  },
+  "control": {
+    "key": "1c09576537a5604038c40c019ea212210403bb3ca035ee9489d411ad23fd2660",
+    "sha256": "a7d465069bef8b4fe755d45b5e0f205d04ffaa91b698cd6b5fb14fc30c05a8d9",
+    "rows": 141467,
+    "width": 384,
+    "movies": 42207,
+    "model": "intfloat/multilingual-e5-small",
+    "doc_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "token_limit": 256,
+    "build_seconds": 3699.297098666997,
+    "bytes": 217293312
+  },
+  "words": {
+    "movies_with_credits": 37762,
+    "build_seconds": 32.854276958998526,
+    "key": "afeff0825357f92ac8c3abbc8c0616983e281ddf3d8399ba9a49954a53eade45",
+    "sha256": "e4f6bcae3d8619be3f8e6ef49bd7e625bf7e10e356e9a90ff6d0d9dc2e2e7a6d"
+  },
+  "word_bytes": 214028288,
+  "words_cache_hit": true,
+  "start_seconds": 4.104830167001637,
+  "training_peak_bytes": 3031777280,
+  "peak_process_bytes": 3756621824
+}

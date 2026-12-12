@@ -1,0 +1,14 @@
+{
+  "profile": "local CPU, no GPU acceleration",
+  "chip": "Apple M4 Pro",
+  "cpu_cores": 14,
+  "unified_memory_bytes": 51539607552,
+  "platform": "macOS 26.6.2 arm64",
+  "onnx_intra_op_threads": 4,
+  "opus_threads": 3,
+  "whisper_threads": 4,
+  "omp_threads": 3,
+  "seed": 20260605,
+  "notes": "Same machine for indexing, fitting and inference. Some offline builds, video and service profiles overlapped on CPU. Observed runtimes are not isolated hardware minima. Peak RSS is per process and includes mapped pages.",
+  "bge_threads": 3
+}

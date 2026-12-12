@@ -1,0 +1,60 @@
+{
+  "release_id": "cmu-scenes-v1-40-22-6c3bd3d420",
+  "selected": "ltr",
+  "models": {
+    "ltr": {
+      "weights": [
+        0.6502101034531349,
+        0.8640641128846298,
+        0.8410552556739478,
+        1.1291289042892638
+      ],
+      "train_questions": 30,
+      "pairs": 1069,
+      "penalty": 0.02,
+      "iterations": 400
+    },
+    "without_lexical": {
+      "weights": [
+        -1.8644000758988744,
+        -0.69221207715663
+      ],
+      "train_questions": 22,
+      "pairs": 374,
+      "penalty": 0.02,
+      "iterations": 400
+    },
+    "without_neural": {
+      "weights": [
+        -1.1468880581394427,
+        0.33301543865731487
+      ],
+      "train_questions": 19,
+      "pairs": 359,
+      "penalty": 0.02,
+      "iterations": 400
+    },
+    "without_plot": {
+      "weights": [
+        1.1035451046681208,
+        0.592293160165398,
+        1.0317001981416167
+      ],
+      "train_questions": 26,
+      "pairs": 704,
+      "penalty": 0.02,
+      "iterations": 400
+    },
+    "without_multi": {
+      "weights": [
+        0.4522491853948819,
+        0.9673594349941461,
+        1.575453390269324
+      ],
+      "train_questions": 26,
+      "pairs": 744,
+      "penalty": 0.02,
+      "iterations": 400
+    }
+  }
+}
