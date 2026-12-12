@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ShortsTamer · Оценка сцен</title>
+<style>
+:root{color-scheme:light;--green:#095946;--lime:#d6f870;--ink:#17201f;--secondary:#566562;--edge:#d3d9d4;--bg:#f4f5f0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+main{width:min(1190px,93vw);margin:0 auto 34px}
+header{padding:21px 0;border-bottom:1px solid var(--edge)}
+h1,h2,p{margin:0}
+.brand{font-size:23px;font-weight:780;letter-spacing:-.9px}
+.brand span,.green{color:var(--green)}
+strong{font-weight:680}
+h1{font-size:clamp(28px,3vw,39px);line-height:1.13;letter-spacing:-1.3px;margin:26px 0 11px}
+small,.small,.lead{color:var(--secondary)}
+.lead{max-width:790px}
+button,input,select{font:inherit}
+button,select{cursor:pointer;background:white;color:var(--ink);border:1px solid var(--edge);border-radius:8px;font-size:14px;padding:9px 14px;font-weight:560}
+select{max-width:100%}
+button:disabled{opacity:.42;cursor:default}
+.primary{border-color:var(--green);background:var(--green);color:white}
+button:hover:enabled,button:focus-visible,select:focus-visible{outline:2px solid #65a997;outline-offset:2px}
+#progress{margin-top:22px;gap:10px}
+progress{display:block;width:100%;height:7px;appearance:none;border:0;border-radius:20px;overflow:hidden;margin:12px 0 20px;accent-color:var(--green)}
+progress::-webkit-progress-bar{background:#dce1dc}
+progress::-webkit-progress-value{background:var(--green)}
+.content{display:grid;grid-template-columns:1fr 1.07fr;gap:clamp(16px,2.4vw,36px);align-items:start}
+section{min-width:0;padding:clamp(15px,2.3vw,28px);border:1px solid var(--edge);border-radius:14px;background:white}
+h2{font-size:16px;letter-spacing:-.3px}
+#query,#passage{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:14px}
+#query{font-size:17px;line-height:1.54;max-height:46vh;overflow-y:auto;padding-right:6px}
+#passage{font:clamp(20px,1.9vw,25px)/1.44 Georgia,"Times New Roman",serif;min-height:150px;letter-spacing:-.15px}
+#marks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin:20px 0 14px}
+#marks button{padding:13px 10px;text-align:left;font-size:14px;line-height:1.3}
+kbd{font:600 14px/26px ui-monospace,monospace;text-align:center;display:block;width:26px;border-radius:5px;background:#edf0e9;color:var(--green);margin-bottom:8px}
+#marks button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+#marks button[aria-pressed=true] kbd{background:var(--lime)}
+p.hint{font-size:14px;color:var(--secondary);margin-top:11px}
+footer{padding-top:18px;margin-top:20px;border-top:1px solid var(--edge)}
+footer p{max-width:650px}
+#notice{font-size:15px;margin-top:12px;color:#7a331f}
+#notice:empty{display:none}
+#total,#local{font-variant-numeric:tabular-nums}
+@media(max-width:780px){.content{grid-template-columns:1fr}#query{max-height:27vh;font-size:16px}#passage{min-height:0}header{padding:13px 0}.brand{font-size:21px}
+h1{margin-top:16px}#progress{margin-top:15px}#marks button{font-size:13px;padding:10px 8px}#marks{gap:6px}button{padding:9px 11px}footer{margin-top:14px}}
+</style>
+<main>
+<header>
+  <div class="brand">Shorts<span>Tamer</span></div>
+  <div class="row"><button id="resume">Открыть черновик</button><input type="file" id="file" accept=".json" hidden>
+    <button id="draft">Скачать черновик</button></div>
+</header>
+<h1>Совпадают ли детали сцены?</h1>
+<p class="lead">Оцените только то, что подтверждает фрагмент справа. Если вы узнали фильм, учитывайте лишь детали, которые видны в тексте. Порядок выдачи скрыт.</p>
+<p id="notice" role="alert"></p>
+<div id="active" hidden>
+  <div class="row" id="progress">
+    <select id="portion" aria-label="Часть задания">
+      <option value="all">Все 20 запросов</option><option value="A">Часть А · запросы 1–10</option><option value="B">Часть Б · запросы 11–20</option>
+    </select>
+    <strong id="total" aria-live="polite"></strong>
+  </div>
+  <progress id="bar" aria-label="Доля оценённых пар"></progress>
+  <div class="content">
+    <section>
+      <div class="row"><h2 class="green">Запрос зрителя</h2><select id="question" aria-label="Перейти к запросу"></select></div>
+      <p id="query" lang="en" tabindex="0"></p>
+      <p class="hint">Запросы из TREC ToT 2023 могут содержать описания тяжёлых сцен. Фрагменты взяты из сюжетов CMU.</p>
+    </section>
+    <section>
+      <div class="row"><h2 class="green">Фрагмент сюжета</h2><small id="local"></small></div>
+      <p id="passage" lang="en"></p>
+      <div id="marks" role="group" aria-label="Оценка релевантности">
+        <button><kbd>0</kbd>Нет полезной связи</button>
+        <button><kbd>1</kbd>Частичное совпадение</button>
+        <button><kbd>2</kbd>Характерные детали совпали</button>
+      </div>
+      <div class="row"><button id="back">← Назад</button><button id="skip">Пропустить</button><button id="next">Вперёд →</button></div>
+      <p class="hint">Клавиши 0, 1, 2 ставят оценку и открывают следующую пару. Стрелки помогают вернуться и изменить ответ. Клавиша S пропускает пару.</p>
+    </section>
+  </div>
+  <footer>
+    <div><p class="small" id="status" role="status"></p><p class="hint">Форма работает без сети. Сохраните черновик перед сменой браузера.</p></div>
+    <button class="primary" id="save">Скачать оценки</button>
+  </footer>
+</div>
+</main>
+<script>
+'use strict';
+const data=/*POOLED_QUESTIONS*/null;
+const el=id=>document.getElementById(id);
+const marks=Array.from(el('marks').querySelectorAll('button'));
+let all=[],rows=[],pos=0,dirty=false,storeKey='',loaded=false,part='all',previous=-1;
+function tell(message){el('notice').textContent=message}
+function valid(value){return Number.isInteger(value)&&value>=0&&value<=2}
+function payload(group){
+  return {signature:data.signature,ratings:group.filter(r=>valid(r.grade)).map(r=>[r.qid,r.doc,r.grade])};
+}
+function stage(pack){
+  if(pack.signature!==data.signature||!Array.isArray(pack.ratings))throw Error('Этот файл относится к другой выборке.');
+  const known=new Map(all.map(r=>[JSON.stringify([r.qid,r.doc]),r]));
+  const updates=new Map();
+  for(const entry of pack.ratings){
+    if(!Array.isArray(entry)||entry.length!==3)throw Error('Неверный формат записи.');
+    const [q,id,v]=entry,r=known.get(JSON.stringify([q,id]));
+    if(!r||!valid(v)||updates.has(r))throw Error('Неизвестная пара, повтор или неверная оценка.');
+    if(valid(r.grade)&&r.grade!==v)throw Error('Оценки одной пары различаются. Сначала сохраните свои ответы и проверьте файл.');
+    updates.set(r,v);
+  }
+  for(const [r,v] of updates)r.grade=v;
+}
+function persist(){
+  dirty=true;
+  try{localStorage.setItem(storeKey,JSON.stringify(payload(all)));dirty=false;loaded=true}
+  catch{loaded=false}
+}
+function show(index){
+  if(index<0||index>=rows.length)return;
+  pos=index;
+  const r=rows[pos];
+  if(previous!==r.question){
+    el('query').textContent=data.groups[r.question].text;
+    el('query').scrollTop=0;previous=r.question;
+  }
+  const done=rows.filter(v=>valid(v.grade)).length;
+  el('total').textContent=done+' из '+rows.length+' оценено';
+  el('bar').max=rows.length;el('bar').value=done;
+  el('question').value=String(r.question);
+  for(const opt of el('question').options){
+    const group=rows.filter(v=>v.question===Number(opt.value));
+    opt.textContent='№ '+(Number(opt.value)+1)+' · '+group.filter(v=>valid(v.grade)).length+' из '+group.length;
+  }
+  el('local').textContent='Фрагмент '+(r.i+1)+' из '+data.groups[r.question].passages.length;
+  el('passage').textContent=r.passage;
+  marks.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===r.grade)));
+  el('back').disabled=pos===0;el('next').disabled=pos===rows.length-1;
+  el('skip').disabled=!rows.some((item,i)=>i!==pos&&!valid(item.grade));
+  el('draft').disabled=!all.some(v=>valid(v.grade));
+  el('save').disabled=done!==rows.length;
+  el('status').textContent=done===rows.length?'Готово. Скачайте оценки выбранной части.':
+    (loaded?'Прогресс сохранён в этом браузере.':'Скачивайте черновик, чтобы не потерять ответы.');
+}
+function choose(){
+  part=el('portion').value;
+  rows=all.filter(r=>part==='all'||(part==='A'?r.question<10:r.question>=10));
+  const options=[];
+  for(const q of new Set(rows.map(r=>r.question))){
+    const opt=document.createElement('option');opt.value=String(q);options.push(opt);
+  }
+  el('question').replaceChildren(...options);
+  show(Math.max(0,rows.findIndex(r=>!valid(r.grade))));
+}
+function advance(){
+  let i=rows.findIndex((r,i)=>i>pos&&!valid(r.grade));
+  if(i<0)i=rows.findIndex(r=>!valid(r.grade));
+  show(i>=0?i:pos);
+}
+function grade(i){
+  if(!rows.length)return;
+  tell('');rows[pos].grade=i;persist();advance();
+}
+function download(complete){
+  if(!rows.length||complete&&rows.some(r=>!valid(r.grade)))return;
+  const blob=new Blob([JSON.stringify(payload(complete?rows:all))+'\n'],{type:'application/json'});
+  const a=document.createElement('a');a.download='shortstamer-'+(complete?part:'draft')+'.json';
+  a.href=URL.createObjectURL(blob);document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+  if(!complete||part==='all')dirty=false;
+  el('status').textContent='Проверьте папку загрузок. Имя файла '+a.download;
+}
+if(data){
+  all=data.groups.flatMap((g,question)=>g.passages.map(([doc,passage],i)=>({qid:g.question,question,i,doc,passage,grade:null})));
+  storeKey='shortstamer-review-v1-'+data.signature;
+  try{const saved=localStorage.getItem(storeKey);if(saved){stage(JSON.parse(saved));loaded=true}}catch{tell('Не удалось восстановить ответы. Можно открыть ранее сохранённый черновик.')}
+  el('active').hidden=false;choose();
+  el('portion').onchange=choose;
+  el('question').onchange=()=>{
+    const same=r=>r.question===Number(el('question').value);
+    const i=rows.findIndex(r=>same(r)&&!valid(r.grade));
+    show(i>=0?i:rows.findIndex(same));
+  };
+  marks.forEach((b,i)=>b.onclick=()=>grade(i));
+  el('skip').onclick=advance;el('back').onclick=()=>show(pos-1);el('next').onclick=()=>show(pos+1);
+  el('save').onclick=()=>download(true);el('draft').onclick=()=>download(false);
+  el('resume').onclick=()=>el('file').click();
+  el('file').onchange=async e=>{
+    const f=e.target.files[0];if(!f)return;e.target.value='';
+    try{stage(JSON.parse(await f.text()));persist();choose();tell('')}
+    catch(err){tell('Не удалось открыть файл. '+err.message)}
+  };
+  addEventListener('keydown',e=>{
+    if(e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;
+    if(/^[012]$/.test(e.key))grade(Number(e.key));
+    else if(e.target.tagName==='SELECT')return;
+    else if(e.key==='ArrowLeft')show(pos-1);
+    else if(e.key==='ArrowRight')show(pos+1);
+    else if(e.code==='KeyS')advance();else return;
+    e.preventDefault();
+  });
+  addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});
+}else{
+  tell('Это шаблон. Откройте review.html из папки результатов команды python3 run.py --defense.');
+  el('resume').disabled=el('draft').disabled=true;
+}
+</script>
+</html>

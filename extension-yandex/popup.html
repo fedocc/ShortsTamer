@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShortsTamer</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;--lime:#d9fa82;--muted:#b7c5bc;--line:#354339}
+body{width:360px;max-width:100vw;margin:0;padding:17px 18px;font:14px/1.42 system-ui,sans-serif;background:#101612;color:#f5faf6}
+header,.row,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{margin-bottom:15px}
+.brand{font-size:19px;font-weight:780;letter-spacing:-.7px}
+.brand svg{color:var(--lime)}
+small,.hint,details,footer{font-size:12px;color:var(--muted)}
+small{font-variant-numeric:tabular-nums}
+p{margin:0}
+button,a,summary{cursor:pointer;color:inherit;font:inherit}
+button,.primary{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;font-weight:650;min-height:40px}
+button{border:1px solid #435648;background:#23332a}
+button:disabled{opacity:.55;cursor:default}
+button:not(:disabled):hover{background:#32473b}
+a{text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #f3fcdf;outline-offset:3px}
+#connection{border:1px solid var(--line);border-radius:13px;padding:12px 13px;background:#1a251e}
+#connection .row{align-items:flex-start}
+#status{font-weight:680;line-height:1.35;display:flex;align-items:baseline;gap:8px;margin-top:3px}
+#status::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#a2b3a5}
+#connection[data-state=ready] #status::before{background:var(--lime)}
+#connection[data-state=limited] #status::before{background:#ffc671}
+#connection[data-state=offline] #status::before{background:#ff967f}
+#refresh{min-height:30px;width:30px;flex-shrink:0;border-radius:50%;margin:-2px -3px -2px 0}
+#features{margin-top:5px;font-size:12px;color:#c8d6ca;text-wrap:balance}
+#notice{font-size:12px;line-height:1.42;color:#ffdc9e;margin-top:8px}
+.primary{color:#172007;background:var(--lime);font-size:15px;min-height:43px;margin:14px 0 9px}
+.primary:hover{background:#e5ffac}
+.guide{font-size:13px;color:#d4dfd6}
+.guide b{color:#f5fff3;white-space:nowrap}
+#demo{width:100%;margin-top:14px}
+#report{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+#photo{border-radius:7px;object-fit:contain;max-height:76px;width:105px;background:#0a100b}
+#report>div{min-width:0}
+#outcome{font-size:12px;color:var(--muted)}
+#match{font-weight:670;overflow-wrap:anywhere;line-height:1.32}
+details{margin-top:12px}
+summary{font-size:13px;font-weight:550;padding:4px 0;list-style-position:inside}
+summary:hover,footer a:hover{color:white;text-decoration:underline}
+details p{margin:7px 0}
+#text-test{padding:5px 10px;min-height:30px;font-size:12px}
+#answer{overflow-wrap:anywhere}
+footer{padding-top:12px;margin-top:10px;border-top:1px solid var(--line);color:var(--lime)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="25" height="25" viewBox="0 0 26 26" aria-hidden="true">
+      <path d="M2 9V5Q2 2 5 2H9M17 2H21Q24 2 24 5V9M24 17V21Q24 24 21 24H17M9 24H5Q2 24 2 21V17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M10 7.6Q9 7 9 8.5V17.5Q9 19 10.2 18.3L18.3 13.8Q19.5 13 18.3 12.2Z" fill="currentColor"/>
+    </svg>
+    ShortsTamer
+  </div>
+  <small id="version"></small>
+</header>
+<section id="connection" aria-label="Локальный поиск">
+  <div class="row">
+    <p id="status" role="status">Проверяю связь с Mac…</p>
+    <button id="refresh" type="button" aria-label="Проверить подключение" title="Проверить подключение" disabled>
+      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M17 8A7 7 0 1 0 16 14 M17 3V8H12"/>
+      </svg>
+    </button>
+  </div>
+  <p id="features" hidden></p>
+  <p id="notice" hidden></p>
+</section>
+<a class="primary" href="https://www.youtube.com/shorts/" target="_blank" rel="noopener noreferrer">Открыть Shorts <span aria-hidden="true">↗</span></a>
+<p id="guide" class="guide" hidden>Нажмите <b>«Автопоиск · 1 кадр/с»</b> в панели ShortsTamer и листайте. Карточка останется до следующего ролика.</p>
+<button type="button" id="demo" hidden>Проверить на кадре из базы</button>
+<section id="report" aria-live="polite" hidden>
+  <img id="photo" alt="Проверочный кадр из каталога" hidden>
+  <div><p id="outcome"></p><p id="match"></p></div>
+</section>
+<details>
+  <summary>Как работает поиск</summary>
+  <p>Автопоиск берёт кадры из активного ролика без звука и субтитров. Чтобы остановить его, сверните панель. На паузе нажмите «По кадру».</p>
+  <p>Поиск сравнивает до пяти разных кадров. «Показать догадку» откроет менее уверенную версию. Можно увеличить фото, пролистать доступные снимки и нажать «Проверить заново».</p>
+  <p id="model"></p>
+  <button type="button" id="text-test" disabled>Проверить поиск по тексту</button>
+  <p id="answer" aria-live="polite"></p>
+</details>
+<footer id="links" hidden>
+  <a id="photo-link" href="http://127.0.0.1:7340/lab#image" target="_blank" rel="noopener noreferrer">Поиск по картинке ↗</a>
+  <a id="local-link" href="http://127.0.0.1:7340/" target="_blank" rel="noopener noreferrer">Поиск на Mac ↗</a>
+</footer>
+<script src="popup.js"></script>
+</body>
+</html>

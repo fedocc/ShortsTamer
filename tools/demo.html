@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>ShortsTamer · Пять сцен</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101111;--ink:#f3f4ed;--lime:#d2fc58;--line:#393b39;--gray:#b3b6b1}
+body{margin:0 auto;width:min(1140px,91vw);font:16px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header,.brand,li,h2{display:flex;align-items:center}
+header,h2{justify-content:space-between;gap:12px}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:770;letter-spacing:-.05em;gap:9px;font-size:23px}
+svg,em,small,b{color:var(--lime)}
+em{font-style:normal}
+h1{font-size:clamp(38px,5.5vw,71px);letter-spacing:-.06em;line-height:1.04;margin:40px 0 15px}
+p{color:var(--gray);margin:0;max-width:79ch}
+h2,.tag,code,b,small{font:600 12px/1.45 ui-monospace,monospace}
+h2,.tag{letter-spacing:.065em;text-transform:uppercase;color:var(--gray);margin:0}
+main{margin:25px 0 32px}
+input{position:absolute;width:1px;height:1px;opacity:0}
+label{display:inline-block;cursor:pointer;margin:0 6px 9px 0;border-radius:26px;
+border:1px solid var(--line);padding:10px 19px;font-size:15px;font-weight:650}
+label:hover{border-color:var(--gray)}
+input:checked+label{background:var(--lime);color:var(--bg);border-color:var(--lime)}
+input:focus-visible+label{outline:2px solid white;outline-offset:3px}
+section{display:none;grid-template-columns:1fr 1fr;gap:6%;margin-top:20px}
+#stq-0073:checked~.stq-0073,
+#stq-0039:checked~.stq-0039,
+#stq-0029:checked~.stq-0029,
+#stq-0052:checked~.stq-0052,
+#stq-0150:checked~.stq-0150{display:grid}
+article{min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;padding:26px 0}
+blockquote{font-size:clamp(24px,2.7vw,35px);line-height:1.23;letter-spacing:-.028em;font-weight:590;margin:24px 0 36px}
+.card{background:#1b1d1c;border-radius:22px;border:1px solid var(--line);padding:26px 29px}
+h2 span{letter-spacing:0;text-transform:none;font-size:13px;color:var(--ink);text-align:right}
+ol{list-style:none;padding:0;margin:6px 0 14px}
+li{gap:20px;padding:14px 0;font-weight:620;font-size:18px}
+li+li{border-top:1px solid var(--line)}
+b{font-size:20px;font-weight:450}
+small{margin-left:auto;border:1px solid var(--lime);padding:2px 6px;border-radius:6px}
+code{display:block;color:var(--gray);font-weight:400;margin-top:3px}
+.gold,.decision{border-top:1px solid var(--line);padding-top:16px;margin-top:auto;font-size:18px;font-weight:600}
+.gold h2,.decision h2{margin-bottom:5px}
+footer{padding:19px 0 30px;border-top:1px solid var(--line);color:var(--gray);font-size:14px}
+footer p{max-width:105ch;margin-top:7px}
+footer code{overflow-wrap:anywhere}
+@media(max-width:780px){
+section{grid-template-columns:1fr;gap:17px;margin-top:12px}
+article{padding:8px 0}.card{padding:20px}
+.brand{font-size:20px}.tag{font-size:10px;text-align:right}
+h1{margin-top:25px}label{padding:9px 13px;font-size:14px}
+li{font-size:16px;gap:12px}blockquote{margin:15px 0 23px}
+}
+</style></head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 42 38" width="36" height="34" fill="currentColor" aria-hidden="true">
+<path d="M3 9 23 3v8L3 17zm0 14 20-6v8L3 31zm24-17 13 10-13 16Z"/></svg>ShortsTamer</div>
+<div class="tag">Офлайн · запись выдачи</div></header>
+<h1>Из какого это <em>фильма?</em></h1>
+<p>Выберите сцену и сравните первые три результата с разметкой. Даже если нужное название в списке,
+система может отказаться от однозначного ответа.</p>
+<main aria-label="Сохранённые запросы">
+<input type="radio" name="scene" id="stq-0073" checked><label for="stq-0073">Огурец</label>
+<input type="radio" name="scene" id="stq-0039"><label for="stq-0039">Фермер</label>
+<input type="radio" name="scene" id="stq-0029"><label for="stq-0029">Лайнер</label>
+<input type="radio" name="scene" id="stq-0052"><label for="stq-0052">Степлер</label>
+<input type="radio" name="scene" id="stq-0150"><label for="stq-0150">Сон</label>
+
+    <section class="stq-0073" aria-label="Огурец">
+      <article>
+        <h2>Описание сцены · stq-0073</h2>
+        <blockquote>«Учёный превращается в огурец, чтобы избежать семейного разговора с психотерапевтом, и оказывается в канализации.»</blockquote>
+        <div class="gold"><h2>По разметке</h2>Rick and Morty · S03E03 · Pickle Rick (2017)</div>
+      </article>
+      <article class="card">
+        <h2>Три кандидата <span>Цель на 1-м месте</span></h2>
+        <ol><li><b>01</b><div>Rick and Morty · S03E03 · Pickle Rick (2017)<code>tt5218268</code></div><small>Цель</small></li><li><b>02</b><div>Папа, умер Дед Мороз<code>ruwiki-train:10740</code></div></li><li><b>03</b><div>Черепашки-ниндзя 2<code>ruwiki-train:22302</code></div></li></ol>
+        <div class="decision"><h2>Решение системы</h2>Нет уверенного ответа</div>
+      </article>
+    </section>
+    <section class="stq-0039" aria-label="Фермер">
+      <article>
+        <h2>Описание сцены · stq-0039</h2>
+        <blockquote>«Фермер отправляется через космический проход искать новый дом для человечества, а его дочь остаётся на Земле.»</blockquote>
+        <div class="gold"><h2>По разметке</h2>Interstellar (2014)</div>
+      </article>
+      <article class="card">
+        <h2>Три кандидата <span>Цель на 1-м месте</span></h2>
+        <ol><li><b>01</b><div>Interstellar (2014)<code>tt0816692</code></div><small>Цель</small></li><li><b>02</b><div>Мы купили зоопарк<code>ruwiki-train:127</code></div></li><li><b>03</b><div>Гравитация (фильм)<code>ruwiki-train:15244</code></div></li></ol>
+        <div class="decision"><h2>Решение системы</h2>Нет уверенного ответа</div>
+      </article>
+    </section>
+    <section class="stq-0029" aria-label="Лайнер">
+      <article>
+        <h2>Описание сцены · stq-0029</h2>
+        <blockquote>«Бедный художник и девушка из богатой семьи знакомятся на океанском лайнере перед его столкновением с айсбергом.»</blockquote>
+        <div class="gold"><h2>По разметке</h2>Titanic (1997)</div>
+      </article>
+      <article class="card">
+        <h2>Три кандидата <span>Цель вне тройки</span></h2>
+        <ol><li><b>01</b><div>Обещание (фильм, 2007)<code>ruwiki-train:14897</code></div></li><li><b>02</b><div>Леди Ева<code>ruwiki-train:9258</code></div></li><li><b>03</b><div>Остров погибших кораблей (фильм)<code>ruwiki-train:6139</code></div></li></ol>
+        <div class="decision"><h2>Решение системы</h2>Нет уверенного ответа</div>
+      </article>
+    </section>
+    <section class="stq-0052" aria-label="Степлер">
+      <article>
+        <h2>Описание сцены · stq-0052</h2>
+        <blockquote>«Сотрудник обнаруживает свой степлер внутри желе и жалуется начальнику на коллегу-шутника.»</blockquote>
+        <div class="gold"><h2>По разметке</h2>The Office · S01E01 · Pilot (2005)</div>
+      </article>
+      <article class="card">
+        <h2>Три кандидата <span>Цель вне тройки</span></h2>
+        <ol><li><b>01</b><div>Breaking Bad · S01E01 · Pilot (2008)<code>tt0959621</code></div></li><li><b>02</b><div>Строгий выговор (фильм)<code>ruwiki-train:2128</code></div></li><li><b>03</b><div>Она (фильм, 2016)<code>ruwiki-train:7867</code></div></li></ol>
+        <div class="decision"><h2>Решение системы</h2>Нет уверенного ответа</div>
+      </article>
+    </section>
+    <section class="stq-0150" aria-label="Сон">
+      <article>
+        <h2>Описание сцены · stq-0150</h2>
+        <blockquote>«Девушка говорит, что хочет спать.»</blockquote>
+        <div class="gold"><h2>По разметке</h2>Недостаточно деталей для выбора фильма</div>
+      </article>
+      <article class="card">
+        <h2>Три кандидата <span>Ожидаемый отказ</span></h2>
+        <ol><li><b>01</b><div>One Flew Over the Cuckoo&#x27;s Nest (1975)<code>tt0073486</code></div></li><li><b>02</b><div>Ставка на мёртвого жокея<code>ruwiki-train:15861</code></div></li><li><b>03</b><div>Фальстарт (фильм)<code>ruwiki-train:13704</code></div></li></ol>
+        <div class="decision"><h2>Решение системы</h2>Нет уверенного ответа</div>
+      </article>
+    </section>
+</main>
+<footer>
+<strong>Гибридный поиск · BM25 + MiniLM INT8</strong> &nbsp; / &nbsp; 9 193 фрагментов сюжетов
+<p>Пять синтетических описаний из validation_proxy. Пилот собран с учётом целевых произведений.
+Поиск выполнен заранее, без аудио и видео. Эти примеры не измеряют качество на реальных Shorts.</p>
+<code>plot-pilot-93dab0b2debf24 · queries-proxy-2026-11-24.jsonl</code>
+</footer></body></html>

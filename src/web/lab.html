@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShortsTamer · Поиск по кадру или видео</title>
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/lab.css">
+  <script defer src="/lab.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">
+      <svg viewBox="0 0 42 38" width="38" height="36" fill="none" aria-hidden="true">
+        <path d="M3 9 23 3v8L3 17zm0 14 20-6v8L3 31z" fill="currentColor"/>
+        <path d="m27 6 13 10-13 16Z" fill="currentColor"/>
+      </svg>
+      ShortsTamer
+    </a>
+    <nav aria-label="Способ поиска">
+      <a href="/">Текст</a>
+      <a href="/lab#image">Картинка</a>
+      <a href="/lab#video">Видео</a>
+    </nav>
+    <div class="conn"><i></i><span id="state" role="status">Подключение…</span></div>
+  </header>
+  <main>
+    <div class="eyebrow"><span class="reel"></span><span id="modeName">Поиск по видео</span></div>
+    <h1>Из какого фильма <em id="subject">эта сцена?</em></h1>
+    <p class="lead" id="lead">Выберите ролик или кадр. Поиск работает на вашем компьютере.</p>
+    <form id="search">
+      <div id="drop">
+        <input id="file" type="file" hidden accept="video/mp4,video/webm,video/quicktime,image/jpeg,image/png,image/webp,.mp4,.mov,.webm,.jpg,.jpeg,.png,.webp">
+        <button id="pick" type="button">
+          <svg width="64" height="52" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="4" y="5" width="56" height="42" rx="8"/>
+            <path d="M4 15h56M4 37h56M16 5v10M27 5v10M38 5v10M49 5v10M16 37v10M27 37v10M38 37v10M49 37v10"/>
+            <path d="M28 20v12l10-6Z" fill="currentColor"/>
+          </svg>
+          <svg width="64" height="52" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <rect x="5" y="5" width="54" height="42" rx="8"/>
+            <circle cx="21" cy="18" r="5"/>
+            <path d="m6 39 14-11 9 7 14-16 16 17"/>
+          </svg>
+          <strong id="pickLabel">Выбрать файл</strong>
+          <span>или перетащить сюда</span>
+          <small id="formats">Видео · JPEG · PNG · WebP</small>
+        </button>
+        <video id="player" controls playsinline preload="auto" hidden></video>
+        <div id="still" hidden>
+          <img id="picture" alt="Выбранная картинка" draggable="false">
+          <div id="selection" hidden></div>
+        </div>
+        <div id="fileInfo" hidden><span id="name"></span><button type="button" id="uncrop" hidden>Весь кадр</button><button type="button" id="remove">Убрать</button></div>
+      </div>
+      <div class="options">
+        <section id="pictures" hidden>
+          <h2 class="small">Попробуйте на примерах из базы</h2>
+          <div id="stills"></div>
+        </section>
+        <div class="switches" id="switches">
+          <label><input id="vision" type="checkbox" disabled>Кадры <small>CLIP</small></label>
+          <label><input id="speech" type="checkbox" disabled>Речь <small>Whisper</small></label>
+        </div>
+        <p id="scope" role="status">Проверяем до трёх кадров и первые 8 секунд речи.</p>
+        <div id="trailers" hidden>
+          <span>Проверить трейлер</span>
+          <button type="button" id="known" hidden>Из галереи</button>
+          <button type="button" id="outside" hidden>Вне галереи</button>
+        </div>
+        <label for="query">Подсказка <span>· необязательно</span></label>
+        <textarea id="query" rows="2" maxlength="900" placeholder="Реплика или описание сцены"></textarea>
+        <div class="actions">
+          <button type="button" id="paste" hidden>Вставить <kbd id="shortcut">Ctrl V</kbd></button>
+          <button type="button" id="sample" hidden>Проверить на примере</button>
+          <button type="button" id="cancel" hidden>Отменить</button>
+          <button type="submit" class="submit" id="send" disabled>Найти фильм</button>
+        </div>
+      </div>
+    </form>
+    <section id="results" aria-live="polite">
+      <div class="report"><h2 id="status"></h2><span id="timer"></span></div>
+      <div id="evidence" hidden>
+        <div id="frames"></div>
+        <div><p id="transcript"></p><p id="details"></p></div>
+      </div>
+      <p id="message"></p>
+      <div id="cards"></div>
+    </section>
+  </main>
+  <footer>
+    <a id="resultsLink" hidden href="/results">Результаты экспериментов</a>
+    <span>Поиск на этом компьютере · Без микрофона</span>
+    <span id="version"></span>
+  </footer>
+</body>
+</html>

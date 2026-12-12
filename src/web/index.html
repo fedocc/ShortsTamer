@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShortsTamer · Поиск по сцене</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 42 38" width="38" height="36" fill="none" aria-hidden="true">
+        <path d="M3 9 23 3v8L3 17zm0 14 20-6v8L3 31z" fill="currentColor"/>
+        <path d="m27 6 13 10-13 16Z" fill="currentColor"/>
+      </svg>
+      ShortsTamer
+    </div>
+    <nav aria-label="Способ поиска">
+      <a href="/" aria-current="page">Текст</a>
+      <a href="/lab#image">Картинка</a>
+      <a href="/lab#video">Видео</a>
+    </nav>
+    <div class="conn"><i></i><span id="state" role="status">Подключение…</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="reel"></span>Поиск по сцене</div>
+      <h1>Из какого это <em>фильма?</em></h1>
+      <p class="lead">Введите реплику или опишите сцену из фильма или сериала.</p>
+      <form id="search">
+        <textarea id="query" rows="2" placeholder="Что происходит в кадре?" required maxlength="16000" aria-label="Реплика или описание сцены"></textarea>
+        <div class="actions">
+          <button type="button" class="erase" id="clear" hidden>Очистить</button>
+          <span class="key">Enter ↵</span>
+          <button class="submit" id="send" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="18" height="18" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+            </svg> Найти
+          </button>
+        </div>
+      </form>
+    </section>
+    <section id="examples" hidden>
+      <h2 class="small">Из базы · проверка по цитате</h2>
+      <div id="samples"></div>
+    </section>
+    <section id="results" aria-live="polite">
+      <div class="report"><h2 id="status"></h2><span id="timer"></span></div>
+      <p id="message"></p>
+      <div id="compare" hidden role="group" aria-label="Сравнить методы"></div>
+      <div id="cards"></div>
+    </section>
+  </main>
+  <footer>
+    <a id="resultsLink" hidden href="/results">Результаты экспериментов</a>
+    <span id="count"></span><span id="rank"></span><span id="version"></span>
+  </footer>
+</body>
+</html>

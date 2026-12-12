@@ -1,0 +1,61 @@
+#shortstamer-panel {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 2147483647;
+  width: min(292px, calc(100vw - 32px));
+  color: #eef4ed;
+  font: 14px/1.4 system-ui, sans-serif;
+  text-align: left;
+  color-scheme: dark;
+}
+
+#shortstamer-panel [hidden], #shortstamer-panel[hidden] { display: none !important; }
+#shortstamer-panel, #shortstamer-panel * { box-sizing: border-box; }
+
+#shortstamer-panel .st-body, #shortstamer-panel .st-toggle {
+  border: 1px solid #405249;
+  border-radius: 12px;
+  background: #17231e;
+  box-shadow: 0 6px 26px #0006;
+}
+
+#shortstamer-panel .st-body { max-height: min(70vh, 430px); overflow: auto; padding: 12px; }
+#shortstamer-panel .st-heading { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+#shortstamer-panel .st-status { margin: 6px 0 0; color: #b6c8bc; font-size: 13px; }
+#shortstamer-panel .st-result { margin-top: 6px; }
+#shortstamer-panel .st-result:empty { display: none; }
+#shortstamer-panel .st-title {
+  color: #d3ffd9;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 650;
+}
+
+#shortstamer-panel button {
+  appearance: none;
+  border: 1px solid #51685b;
+  border-radius: 6px;
+  background: #27382f;
+  color: #eef4ed;
+  font: inherit;
+  cursor: pointer;
+}
+
+#shortstamer-panel .st-close { width: 26px; height: 26px; padding: 0; font-size: 19px; line-height: 1; }
+#shortstamer-panel .st-toggle { display: block; margin-left: auto; padding: 6px 10px; }
+#shortstamer-panel .st-manual { margin-top: 8px; color: #b6c8bc; font-size: 12px; }
+#shortstamer-panel .st-manual summary { cursor: pointer; }
+#shortstamer-panel .st-manual form { display: grid; gap: 5px; margin-top: 5px; }
+#shortstamer-panel .st-manual textarea { width: 100%; padding: 5px 7px; color: #eef4ed; font: inherit; resize: vertical; }
+#shortstamer-panel .st-submit { justify-self: start; padding: 4px 8px; }
+#shortstamer-panel :focus-visible { outline: 2px solid #b9f1bd; outline-offset: 2px; }
+#shortstamer-panel { width: min(335px, calc(100vw - 32px)); }
+#shortstamer-panel .st-body { max-height: min(75vh, 590px); }
+#shortstamer-panel .st-hit { padding: 9px 0; border-top: 1px solid #405249; }
+#shortstamer-panel .st-meta { color: #b6c8bc; font-size: 12px; margin: 3px 0; }
+#shortstamer-panel .st-quote { font-size: 13px; overflow-wrap: anywhere; max-height: 7em; overflow-y: auto; }
+#shortstamer-panel span.st-title { text-decoration: none; }
+#shortstamer-panel .st-frames { padding: 4px 8px; margin-top: 8px; font-size: 12px; }
+#shortstamer-panel .st-frames:disabled { opacity: .6; }

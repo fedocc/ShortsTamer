@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "ShortsTamer",
+  "version": "0.2.0",
+  "minimum_chrome_version": "116",
+  "description": "Ищет фильм или сериал по субтитрам и кадрам в Shorts, Reels и TikTok.",
+  "host_permissions": ["<all_urls>"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": [
+      "https://youtube.com/*", "https://www.youtube.com/*", "https://m.youtube.com/*",
+      "https://instagram.com/*", "https://www.instagram.com/*",
+      "https://tiktok.com/*", "https://www.tiktok.com/*", "https://m.tiktok.com/*"
+    ],
+    "js": ["content.js"],
+    "css": ["content.css"],
+    "run_at": "document_idle"
+  }]
+}

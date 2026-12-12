@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ShortsTamer · Поиск по Shorts",
+  "description": "Ищет фильм или серию по кадру YouTube Shorts каждую секунду. Локальный поиск на вашем компьютере.",
+  "version": "0.8.0",
+  "action": { "default_title": "ShortsTamer · Поиск по картинке или ролику", "default_popup": "popup.html" },
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*", "https://youtube.com/*", "https://m.youtube.com/*"],
+    "js": ["content.js"],
+    "css": ["content.css"],
+    "run_at": "document_idle"
+  }]
+}
