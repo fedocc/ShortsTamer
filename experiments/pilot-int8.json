@@ -1,0 +1,2135 @@
+{
+  "queries": 80,
+  "positive_queries": 40,
+  "negative_queries": 40,
+  "evaluated_release_id": "plot-pilot-93dab0b2debf24",
+  "query_release_ids": [
+    "shortstamer-corpus-v1-2026-11-24"
+  ],
+  "query_usage": {
+    "synthetic_proxy": 80
+  },
+  "results": {
+    "bm25": {
+      "p50_ms": 2.301416,
+      "p95_ms": 3.30825,
+      "queries": 40,
+      "hit_at_1": 0.35,
+      "hit_at_3": 0.45,
+      "hit_at_5": 0.525,
+      "mrr_at_10": 0.4364186507936508
+    },
+    "dense": {
+      "p50_ms": 4.756624,
+      "p95_ms": 9.599417,
+      "queries": 40,
+      "hit_at_1": 0.2,
+      "hit_at_3": 0.475,
+      "hit_at_5": 0.575,
+      "mrr_at_10": 0.3549206349206349
+    },
+    "hybrid": {
+      "p50_ms": 7.314999,
+      "p95_ms": 12.120959,
+      "queries": 40,
+      "hit_at_1": 0.55,
+      "hit_at_3": 0.65,
+      "hit_at_5": 0.725,
+      "mrr_at_10": 0.6133333333333333
+    },
+    "final": {
+      "p50_ms": 142.091375,
+      "p95_ms": 159.624833,
+      "queries": 40,
+      "hit_at_1": 0.5,
+      "hit_at_3": 0.6,
+      "hit_at_5": 0.65,
+      "mrr_at_10": 0.5742658730158731
+    },
+    "dense_reranked": {
+      "p50_ms": 141.735416,
+      "p95_ms": 160.121917,
+      "queries": 40,
+      "hit_at_1": 0.425,
+      "hit_at_3": 0.55,
+      "hit_at_5": 0.625,
+      "mrr_at_10": 0.5080059523809524
+    },
+    "hybrid_ivf": {
+      "p50_ms": 6.191294,
+      "p95_ms": 10.883209,
+      "queries": 40,
+      "hit_at_1": 0.475,
+      "hit_at_3": 0.6,
+      "hit_at_5": 0.65,
+      "mrr_at_10": 0.5475694444444444
+    },
+    "hybrid_int8": {
+      "p50_ms": 6.272542,
+      "p95_ms": 7.747541,
+      "queries": 40,
+      "hit_at_1": 0.55,
+      "hit_at_3": 0.675,
+      "hit_at_5": 0.725,
+      "mrr_at_10": 0.6154166666666666
+    }
+  },
+  "timings": {
+    "lexical": {
+      "p50_ms": 2.118833,
+      "p95_ms": 3.077209
+    },
+    "lexical_rows": {
+      "p50_ms": 0.189583,
+      "p95_ms": 0.251083
+    },
+    "embed": {
+      "p50_ms": 2.709916,
+      "p95_ms": 3.208583
+    },
+    "exact": {
+      "p50_ms": 1.619833,
+      "p95_ms": 6.243708
+    },
+    "group": {
+      "p50_ms": 0.008583,
+      "p95_ms": 0.01125
+    },
+    "dense_rows": {
+      "p50_ms": 0.235167,
+      "p95_ms": 0.284208
+    },
+    "rrf": {
+      "p50_ms": 0.186625,
+      "p95_ms": 0.228458
+    },
+    "final": {
+      "p50_ms": 134.892416,
+      "p95_ms": 151.401583
+    },
+    "dense_reranked": {
+      "p50_ms": 135.650458,
+      "p95_ms": 151.683375
+    },
+    "ivf_1": {
+      "p50_ms": 5.452375,
+      "p95_ms": 6.464917
+    },
+    "ivf": {
+      "p50_ms": 0.616583,
+      "p95_ms": 5.223916
+    },
+    "ivf_group": {
+      "p50_ms": 0.007792,
+      "p95_ms": 0.010083
+    },
+    "ivf_rrf": {
+      "p50_ms": 0.246209,
+      "p95_ms": 0.3345
+    },
+    "ivf_16": {
+      "p50_ms": 1.055833,
+      "p95_ms": 5.320042
+    },
+    "ivf_64": {
+      "p50_ms": 2.278208,
+      "p95_ms": 6.992333
+    },
+    "int8": {
+      "p50_ms": 1.172666,
+      "p95_ms": 1.4935
+    },
+    "int8_group": {
+      "p50_ms": 0.008458,
+      "p95_ms": 0.012041
+    },
+    "int8_rrf": {
+      "p50_ms": 0.263541,
+      "p95_ms": 0.343916
+    }
+  },
+  "protocol": {
+    "primary": "final",
+    "metric": "target_mrr_at_10",
+    "depth": 512,
+    "repeats": 1,
+    "seed": 20260605,
+    "paired_test_seed": 20260605,
+    "partition": "validation_proxy",
+    "shortlist": 20,
+    "latency": "Nearest-rank percentiles. Sum measured shared stages per query. All queries and repeats, including first. No ASR, UI, decision or index build.",
+    "stages_ms": {
+      "bm25": "lexical + lexical_rows",
+      "dense": "embed + exact + group + dense_rows",
+      "hybrid": "lexical + embed + exact + group + rrf",
+      "final": "hybrid + final reranking stage",
+      "dense_reranked": "dense + dense_reranked stage",
+      "hybrid_ivf": "lexical + embed + ivf + ivf_group + ivf_rrf",
+      "hybrid_int8": "lexical + embed + int8 + int8_group + int8_rrf"
+    },
+    "quality": "First pass, positives only. First matching target and supplied scope within 10. Paired sign flip on reciprocal ranks and separately on family means.",
+    "decision": "server.text_match on up to three text hits. Only a confirmed first result counts. No visual evidence.",
+    "ann": "Recall@10 vs exact fragment IDs before grouping. Timings include up to 512 candidates but exclude embedding. Compressed and IVF hybrids use RRF without reranking.",
+    "encoder_threads": "4",
+    "batch_size": 128,
+    "device": "cpu",
+    "manifest_sha256": "8324a15d82b4847bac1680f47e130a07dcd78a798faaa2a4cf4dc3ebe7dd0944",
+    "models": {
+      "encoder": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc",
+      "reranker": "1825907d6c1a9001ff78124780bbde20a614a8c3df3b63409cf3c72c6fe5c8b4"
+    }
+  },
+  "paired_final_vs_bm25": {
+    "delta": 0.13784722222222223,
+    "p_value": 0.03369831508424579,
+    "method": "paired_sign_flip_monte_carlo",
+    "n": 40
+  },
+  "paired_family_macro_vs_bm25": {
+    "delta": 0.12410205535205535,
+    "p_value": 0.181640625,
+    "method": "paired_sign_flip_exact",
+    "n": 13
+  },
+  "positive_queries_without_indexed_target": 0,
+  "ablations_delta_vs_final": {
+    "without_reranker": {
+      "hit_at_1": -0.050000000000000044,
+      "hit_at_3": -0.050000000000000044,
+      "hit_at_5": -0.07499999999999996,
+      "mrr_at_10": -0.03906746031746022
+    },
+    "without_lexical": {
+      "hit_at_1": 0.07500000000000001,
+      "hit_at_3": 0.04999999999999993,
+      "hit_at_5": 0.025000000000000022,
+      "mrr_at_10": 0.0662599206349207
+    }
+  },
+  "positive_decisions": {
+    "bm25": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    },
+    "dense": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    },
+    "hybrid": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    },
+    "final": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    },
+    "dense_reranked": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    },
+    "hybrid_ivf": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    },
+    "hybrid_int8": {
+      "queries": 40,
+      "with_candidates": 40,
+      "confirmed": 0,
+      "confirmed_correct": 0
+    }
+  },
+  "negative": {
+    "bm25": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    },
+    "dense": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    },
+    "hybrid": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    },
+    "final": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    },
+    "dense_reranked": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    },
+    "hybrid_ivf": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    },
+    "hybrid_int8": {
+      "absent": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      },
+      "underspecified": {
+        "queries": 20,
+        "with_candidates": 20,
+        "false_confirmations": 0,
+        "abstention_rate": 1.0
+      }
+    }
+  },
+  "worst_queries": [
+    {
+      "query_id": "stq-0010",
+      "gold": [
+        "tt0071562"
+      ],
+      "target_in_index": true,
+      "target_scope": "movie",
+      "rank": null,
+      "bm25_rank": 2,
+      "top_target_ids": [
+        "ruwiki-train:17142",
+        "ruwiki-train:10045",
+        "ruwiki-train:2394"
+      ],
+      "top_documents": [
+        {
+          "document_id": "ruwiki-train:17142:152",
+          "target_id": "ruwiki-train:17142",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Джипси 83"
+        },
+        {
+          "document_id": "ruwiki-train:10045:152",
+          "target_id": "ruwiki-train:10045",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Объезд (фильм, 2016)"
+        },
+        {
+          "document_id": "ruwiki-train:2394:38",
+          "target_id": "ruwiki-train:2394",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Дом на краю света (фильм)"
+        }
+      ]
+    },
+    {
+      "query_id": "stq-0032",
+      "gold": [
+        "tt0133093"
+      ],
+      "target_in_index": true,
+      "target_scope": "movie",
+      "rank": null,
+      "bm25_rank": null,
+      "top_target_ids": [
+        "ruwiki-train:11274",
+        "ruwiki-train:5777",
+        "ruwiki-train:17988"
+      ],
+      "top_documents": [
+        {
+          "document_id": "ruwiki-train:11274:418",
+          "target_id": "ruwiki-train:11274",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Каратэ-пацан"
+        },
+        {
+          "document_id": "ruwiki-train:5777:380",
+          "target_id": "ruwiki-train:5777",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Перекрёсток (фильм, 1998)"
+        },
+        {
+          "document_id": "ruwiki-train:17988:38",
+          "target_id": "ruwiki-train:17988",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Толкающие руки"
+        }
+      ]
+    },
+    {
+      "query_id": "stq-0033",
+      "gold": [
+        "tt0137523"
+      ],
+      "target_in_index": true,
+      "target_scope": "movie",
+      "rank": null,
+      "bm25_rank": 2,
+      "top_target_ids": [
+        "ruwiki-train:11812",
+        "ruwiki-train:3081",
+        "ruwiki-train:1121"
+      ],
+      "top_documents": [
+        {
+          "document_id": "ruwiki-train:11812:190",
+          "target_id": "ruwiki-train:11812",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Калькутта (фильм, 1946)"
+        },
+        {
+          "document_id": "ruwiki-train:3081:342",
+          "target_id": "ruwiki-train:3081",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Поворот не туда"
+        },
+        {
+          "document_id": "ruwiki-train:1121:456",
+          "target_id": "ruwiki-train:1121",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "20 000 лет в Синг-Синге"
+        }
+      ]
+    },
+    {
+      "query_id": "stq-0052",
+      "gold": [
+        "tt0664521"
+      ],
+      "target_in_index": true,
+      "target_scope": "episode",
+      "rank": null,
+      "bm25_rank": null,
+      "top_target_ids": [
+        "ruwiki-train:7867",
+        "ruwiki-train:4185",
+        "ruwiki-train:6122"
+      ],
+      "top_documents": [
+        {
+          "document_id": "ruwiki-train:7867:152",
+          "target_id": "ruwiki-train:7867",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Она (фильм, 2016)"
+        },
+        {
+          "document_id": "ruwiki-train:4185:722",
+          "target_id": "ruwiki-train:4185",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Путешествие в страх"
+        },
+        {
+          "document_id": "ruwiki-train:6122:0",
+          "target_id": "ruwiki-train:6122",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "За пределами закона"
+        }
+      ]
+    },
+    {
+      "query_id": "stq-0055",
+      "gold": [
+        "tt1848619"
+      ],
+      "target_in_index": true,
+      "target_scope": "episode",
+      "rank": null,
+      "bm25_rank": null,
+      "top_target_ids": [
+        "ruwiki-train:14796",
+        "ruwiki-train:13268",
+        "ruwiki-train:15267"
+      ],
+      "top_documents": [
+        {
+          "document_id": "ruwiki-train:14796:1254",
+          "target_id": "ruwiki-train:14796",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Странный треугольник"
+        },
+        {
+          "document_id": "ruwiki-train:13268:76",
+          "target_id": "ruwiki-train:13268",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Обнажённый вампир"
+        },
+        {
+          "document_id": "ruwiki-train:15267:798",
+          "target_id": "ruwiki-train:15267",
+          "target_scope": "movie",
+          "record_type": "plot_chunk",
+          "title": "Кэт Баллу"
+        }
+      ]
+    }
+  ],
+  "by_duration": {},
+  "per_query": [
+    {
+      "query_id": "stq-0005",
+      "category": "positive",
+      "ranks": {
+        "bm25": 2,
+        "dense": 2,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": null,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0006",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 2,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0007",
+      "category": "positive",
+      "ranks": {
+        "bm25": 6,
+        "dense": 3,
+        "hybrid": 1,
+        "final": 4,
+        "dense_reranked": 7,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0008",
+      "category": "positive",
+      "ranks": {
+        "bm25": 10,
+        "dense": 2,
+        "hybrid": 2,
+        "final": 3,
+        "dense_reranked": null,
+        "hybrid_ivf": 2,
+        "hybrid_int8": 2
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0009",
+      "category": "positive",
+      "ranks": {
+        "bm25": 4,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 6,
+        "dense_reranked": 1,
+        "hybrid_ivf": 2,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0010",
+      "category": "positive",
+      "ranks": {
+        "bm25": 2,
+        "dense": null,
+        "hybrid": 1,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": 4,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0019",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0020",
+      "category": "positive",
+      "ranks": {
+        "bm25": 4,
+        "dense": 7,
+        "hybrid": 3,
+        "final": 5,
+        "dense_reranked": 5,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 3
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0021",
+      "category": "positive",
+      "ranks": {
+        "bm25": 7,
+        "dense": null,
+        "hybrid": null,
+        "final": 1,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0022",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0029",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": 2,
+        "hybrid": 4,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 4,
+        "hybrid_int8": 4
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0030",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 2,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0031",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0032",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": 5,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0033",
+      "category": "positive",
+      "ranks": {
+        "bm25": 2,
+        "dense": null,
+        "hybrid": 1,
+        "final": null,
+        "dense_reranked": 1,
+        "hybrid_ivf": 3,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0034",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 5,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": null,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0035",
+      "category": "positive",
+      "ranks": {
+        "bm25": 9,
+        "dense": null,
+        "hybrid": 4,
+        "final": 1,
+        "dense_reranked": 5,
+        "hybrid_ivf": null,
+        "hybrid_int8": 3
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0036",
+      "category": "positive",
+      "ranks": {
+        "bm25": 2,
+        "dense": 2,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 3,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0039",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 3,
+        "hybrid": 1,
+        "final": 9,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0040",
+      "category": "positive",
+      "ranks": {
+        "bm25": 5,
+        "dense": 3,
+        "hybrid": 2,
+        "final": 6,
+        "dense_reranked": 2,
+        "hybrid_ivf": 2,
+        "hybrid_int8": 2
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0051",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": 5,
+        "hybrid": null,
+        "final": 10,
+        "dense_reranked": 8,
+        "hybrid_ivf": 8,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0052",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0053",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": 1,
+        "hybrid": 2,
+        "final": 7,
+        "dense_reranked": 7,
+        "hybrid_ivf": null,
+        "hybrid_int8": 2
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0054",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0055",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": 1,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0056",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": 9,
+        "hybrid": null,
+        "final": 2,
+        "dense_reranked": 3,
+        "hybrid_ivf": 9,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0057",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0058",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0059",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": 2,
+        "hybrid": 5,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": null,
+        "hybrid_int8": 5
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0060",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 5,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0061",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0062",
+      "category": "positive",
+      "ranks": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0063",
+      "category": "positive",
+      "ranks": {
+        "bm25": 9,
+        "dense": null,
+        "hybrid": null,
+        "final": 2,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0064",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": null,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0071",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 2,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 7,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0072",
+      "category": "positive",
+      "ranks": {
+        "bm25": 8,
+        "dense": 1,
+        "hybrid": 1,
+        "final": 2,
+        "dense_reranked": 2,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0073",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 7,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0074",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": null,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0077",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 2,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 3,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0078",
+      "category": "positive",
+      "ranks": {
+        "bm25": 1,
+        "dense": 5,
+        "hybrid": 1,
+        "final": 1,
+        "dense_reranked": 1,
+        "hybrid_ivf": 1,
+        "hybrid_int8": 1
+      },
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      },
+      "target_in_index": true
+    },
+    {
+      "query_id": "stq-0085",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0086",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0087",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0088",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0089",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0090",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0093",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0094",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0099",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0100",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0103",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0104",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0105",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0106",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0111",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0112",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0113",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0114",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0117",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0118",
+      "category": "absent",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0121",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0122",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0125",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0126",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0127",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0128",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0137",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0138",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0139",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0140",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0143",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0144",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0149",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0150",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0151",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0152",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0155",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0156",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0157",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    },
+    {
+      "query_id": "stq-0158",
+      "category": "underspecified",
+      "ranks": {},
+      "confirmed": {
+        "bm25": null,
+        "dense": null,
+        "hybrid": null,
+        "final": null,
+        "dense_reranked": null,
+        "hybrid_ivf": null,
+        "hybrid_int8": null
+      }
+    }
+  ],
+  "ivf": {
+    "clusters": 64,
+    "hybrid_probes": 4,
+    "ivf_build_seconds": 1.802285084,
+    "ivf_index_bytes": 14293072,
+    "exact_bytes": 14120448,
+    "exact_comparisons_per_query": 9193,
+    "centroid_comparisons_per_query": 64,
+    "exact_p50_ms": 1.619833,
+    "exact_p95_ms": 6.243708,
+    "summary": [
+      {
+        "probes": 1,
+        "recall_at_10": 0.42,
+        "vector_comparisons_mean": 142.9375,
+        "p50_ms": 5.452375,
+        "p95_ms": 6.464917
+      },
+      {
+        "probes": 4,
+        "recall_at_10": 0.69875,
+        "vector_comparisons_mean": 582.2125,
+        "p50_ms": 0.616583,
+        "p95_ms": 5.223916
+      },
+      {
+        "probes": 16,
+        "recall_at_10": 0.925,
+        "vector_comparisons_mean": 2365.625,
+        "p50_ms": 1.055833,
+        "p95_ms": 5.320042
+      },
+      {
+        "probes": 64,
+        "recall_at_10": 1.0,
+        "vector_comparisons_mean": 9193,
+        "p50_ms": 2.278208,
+        "p95_ms": 6.992333
+      }
+    ]
+  },
+  "int8": {
+    "index_bytes": 3566884,
+    "build_seconds": 0.038295625,
+    "representation": "int8 documents + float32 row scales. Float32 query vector. Same encoder as exact search.",
+    "coordinate_rmse": 0.00037282509070038153,
+    "recall_at_10": 0.99,
+    "vector_comparisons_mean": 9193,
+    "p50_ms": 1.172666,
+    "p95_ms": 1.4935
+  },
+  "quality": "target_selected_plot_pilot",
+  "query_file_sha256": "29cb449911e9b797aa771a0e64a5be80e0402c170ab7fdd4907e76d6ee71e00f",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.2.6",
+    "onnxruntime": "1.23.2",
+    "tokenizers": "0.22.1",
+    "scikit-learn": "1.7.2"
+  },
+  "pilot": {
+    "release_id": "plot-pilot-93dab0b2debf24",
+    "status": "validated",
+    "scope": "target-selected plot pilot",
+    "independent_test": false,
+    "seed": 20260605,
+    "selected_targets": 40,
+    "background_movies": 1200,
+    "documents": 9193,
+    "languages_by_source": {
+      "en": 10,
+      "ru": 1231
+    },
+    "linked_sources": 41,
+    "window_words": 50,
+    "stride": 38,
+    "files": [
+      {
+        "path": "plots.jsonl.gz",
+        "rows": 9193,
+        "sha256": "b4ddf6d08df873aa5b267eb7531f9de22a68031ed29cf9a9c9c1bce9a3a92a27",
+        "record_type": "plot_chunk"
+      }
+    ]
+  },
+  "corpus_release_id": "plot-pilot-93dab0b2debf24",
+  "documents": {
+    "plot_chunk": 9193
+  },
+  "layer": "all",
+  "encoder": "models/encoder",
+  "reranker": "models/reranker",
+  "candidate_depth": 512,
+  "vector_bytes": 14120448,
+  "encoder_bytes": 118308126,
+  "reranker_bytes": 118620017,
+  "lexical_index_bytes": 14393344,
+  "lexical_seconds": 0.037939792000088346,
+  "cache": {
+    "lexical": true,
+    "dense": true
+  },
+  "peak_process_bytes": 1417756672,
+  "system": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu": "arm",
+  "index_seconds": 0.8445977920000587,
+  "median_combined_query_ms": null
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>ShortsTamer · Результаты экспериментов</title>
+  <link rel="stylesheet" href="/results.css">
+</head>
+<body>
+  <header>
+    <div class="brand">ShortsTamer <span>Эксперименты</span></div>
+    <nav aria-label="Разделы результатов" id="sections">
+      <button type="button" value="text" aria-pressed="true">Текст</button>
+      <button type="button" value="index" aria-pressed="false">Индексы</button>
+      <button type="button" value="video" aria-pressed="false">Видео</button>
+    </nav>
+    <a class="home" href="/">Открыть поиск ↗</a>
+  </header>
+  <main>
+    <p id="loading" role="status">Читаем сохранённые результаты…</p>
+    <noscript>Для сравнения результатов включите JavaScript.</noscript>
+    <section id="text" hidden>
+      <div class="intro">
+        <h1>Сколько фильмов нашёл поиск?</h1>
+        <label class="sr" for="set">Набор вопросов</label>
+        <select id="set">
+          <option value="community">MS-ToT 2025 · Сообщество</option>
+          <option value="nist">NIST 2025 · По заданию</option>
+          <option value="earlier">TREC 2024 · Реальные вопросы</option>
+        </select>
+      </div>
+      <div class="context" id="scope"></div>
+      <div class="toolbar">
+        <div id="depth" class="switch" role="group" aria-label="Сколько названий смотреть">
+          <button type="button" value="1" aria-pressed="false">Первое место</button>
+          <button type="button" value="3" aria-pressed="false">Топ-3</button>
+          <button type="button" value="10" aria-pressed="true">Топ-10</button>
+        </div>
+        <label class="check"><input type="checkbox" id="include"> Учитывать фильмы вне базы</label>
+      </div>
+      <div class="spread">
+        <div id="hits" role="group" aria-label="Сравнение методов"></div>
+        <aside aria-live="polite">
+          <p class="label" id="focus"></p>
+          <div class="big"><strong id="score"></strong><small id="outof"></small></div>
+          <p id="versus"></p>
+          <p id="effect" class="hint"></p>
+        </aside>
+      </div>
+      <p class="context" id="choice"></p>
+      <details>
+        <summary>Как посчитали разницу по вопросам</summary>
+        <p id="pairing"></p>
+        <p>Оценка nDCG@10 учитывает только вопросы с ответом в базе. За первое место начисляется 1, за второе примерно 0,631. Если правильного ответа нет в десятке, оценка равна нулю. Изменение глубины показа влияет только на число попаданий.</p>
+        <div class="toolbar">
+          <label>Показать
+            <select id="subset">
+              <option value="wins">Выигрыш гибрида</option>
+              <option value="losses">Выигрыш BM25 по статьям</option>
+              <option value="ties">Ничья</option>
+              <option value="all">Все вопросы с ответом</option>
+            </select>
+          </label>
+          <label>Вопрос <select id="question"></select></label>
+        </div>
+        <div id="one" aria-live="polite"></div>
+      </details>
+      <details>
+        <summary>Как менялись данные и роль каждого года</summary>
+        <p>42 207 фильмов из CMU дали 581 809 окон сюжета. При делении тех же сюжетов на фразы без перекрытий получилось 680 568 документов. Для смыслового поиска в V2 и V3 подготовили 156 046 разделов с учётом статей из TREC.</p>
+        <p>V1 объединяла BM25 с MiniLM. Для V2 добавили статьи, актёров, E5 и обучение на парах. Её проверили на вопросах 2024 года. Для V3 эти вопросы уже стали выборкой разработки. По ним выбрали равную смесь BM25 по статьям и BGE и проверили на новых вопросах 2025 года. Группы MS-ToT и NIST собирались по-разному.</p>
+      </details>
+    </section>
+    <section id="index" hidden>
+      <div class="intro">
+        <h1>Что даёт сжатие индекса?</h1>
+        <div id="models" class="switch" role="group" aria-label="Модель">
+          <button type="button" value="BGE" aria-pressed="true">BGE</button>
+          <button type="button" value="E5" aria-pressed="false">E5</button>
+          <button type="button" value="MiniLM" aria-pressed="false">MiniLM</button>
+        </div>
+      </div>
+      <p class="context" id="work"></p>
+      <div class="toolbar">
+        <label for="method">Сравнить с точным поиском</label>
+        <select id="method"></select>
+      </div>
+      <div class="spread">
+        <div id="indexChart"></div>
+        <aside aria-live="polite">
+          <p class="label">Доля точных соседей в десятке</p>
+          <div class="big"><strong id="recall"></strong></div>
+          <p id="space"></p>
+          <p class="hint" id="cost"></p>
+        </aside>
+      </div>
+      <p class="context">Recall@10 сравнивает наборы соседей с точной десяткой фрагментов. Он не измеряет, как часто поиск угадал фильм. Время указано без кодирования запроса. Размер индекса измеряем в десятичных мегабайтах.</p>
+      <details id="compression" hidden><summary>Как сжатие BGE изменило выдачу фильмов</summary>
+        <p id="compressionScope"></p>
+        <div id="compressionTable"></div>
+        <p id="compressionCost"></p>
+        <p>В последней строке пересчитываем точные баллы для ста фильмов, отобранных гибридом с PQ. Для этого приходится хранить исходные векторы. Уточнение ста отдельных фрагментов после IVF в верхней части страницы решает другую задачу.</p>
+      </details>
+      <details><summary>Как работают IVF, PQ и повторный расчёт</summary>
+        <p>IVF группирует векторы по близости к 256 центрам. Чем больше списков мы просматриваем, тем чаще находим настоящих соседей. PQ делит вектор на 32 части и хранит номер ближайшего центра каждой части.</p>
+        <p>Для уточнения первых 100 результатов нужны исходные векторы. Уточнение помогает исправить порядок внутри короткого списка, но не вернёт пропущенный список IVF. Исходная матрица также увеличивает расход памяти.</p>
+      </details>
+    </section>
+    <section id="video" hidden>
+      <div class="intro"><h1>Когда можно закрепить название?</h1></div>
+      <p class="context">Сравнили три условия на одних и тех же 12-секундных отрывках. Правильный фильм известен заранее. Размер базы и наличие нужной сцены меняются.</p>
+      <div id="types" class="switch" role="group" aria-label="Условия опыта с видео">
+        <button type="button" value="full" aria-pressed="false">42 207 фильмов</button>
+        <button type="button" value="other" aria-pressed="false">Другие кадры</button>
+        <button type="button" value="repeat" aria-pressed="true">Повтор записи</button>
+      </div>
+      <div class="spread">
+        <div id="clips"></div>
+        <aside aria-live="polite">
+          <p class="label" id="videoLabel"></p>
+          <div class="big"><strong id="videoScore"></strong><small id="videoTotal"></small></div>
+          <p id="videoReason"></p>
+          <p id="videoLimit" class="hint"></p>
+        </aside>
+      </div>
+      <details id="montage" hidden><summary>Что происходит после монтажа</summary>
+        <p id="montageScope"></p>
+        <div id="montageTable"></div>
+        <p id="montageFailures"></p>
+        <p>Кадр и время — медианы среди верных закреплений. Отсчёт секунд идёт от первого кадра. Обрабатывали готовые записи без звука и браузера. Все изменения применяли отдельно к одним и тем же клипам.</p>
+      </details>
+      <details><summary>Что проверено в расширении</summary>
+        <p>Воспроизвели вертикальные вырезки трейлеров через код расширения и локальный сервис. Вкладку и часы имитировали. Похожие кадры дают лишь варианты. Для закрепления карточки нужны три разных опорных момента с косинусом от 0,80, общим сдвигом времени с точностью до 1,25 с и отрывом от второго фильма от 0,05.</p>
+        <p>Из дополнительных файлов три относятся к двум знакомым фильмам. Они не входят в 33 посторонние записи. Произвольные ролики из ленты YouTube в этом опыте не использовались.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <span>Данные из сохранённых экспериментов · <span id="hash"></span></span>
+    <a href="https://github.com/fedocc/ShortsTamer/tree/main/experiments/defense" target="_blank" rel="noopener noreferrer">Исходные таблицы ↗</a>
+  </footer>
+  <script src="/results.js"></script>
+</body>
+</html>

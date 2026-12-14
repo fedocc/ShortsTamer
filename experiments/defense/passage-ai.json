@@ -1,0 +1,84 @@
+{
+  "questions": 20,
+  "pairs": 584,
+  "grades": {
+    "0": 563,
+    "1": 21
+  },
+  "provenance": "AI review by GPT-6, 13 Dec 2026. Visible prompts and passages, masked ranks. No human votes.",
+  "zero_positive": 8,
+  "results": {
+    "bm25": {
+      "map_at_10": 0.0763095238095238,
+      "mrr_at_10": 0.1425,
+      "ndcg_at_10": 0.11407884842343416
+    },
+    "dense": {
+      "map_at_10": 0.04617063492063492,
+      "mrr_at_10": 0.06922619047619047,
+      "ndcg_at_10": 0.10322588556463363
+    },
+    "rrf": {
+      "map_at_10": 0.07013888888888889,
+      "mrr_at_10": 0.125,
+      "ndcg_at_10": 0.10535819807458202
+    },
+    "ltr": {
+      "map_at_10": 0.13150132275132276,
+      "mrr_at_10": 0.17964285714285713,
+      "ndcg_at_10": 0.1953131838560996
+    }
+  },
+  "final": "ltr",
+  "paired_final_vs_bm25": {
+    "delta": 0.08123433543266544,
+    "p_value": 0.14814259287035647,
+    "method": "paired_sign_flip_monte_carlo",
+    "n": 20
+  },
+  "errors": [
+    {
+      "query_id": "tot23-test-1036",
+      "ndcg_at_10": 0.0,
+      "ranked_first": [
+        "cmu:10712737:22"
+      ],
+      "confirmed": []
+    },
+    {
+      "query_id": "tot23-test-1049",
+      "ndcg_at_10": 0.0,
+      "ranked_first": [
+        "cmu:14820202:154"
+      ],
+      "confirmed": []
+    },
+    {
+      "query_id": "tot23-test-126",
+      "ndcg_at_10": 0.0,
+      "ranked_first": [
+        "cmu:13137023:22"
+      ],
+      "confirmed": []
+    },
+    {
+      "query_id": "tot23-test-137",
+      "ndcg_at_10": 0.0,
+      "ranked_first": [
+        "cmu:1328234:242"
+      ],
+      "confirmed": []
+    },
+    {
+      "query_id": "tot23-test-162",
+      "ndcg_at_10": 0.0,
+      "ranked_first": [
+        "cmu:5754330:330"
+      ],
+      "confirmed": []
+    }
+  ],
+  "judgments_sha256": "cb5d2baa6b1cef76f612e4994125cb835b67f01571499a1e7e80f74f249656c7",
+  "instruction": "docs/JUDGING.md",
+  "signature": "fb6b82f9bfe81110f002a8d67bc9154c6f0cc1af625080f2fcd00af6d1dc6a4f"
+}
