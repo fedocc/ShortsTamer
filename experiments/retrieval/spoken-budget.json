@@ -1,0 +1,20 @@
+{
+  "short": {
+    "n": 260,
+    "limit": 96,
+    "lexical": 153,
+    "expanded": 165,
+    "found_by_both": 151,
+    "p50_ms": 41.47,
+    "p95_ms": 59.87
+  },
+  "more": {
+    "n": 260,
+    "limit": 96,
+    "lexical": 226,
+    "expanded": 236,
+    "found_by_both": 226,
+    "p50_ms": 62.39,
+    "p95_ms": 88.68
+  }
+}

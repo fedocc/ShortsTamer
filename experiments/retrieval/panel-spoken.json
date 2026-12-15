@@ -1,0 +1,33 @@
+{
+  "catalog": 223044,
+  "windows": 1694232,
+  "ranker": "LambdaMART",
+  "groups": {
+    "labelled": {
+      "n": 33,
+      "short": 19,
+      "more": 24,
+      "top3": 25,
+      "server": 24,
+      "refine": 23,
+      "extra": 6,
+      "improved": 5,
+      "lost": 0,
+      "confirmed": 11,
+      "wrongConfirmation": 0
+    },
+    "ambiguous": {
+      "n": 8,
+      "short": 0,
+      "more": 0,
+      "top3": 0,
+      "server": 0,
+      "refine": 7,
+      "extra": 5,
+      "improved": 0,
+      "lost": 0,
+      "confirmed": 0,
+      "wrongConfirmation": 0
+    }
+  }
+}

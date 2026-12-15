@@ -1,0 +1,46 @@
+{
+  "catalog": 223044,
+  "windows": 0,
+  "ranker": null,
+  "groups": {
+    "unseen": {
+      "n": 18,
+      "short": 0,
+      "more": 0,
+      "top3": 1,
+      "server": 0,
+      "refine": 8,
+      "extra": 3,
+      "improved": 0,
+      "lost": 0,
+      "confirmed": 0,
+      "wrongConfirmation": 0
+    },
+    "seen": {
+      "n": 15,
+      "short": 0,
+      "more": 0,
+      "top3": 0,
+      "server": 0,
+      "refine": 8,
+      "extra": 4,
+      "improved": 0,
+      "lost": 0,
+      "confirmed": 0,
+      "wrongConfirmation": 0
+    },
+    "ambiguous": {
+      "n": 8,
+      "short": 0,
+      "more": 0,
+      "top3": 0,
+      "server": 0,
+      "refine": 4,
+      "extra": 2,
+      "improved": 0,
+      "lost": 0,
+      "confirmed": 0,
+      "wrongConfirmation": 0
+    }
+  }
+}

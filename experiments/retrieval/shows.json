@@ -1,0 +1,512 @@
+{
+  "source": "https://www.tvmaze.com/api#licensing",
+  "license": "CC BY-SA",
+  "selection": "100 shows from the local plot supplement, December 2026. TVmaze identifiers matched to the show external ID.",
+  "fields": [
+    "tvmaze",
+    "imdb",
+    "name"
+  ],
+  "shows": [
+    [
+      83,
+      "tt0096697",
+      "The Simpsons"
+    ],
+    [
+      430,
+      "tt0106179",
+      "The X-Files"
+    ],
+    [
+      431,
+      "tt0108778",
+      "Friends"
+    ],
+    [
+      427,
+      "tt0118276",
+      "Buffy the Vampire Slayer"
+    ],
+    [
+      112,
+      "tt0121955",
+      "South Park"
+    ],
+    [
+      527,
+      "tt0141842",
+      "The Sopranos"
+    ],
+    [
+      538,
+      "tt0149460",
+      "Futurama"
+    ],
+    [
+      587,
+      "tt0165598",
+      "That '70s Show"
+    ],
+    [
+      84,
+      "tt0182576",
+      "Family Guy"
+    ],
+    [
+      465,
+      "tt0185906",
+      "Band of Brothers"
+    ],
+    [
+      525,
+      "tt0238784",
+      "Gilmore Girls"
+    ],
+    [
+      60,
+      "tt0364845",
+      "NCIS"
+    ],
+    [
+      321,
+      "tt0367279",
+      "Arrested Development"
+    ],
+    [
+      130,
+      "tt0369179",
+      "Two and a Half Men"
+    ],
+    [
+      526,
+      "tt0386676",
+      "The Office"
+    ],
+    [
+      559,
+      "tt0387199",
+      "Entourage"
+    ],
+    [
+      567,
+      "tt0397442",
+      "Gossip Girl"
+    ],
+    [
+      166,
+      "tt0407362",
+      "Battlestar Galactica"
+    ],
+    [
+      123,
+      "tt0411008",
+      "Lost"
+    ],
+    [
+      118,
+      "tt0412142",
+      "House"
+    ],
+    [
+      67,
+      "tt0413573",
+      "Grey's Anatomy"
+    ],
+    [
+      210,
+      "tt0436992",
+      "Doctor Who"
+    ],
+    [
+      81,
+      "tt0452046",
+      "Criminal Minds"
+    ],
+    [
+      65,
+      "tt0460627",
+      "Bones"
+    ],
+    [
+      171,
+      "tt0460649",
+      "How I Met Your Mother"
+    ],
+    [
+      19,
+      "tt0460681",
+      "Supernatural"
+    ],
+    [
+      347,
+      "tt0472954",
+      "It's Always Sunny in Philadelphia"
+    ],
+    [
+      161,
+      "tt0773262",
+      "Dexter"
+    ],
+    [
+      385,
+      "tt0804503",
+      "Mad Men"
+    ],
+    [
+      22,
+      "tt0844441",
+      "True Blood"
+    ],
+    [
+      66,
+      "tt0898266",
+      "The Big Bang Theory"
+    ],
+    [
+      102,
+      "tt0979432",
+      "Boardwalk Empire"
+    ],
+    [
+      43517,
+      "tt10857160",
+      "She-Hulk: Attorney at Law"
+    ],
+    [
+      43687,
+      "tt10919420",
+      "Squid Game"
+    ],
+    [
+      44458,
+      "tt10986410",
+      "Ted Lasso"
+    ],
+    [
+      158,
+      "tt1119644",
+      "Fringe"
+    ],
+    [
+      44778,
+      "tt11198330",
+      "House of the Dragon"
+    ],
+    [
+      76,
+      "tt1124373",
+      "Sons of Anarchy"
+    ],
+    [
+      44933,
+      "tt11280740",
+      "Severance"
+    ],
+    [
+      46065,
+      "tt11737520",
+      "One Piece"
+    ],
+    [
+      15299,
+      "tt1190634",
+      "The Boys"
+    ],
+    [
+      116,
+      "tt1196946",
+      "The Mentalist"
+    ],
+    [
+      68,
+      "tt1219024",
+      "Castle"
+    ],
+    [
+      174,
+      "tt1266020",
+      "Parks and Recreation"
+    ],
+    [
+      63,
+      "tt1405406",
+      "The Vampire Diaries"
+    ],
+    [
+      318,
+      "tt1439629",
+      "Community"
+    ],
+    [
+      80,
+      "tt1442437",
+      "Modern Family"
+    ],
+    [
+      716,
+      "tt1442449",
+      "Spartacus"
+    ],
+    [
+      315,
+      "tt1486217",
+      "Archer"
+    ],
+    [
+      73,
+      "tt1520211",
+      "The Walking Dead"
+    ],
+    [
+      176,
+      "tt1567432",
+      "Teen Wolf"
+    ],
+    [
+      177,
+      "tt1578873",
+      "Pretty Little Liars"
+    ],
+    [
+      150,
+      "tt1586680",
+      "Shameless"
+    ],
+    [
+      172,
+      "tt1632701",
+      "Suits"
+    ],
+    [
+      7,
+      "tt1796960",
+      "Homeland"
+    ],
+    [
+      58,
+      "tt1826940",
+      "New Girl"
+    ],
+    [
+      7194,
+      "tt1837492",
+      "13 Reasons Why"
+    ],
+    [
+      2,
+      "tt1839578",
+      "Person of Interest"
+    ],
+    [
+      111,
+      "tt1843230",
+      "Once Upon a Time"
+    ],
+    [
+      30,
+      "tt1844624",
+      "American Horror Story"
+    ],
+    [
+      396,
+      "tt1865718",
+      "Gravity Falls"
+    ],
+    [
+      1536,
+      "tt2098220",
+      "Hunter x Hunter"
+    ],
+    [
+      4,
+      "tt2193021",
+      "Arrow"
+    ],
+    [
+      194,
+      "tt2243973",
+      "Hannibal"
+    ],
+    [
+      29,
+      "tt2306299",
+      "Vikings"
+    ],
+    [
+      5,
+      "tt2356777",
+      "True Detective"
+    ],
+    [
+      1370,
+      "tt2357547",
+      "Marvel's Jessica Jones"
+    ],
+    [
+      31,
+      "tt2364582",
+      "Marvel's Agents of S.H.I.E.L.D."
+    ],
+    [
+      170,
+      "tt2372162",
+      "Orange Is the New Black"
+    ],
+    [
+      49,
+      "tt2467372",
+      "Brooklyn Nine-Nine"
+    ],
+    [
+      143,
+      "tt2575988",
+      "Silicon Valley"
+    ],
+    [
+      6,
+      "tt2661044",
+      "The 100"
+    ],
+    [
+      69,
+      "tt2741602",
+      "The Blacklist"
+    ],
+    [
+      32,
+      "tt2802850",
+      "Fargo"
+    ],
+    [
+      216,
+      "tt2861424",
+      "Rick and Morty"
+    ],
+    [
+      43,
+      "tt3006802",
+      "Outlander"
+    ],
+    [
+      618,
+      "tt3032476",
+      "Better Call Saul"
+    ],
+    [
+      13,
+      "tt3107288",
+      "The Flash"
+    ],
+    [
+      52,
+      "tt3205802",
+      "How to Get Away with Murder"
+    ],
+    [
+      1825,
+      "tt3230854",
+      "The Expanse"
+    ],
+    [
+      184,
+      "tt3398228",
+      "BoJack Horseman"
+    ],
+    [
+      46562,
+      "tt3581920",
+      "The Last of Us"
+    ],
+    [
+      11,
+      "tt3749900",
+      "Gotham"
+    ],
+    [
+      1859,
+      "tt4052886",
+      "Lucifer"
+    ],
+    [
+      1871,
+      "tt4158110",
+      "Mr. Robot"
+    ],
+    [
+      27848,
+      "tt4236770",
+      "Yellowstone"
+    ],
+    [
+      4201,
+      "tt4508902",
+      "One-Punch Man"
+    ],
+    [
+      2993,
+      "tt4574334",
+      "Stranger Things"
+    ],
+    [
+      3594,
+      "tt4786824",
+      "The Crown"
+    ],
+    [
+      2790,
+      "tt4955642",
+      "The Good Place"
+    ],
+    [
+      13417,
+      "tt5071412",
+      "Ozark"
+    ],
+    [
+      17128,
+      "tt5555260",
+      "This Is Us"
+    ],
+    [
+      16544,
+      "tt5675620",
+      "Marvel's The Punisher"
+    ],
+    [
+      45039,
+      "tt5875444",
+      "Slow Horses"
+    ],
+    [
+      27436,
+      "tt6468322",
+      "La Casa de Papel"
+    ],
+    [
+      33352,
+      "tt7631058",
+      "The Lord of the Rings: The Rings of Power"
+    ],
+    [
+      38963,
+      "tt8111088",
+      "The Mandalorian"
+    ],
+    [
+      28826,
+      "tt8772296",
+      "Euphoria"
+    ],
+    [
+      43031,
+      "tt9288030",
+      "Reacher"
+    ],
+    [
+      41469,
+      "tt9335498",
+      "Demon Slayer"
+    ]
+  ]
+}

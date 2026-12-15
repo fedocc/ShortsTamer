@@ -1,0 +1,47 @@
+{
+  "catalog": 223044,
+  "windows": 1694232,
+  "ranker": "LambdaMART",
+  "groups": {
+    "unseen": {
+      "n": 18,
+      "short": 9,
+      "more": 12,
+      "top3": 13,
+      "server": 12,
+      "refine": 0,
+      "extra": 0,
+      "improved": 3,
+      "lost": 0,
+      "confirmed": 5,
+      "wrongConfirmation": 0
+    },
+    "seen": {
+      "n": 15,
+      "short": 10,
+      "more": 12,
+      "top3": 12,
+      "server": 12,
+      "refine": 0,
+      "extra": 0,
+      "improved": 2,
+      "lost": 0,
+      "confirmed": 6,
+      "wrongConfirmation": 0
+    },
+    "ambiguous": {
+      "n": 8,
+      "short": 0,
+      "more": 0,
+      "top3": 0,
+      "server": 0,
+      "refine": 0,
+      "extra": 0,
+      "improved": 0,
+      "lost": 0,
+      "confirmed": 0,
+      "wrongConfirmation": 0
+    }
+  },
+  "focusDisabled": true
+}

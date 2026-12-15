@@ -1,0 +1,38 @@
+{
+  "catalog": 223044,
+  "windows": 1694232,
+  "ranker": "LambdaMART",
+  "groups": {
+    "movie": {
+      "n": 176,
+      "short": 76,
+      "more": 142,
+      "top3": 147,
+      "server": 141,
+      "refine": 165,
+      "extra": 56,
+      "improved": 67,
+      "lost": 1,
+      "confirmed": 51,
+      "wrongConfirmation": 0
+    },
+    "episode": {
+      "n": 254,
+      "short": 96,
+      "more": 212,
+      "top3": 216,
+      "server": 212,
+      "refine": 222,
+      "extra": 78,
+      "improved": 117,
+      "lost": 1,
+      "confirmed": 87,
+      "wrongConfirmation": 0,
+      "episodes": {
+        "exactInternal": 209,
+        "shown": 87,
+        "correct": 87
+      }
+    }
+  }
+}

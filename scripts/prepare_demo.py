@@ -58,6 +58,6 @@ def prepare_demo(port):
         prepare_gallery(records)
     except (OSError, ValueError) as error:
         raise ValueError(f"Gallery unavailable ({error}). For text-only search run "
-                         f"python3 run.py --third --serve --port {port}") from error
+                         f"python3 run.py --live --port {port} (V4) or --third --serve --port {port} (V3)") from error
     print(f"26 reference trailers, {prepare_posters(optional=True)} of 3 optional example posters. "
           "Opening BM25, BGE, CLIP and Whisper. A first build can take over an hour.", flush=True)

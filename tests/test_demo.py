@@ -24,9 +24,37 @@ class DemoTests(unittest.TestCase):
             prepare.assert_called_once_with(port)
             evaluate.assert_not_called()
             args = serve.call_args.args[0]
-            self.assertTrue(args.demo and args.serve and args.media and args.third)
+            self.assertTrue(args.demo and args.serve and args.media and args.third and args.cascade)
             self.assertEqual(args.port, port)
             self.assertFalse(args.complete or args.pilot)
+
+    def test_live_and_archived_demo_modes(self):
+        for command, live, media in ((["--v3-demo"], False, True), (["--live", "--core-only"], True, False),
+                                     (["--live", "--episodes", "--dialogue-corpus", "local"], True, False),
+                                     (["--live", "--media", "--dialogue-index", "own.db"], True, True)):
+            with patch.object(sys, "argv", ["reproduce", *command]), \
+                    patch("scripts.prepare_demo.prepare_demo") as prepare, \
+                    patch("scripts.defense.execute") as serve:
+                reproduce.main()
+            args = serve.call_args.args[0]
+            self.assertEqual(args.port, 7344)
+            self.assertEqual(args.cascade, live)
+            self.assertEqual(args.media, media)
+            self.assertEqual(prepare.called, not live)
+            self.assertEqual(args.core_only, "--core-only" in command)
+            self.assertEqual(args.episodes, "--episodes" in command)
+            if "--dialogue-corpus" in command:
+                self.assertEqual(args.dialogue_corpus, Path("local"))
+            if "--dialogue-index" in command:
+                self.assertEqual(args.dialogue_index, Path("own.db"))
+        for bad in (["--live", "--demo"], ["--live", "--pilot"], ["--live", "--queries", "file"],
+                    ["--v3-demo", "--core-only"], ["--third", "--dialogue-index", "file"],
+                    ["--v3-demo", "--episodes"], ["--pilot", "--dialogue-corpus", "local"],
+                    ["--live", "--dialogue-corpus", "local", "--dialogue-index", "file"]):
+            with patch.object(sys, "argv", ["reproduce", *bad]), redirect_stderr(StringIO()), \
+                    self.assertRaises(SystemExit) as failure:
+                reproduce.main()
+            self.assertEqual(failure.exception.code, 2)
 
     def test_no_overwriting_results_or_reusing_conflicting_ports(self):
         for extra in (["--gallery"], ["--third"], ["--fresh"], ["--fp32"], ["--output-dir", "folder"],
@@ -56,10 +84,11 @@ class DemoTests(unittest.TestCase):
                 patch("scripts.open_demo.ready", return_value=True) as ready, \
                 patch("scripts.open_demo.subprocess.Popen") as spawn, redirect_stdout(StringIO()):
             self.assertEqual(open_demo.main(), 0)
-            self.assertEqual(ready.call_args.args[1:], ("http://127.0.0.1:7344/", "half_bge"))
+            self.assertEqual(ready.call_args.args[1:], ("http://127.0.0.1:7344/", "LambdaMART"))
             self.assertTrue(ready.call_args.kwargs["movie_pictures"])
             spawn.assert_not_called()
-        for flags, expected in (([], ["--pilot", "--serve", "--media"]), (["--defense"], ["--demo"])):
+        for flags, expected in (([], ["--pilot", "--serve", "--media"]), (["--defense"], ["--demo"]),
+                                (["--live"], ["--live", "--media"])):
             with patch.object(sys, "argv", ["demo", "--no-browser", *flags]), \
                     patch("scripts.open_demo.ready", side_effect=[False, True]), \
                     patch("scripts.open_demo.subprocess.Popen") as spawn, redirect_stdout(StringIO()):

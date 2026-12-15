@@ -8,4 +8,4 @@ elif command -v python3.12 >/dev/null; then
 else
   py=python3
 fi
-exec "$py" -m scripts.open_demo "$@"
+exec "$py" -m scripts.open_demo --live "$@"

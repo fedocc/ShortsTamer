@@ -1,0 +1,53 @@
+{
+  "release": "shortstamer-plus-2026-12-13",
+  "seed": 20260605,
+  "transitions": {
+    "unchanged": 457,
+    "improved": 43
+  },
+  "groups": {
+    "movie-short": {
+      "hit1": 234,
+      "hit10": 242,
+      "wrong_confirmation": 0,
+      "n": 250,
+      "confirmed": 46,
+      "p50_ms": 31.3,
+      "p95_ms": 42.2
+    },
+    "movie-more": {
+      "hit1": 250,
+      "hit10": 250,
+      "wrong_confirmation": 0,
+      "n": 250,
+      "confirmed": 243,
+      "p50_ms": 39.9,
+      "p95_ms": 55.1
+    },
+    "episode-short": {
+      "hit1": 221,
+      "hit10": 235,
+      "wrong_confirmation": 0,
+      "n": 250,
+      "confirmed": 31,
+      "p50_ms": 27.2,
+      "p95_ms": 36.9
+    },
+    "episode-more": {
+      "hit1": 248,
+      "hit10": 250,
+      "wrong_confirmation": 0,
+      "n": 250,
+      "confirmed": 245,
+      "p50_ms": 37.4,
+      "p95_ms": 51.1
+    },
+    "montage-more": {
+      "n": 250,
+      "confirmed": 2,
+      "p50_ms": 33.3,
+      "p95_ms": 44.5
+    }
+  },
+  "excluded_per_scope": 160
+}

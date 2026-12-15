@@ -27,6 +27,10 @@ ASSETS.update({"/lab": ("lab.html", "text/html"), "/lab.css": ("lab.css", "text/
                "/lab.js": ("lab.js", "text/javascript"), "/sample.mp4": ("sample.mp4", "video/mp4")})
 ASSETS.update({"/results": ("results.html", "text/html"), "/results.css": ("results.css", "text/css"),
                "/results.js": ("results.js", "text/javascript")})
+RETRIEVAL_ASSETS = {"/quality": ("quality.html", "text/html"),
+                    "/quality.css": ("quality.css", "text/css"),
+                    "/quality.js": ("quality.js", "text/javascript")}
+ASSETS.update(RETRIEVAL_ASSETS)
 SAMPLE = ROOT / "artifacts/sample.mp4"
 MOVIE_EXAMPLES = {"/example-a.webm": "a", "/example-b.webm": "b"}
 PREVIEW = re.compile(r"/preview/(tt[0-9]{7,12})\.jpg")
@@ -160,6 +164,7 @@ class Backend:
         self.search = open_search(corpus, database, KINDS, cache_dir)
         self.scene_index = None
         self.article_model = None
+        self.cascade = None
         self.translator = None
         self.movie_pictures = None
         self.trailer_gallery = None
@@ -265,6 +270,33 @@ class Backend:
         self.ranking = checkpoint["selected"]
         self._scene_examples()
 
+    def enable_cascade(self, *, wide=True, dialogue_index=None):
+        from .retrieval.catalog import open_catalog
+        from .retrieval.cascade import Cascade
+        from .retrieval.dialogue import DEFAULT, DialogueIndex
+        from .retrieval.episodes import Episodes
+        from .retrieval.lambdamart import LambdaMART
+        from .retrieval.spoken import SpokenRanker
+
+        if not self.article_model or self.ranking != "half_bge":
+            raise ValueError("V4 requires the V3 BGE catalog")
+        catalog = open_catalog(self.scene_index, wide)
+        source = dialogue_index or DEFAULT
+        local = None
+        try:
+            model = LambdaMART.load(catalog)
+            if dialogue_index or source.exists():
+                local = DialogueIndex(source)
+            episodes = Episodes.open(self.scene_index.encoder)
+            spoken = SpokenRanker.load(local) if local else None
+            self.cascade = Cascade(catalog, model, self.translator, local, episodes, spoken)
+        except Exception:
+            catalog.close()
+            if local:
+                local.close()
+            raise
+        self.ranking = "LambdaMART"
+
     def _scene_examples(self):
         self.corpus_mode = "cmu"
         self.samples = [
@@ -292,7 +324,8 @@ class Backend:
                     if key in self.trailer_gallery.ids and self.cover_art.thumbnail(key)
                 ]
 
-    def movie_results(self, text, frames, *, offsets=None):
+    def movie_results(self, text, frames, *, offsets=None, dialogue="", refine=False, series_id=None,
+                      manual=False):
         from .movie_media import blend, corroborated
         started = monotonic()
         with self.search_lock:
@@ -301,7 +334,13 @@ class Backend:
             gallery = getattr(self, "trailer_gallery", None)
             match = gallery.search(features, offsets) if gallery is not None and offsets is not None else None
             found = []
-            if text.strip() and getattr(self, "article_model", None):
+            cascade = getattr(self, "cascade", None)
+            diagnostics = {}
+            if cascade and text.strip():
+                result = cascade.search(text, dialogue=dialogue, refine=refine, series_id=series_id)
+                found = result.hits
+                diagnostics["retrieval"] = result.diagnostics
+            elif text.strip() and getattr(self, "article_model", None):
                 from .movie_translate import expanded_live
                 found, _, _, _ = expanded_live(self.scene_index, text, self.article_model, self.translator, limit=10)
             elif text.strip():
@@ -311,6 +350,13 @@ class Backend:
             hits = {hit["target_id"]: hit for hit in found}
             if match and match.verified:
                 ordered = match.verified
+            elif cascade:
+                # A generic CLIP neighbour is not proof of a movie, particularly on a blank frame.
+                suggestions = match.order[:1] if match and match.score >= .80 and match.margin >= .05 else []
+                # For a manually uploaded still show the same optional title
+                # suggestions as V3. Never promote them in the live panel.
+                fallback = visual[:3] if manual and len(frames) == 1 and not hits else []
+                ordered = list(dict.fromkeys([*list(hits)[:2], *suggestions, *hits, *fallback]))[:3]
             elif getattr(self, "article_model", None):
                 # The V1 equal-weight fusion lost top-three hits. Keep the text leader
                 # first unless a sequence of reference images supports a repeat.
@@ -320,9 +366,9 @@ class Backend:
                 ordered = blend(list(hits), visual, 3)
             results = []
             for key in ordered:
-                hit = self.movie_pictures.describe(key)
+                hit = {} if key in hits and cascade else self.movie_pictures.describe(key)
                 if key in hits:
-                    hit.update(self._public_hit(hits[key]))
+                    hit.update(self._public_hit(hits[key], "dialogue", "episode_evidence", "initial_rank"))
                     hit["via"] = ["text", "clip"] if key in visual else ["text"]
                 if match and key == match.order[0] and (match.verified or (match.score >= .80 and match.margin >= .05)):
                     hit["via"] = [s for s in hit["via"] if s != "clip"] + ["reference"]
@@ -336,11 +382,23 @@ class Backend:
                                       verified=bool(match and match.verified),
                                       support=match.support if match else 0,
                                       same_leader=bool(corroborated(list(hits), visual))),
-                    branches={"visual": visual[:3], "text": list(hits)[:3]})
+                    branches={"visual": visual[:3], "text": list(hits)[:3]}, **diagnostics)
 
-    def scene_results(self, text):
+    def scene_results(self, text, *, dialogue="", refine=False, compare=True, series_id=None):
         start = monotonic()
         with self.search_lock:
+            if getattr(self, "cascade", None):
+                result = self.cascade.search(text, dialogue=dialogue, refine=refine, compare=compare,
+                                             series_id=series_id)
+
+                def render(rows):
+                    return [self._public_hit(row, "dialogue", "episode_evidence", "initial_rank") for row in rows[:3]]
+
+                return dict(hits=render(result.hits), match=None, corpus_mode=self.corpus_mode,
+                            ranking=self.ranking, articles=True, translation=result.translation,
+                            search_ms=round((monotonic()-start)*1000, 2), parts=result.parts,
+                            comparison={k: render(rows) for k, rows in result.comparison.items()},
+                            retrieval=result.diagnostics)
             if getattr(self, "article_model", None):
                 from .movie_translate import expanded_live
                 hits, alternatives, parts, translation = expanded_live(
@@ -378,12 +436,13 @@ class Backend:
     def health(self):
         cards = len(self.cover_art)
         extras = getattr(self.cover_art, "extras", {})
-        return {"status": "ok", "audio": self.whisper is not None, "corpus_mode": self.corpus_mode,
-                "server_version": SERVER_VERSION,
+        cascade = getattr(self, "cascade", None)
+        return {**(cascade.status() if cascade else {}),
+                "status": "ok", "audio": self.whisper is not None, "corpus_mode": self.corpus_mode,
+                "server_version": "0.11.0" if cascade else SERVER_VERSION,
                 "release_id": self.search.release_id, "documents": self.search.lexical.size,
                 "movie_count": len(self.scene_index.ids) if getattr(self, "scene_index", None) else None,
-                "article_version": (getattr(self, "article_model", None) or {}).get("version", 2)
-                                   if getattr(self, "article_model", None) else None,
+                "article_version": 4 if cascade else (getattr(self, "article_model", None) or {}).get("version"),
                 "article_sections": len(self.scene_index.vectors) if getattr(self, "article_model", None) else 0,
                 "ranking": self.ranking, "samples": self.samples,
                 "cache": {"lexical": self.search.cache_hit, "dense": self.dense.cache_hit if self.dense else None},
@@ -480,6 +539,17 @@ class Backend:
 
     def _public_hit(self, hit, *extra):
         fields = {key: hit[key] for key in (*HIT_FIELDS, *extra) if key in hit}
+        clue = fields.get("dialogue", {})
+        possible = clue.get("possible_episode") and not clue.get("source_ambiguous")
+        numbered = hit.get("target_scope") == "episode" and (
+            clue.get("verified") or possible or fields.get("episode_evidence", {}).get("specific"))
+        if possible and not clue.get("verified"):
+            fields.pop("subtitle_interval_ms", None)
+        if getattr(self, "cascade", None) and hit.get("series_title") and not numbered:
+            # Use show-level metadata on every client, including the original media page.
+            for key in ("season", "episode", "year", "imdb_url", "subtitle_interval_ms"):
+                fields.pop(key, None)
+            fields.update(title=hit["series_title"], target_scope="series")
         if self.cover_art.thumbnail(hit["target_id"]) is not None:
             fields["thumbnail"] = True
             if hint := self._show_art(hit.get("series_imdb_id")):
@@ -739,6 +809,14 @@ class Handler(BaseHTTPRequestHandler):
                 if not SAMPLE.is_file():
                     raise RequestError(404, "Sample unavailable")
                 return 200, SAMPLE.read_bytes()
+            assets = Path(__file__).parent / "retrieval"
+            if self.path in RETRIEVAL_ASSETS:
+                return 200, (assets / RETRIEVAL_ASSETS[self.path][0]).read_bytes()
+            if getattr(self.server.backend, "cascade", None):
+                if self.path == "/app.js":
+                    return 200, (assets / "web.js").read_bytes()
+                if self.path == "/app.css":
+                    return 200, (WEB_ROOT / "app.css").read_bytes() + b"\n" + (assets / "web.css").read_bytes()
             return 200, (WEB_ROOT / ASSETS[self.path][0]).read_bytes()
         backend = self.server.backend
         if self.command == "GET" and self.path in MOVIE_EXAMPLES:
@@ -748,8 +826,11 @@ class Handler(BaseHTTPRequestHandler):
             return 200, data
         if self.command == "GET" and self.path == "/health":
             return 200, backend.health()
-        if self.command == "GET" and self.path == "/results.json":
-            from scripts.results_page import payload
+        if self.command == "GET" and self.path in ("/results.json", "/quality.json"):
+            if self.path == "/quality.json":
+                from scripts.quality_page import payload
+            else:
+                from scripts.results_page import payload
             try:
                 return 200, payload()
             except (OSError, KeyError, TypeError, ValueError) as error:
@@ -790,6 +871,19 @@ class Handler(BaseHTTPRequestHandler):
             if video_key is not None and (not isinstance(video_key, str) or len(video_key) > 128
                                           or not VIDEO_KEY.fullmatch(video_key)):
                 raise RequestError(400, "Invalid videoKey")
+            options = {}
+            cascade = getattr(backend, "cascade", None)
+            if "dialogue" in data or "refine" in data:
+                dialogue, refine = data.get("dialogue"), data.get("refine", False)
+                if (not cascade or not isinstance(dialogue, str) or not dialogue.strip() or len(dialogue) > 500
+                        or not text.strip().endswith(dialogue) or type(refine) is not bool):
+                    raise RequestError(400, "Invalid dialogue context")
+                options = {"dialogue": dialogue, "refine": refine}
+            if "seriesId" in data:
+                key = data["seriesId"]
+                if not cascade or not isinstance(key, str) or not re.fullmatch(r"tt[0-9]{7,12}", key):
+                    raise RequestError(400, "Invalid series ID")
+                options["series_id"] = key
             if "localFrames" in data:
                 if data.get("localConsent") is not True:
                     raise RequestError(403, "Confirm local frame processing")
@@ -805,9 +899,11 @@ class Handler(BaseHTTPRequestHandler):
                 if not images:
                     raise RequestError(400, "Expected local JPEG frames")
                 if getattr(backend, "movie_pictures", None) is not None:
+                    if cascade and source == "manual":
+                        options["manual"] = True
                     if timed:
-                        return 200, backend.movie_results(text.strip(), images, offsets=offsets)
-                    return 200, backend.movie_results(text.strip(), images)
+                        return 200, backend.movie_results(text.strip(), images, offsets=offsets, **options)
+                    return 200, backend.movie_results(text.strip(), images, **options)
                 if backend.local_clip is None:
                     raise RequestError(503, "Local CLIP is disabled")
                 return 200, backend.find_local(text.strip(), images, video=source == "video")
@@ -817,6 +913,8 @@ class Handler(BaseHTTPRequestHandler):
             text = text.strip()
             if not text and not frames and not video_key:
                 raise RequestError(400, "Expected text, frames, or a cached video")
+            if cascade and not frames and not video_key:
+                return 200, backend.scene_results(text, compare=source in ("", "manual"), **options)
             return 200, backend.find(text, frames, video_key)
         if backend.whisper is None:
             raise RequestError(503, "Local audio transcription is disabled")
@@ -861,6 +959,9 @@ def main():
     scene.add_argument("--scene-model", type=Path, help="Frozen, dev-selected CMU ranker")
     scene.add_argument("--movie-model", type=Path, help="Frozen E5 + Wikipedia ranker")
     parser.add_argument("--movie-pictures", type=Path, help="Optional CLIP movie title index for CMU")
+    parser.add_argument("--cascade", action="store_true", help="V4 retrieval and LambdaMART")
+    parser.add_argument("--core-only", action="store_true", help="Use only the original article catalog")
+    parser.add_argument("--dialogue-index", type=Path, help="Local all-layer subtitle index")
     parser.add_argument("--require-demo", action="store_true", help="Require all local V3 demo examples")
     parser.add_argument("--encoder", type=Path, help="directory of a local sentence encoder")
     parser.add_argument("--reranker", type=Path, help="directory of a local cross encoder")
@@ -880,6 +981,10 @@ def main():
         parser.error("--batch-size must be positive")
     if args.reranker and not args.encoder:
         parser.error("--reranker requires --encoder")
+    if args.cascade and not args.movie_model:
+        parser.error("--cascade requires --movie-model")
+    if (args.dialogue_index or args.core_only) and not args.cascade:
+        parser.error("Use --cascade for dialogue search or --core-only")
     if args.references and not args.local_clip:
         parser.error("--references requires --local-clip")
     if args.movie_pictures and (not (args.scene_model or args.movie_model) or args.local_clip or args.enable_vision):
@@ -896,16 +1001,22 @@ def main():
                 backend.enable_scene_search(json.loads(args.scene_model.read_text(encoding="utf-8")))
             if args.movie_model:
                 backend.enable_articles(json.loads(args.movie_model.read_text(encoding="utf-8")))
+            if args.cascade:
+                backend.enable_cascade(wide=not args.core_only, dialogue_index=args.dialogue_index)
             if args.movie_pictures:
                 backend.enable_movie_pictures(args.movie_pictures, args.cache_dir)
             if args.require_demo:
                 from scripts.open_demo import demo_ready
                 if not demo_ready(backend.health()):
                     parser.error("Incomplete demo. Rebuild with python3 run.py --demo or start without examples "
-                                 "using python3 run.py --third --serve --media --port 7344")
-            with Server(args.port, backend) as server:
-                print(f"ShortsTamer: http://127.0.0.1:{args.port} ({backend.corpus_mode}, {backend.ranking})", flush=True)
-                server.serve_forever()
+                                 "using python3 run.py --live --media")
+            try:
+                with Server(args.port, backend) as server:
+                    print(f"ShortsTamer: http://127.0.0.1:{args.port} ({backend.corpus_mode}, {backend.ranking})", flush=True)
+                    server.serve_forever()
+            finally:
+                if backend.cascade:
+                    backend.cascade.close()
     except KeyboardInterrupt:
         pass
     except (OSError, RuntimeError, ValueError) as error:

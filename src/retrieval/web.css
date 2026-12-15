@@ -1,0 +1,22 @@
+#addDetail{display:inline-flex;align-items:center;color:var(--lime);font-weight:600;white-space:nowrap;margin:5px 8px 0 0;padding:4px 11px;border:1px solid #53633c;border-radius:20px}
+#addDetail:hover{background:#293419}
+#query{resize:none}
+#resultsLink{color:var(--lime)}
+#resultsLink:hover{text-decoration:underline}
+.excerpt mark{color:var(--lime);background:#25301c}
+@media(max-width:600px){
+  #compare{gap:4px 17px}
+  #compare button{font-size:14px}
+  #message{font-size:14px}
+  #addDetail{display:flex}
+}
+
+.spoken-mode{display:flex;align-items:center;gap:8px;margin-right:auto;font-size:14px;color:var(--muted);cursor:pointer}
+.spoken-mode input{accent-color:var(--lime);width:16px;height:16px;margin:0}
+.spoken-mode:has(input:checked){color:var(--lime)}
+.spoken-mode + .erase{margin-right:4px}
+@media(max-width:480px){
+ .actions{flex-wrap:wrap}
+ .spoken-mode{flex-basis:100%}
+ .spoken-mode + .erase{margin-right:auto}
+}

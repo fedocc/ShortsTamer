@@ -101,7 +101,14 @@ def execute(args, corpus, cache):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     source = p.add_mutually_exclusive_group()
-    source.add_argument("--demo", action="store_true", help="Build and serve the full V3 demo, including the gallery (port 7344)")
+    source.add_argument("--live", action="store_true", help="V4 LambdaMART search on 7344. Add --media for local CLIP and audio")
+    source.add_argument("--demo", action="store_true", help="V4 with the full reference gallery and examples on 7344")
+    source.add_argument("--v3-demo", action="store_true", help="Reproduce the original V3 gallery on port 7344")
+    p.add_argument("--core-only", action="store_true", help="V4 without supplementary TREC articles")
+    local = p.add_mutually_exclusive_group()
+    local.add_argument("--dialogue-index", type=Path, help="Local all-layer SQLite subtitle index for V4")
+    local.add_argument("--dialogue-corpus", type=Path, help="Build a missing V4 dialogue index from your release")
+    p.add_argument("--episodes", action="store_true", help="Prepare the optional TVmaze episode index if missing")
     source.add_argument("--complete", action="store_true", help="BM25, three retrieval studies, videos and offline audit")
     source.add_argument("--disjoint", action="store_true", help="Control without overlapping plot passages")
     source.add_argument("--third", action="store_true", help="Select on real 2024 questions and test on TREC 2025")
@@ -118,7 +125,7 @@ def main():
     p.add_argument("--media", action="store_true", help="Prepare and enable Whisper and CLIP on the local server")
     p.add_argument("--serve", action="store_true", help="Serve the UI instead of measuring")
     p.add_argument("--rerank", action="store_true", help="Enable the experimental cross-encoder in the UI")
-    p.add_argument("--port", type=int, help="Local port (7344 for --demo, otherwise 7340)")
+    p.add_argument("--port", type=int, help="Local port (7344 for --live and demos, otherwise 7340)")
     p.add_argument("--fp32", action="store_true", help="Also measure the reference FP32 encoder")
     p.add_argument("--fresh", action="store_true", help="Start with a temporary empty index cache")
     p.add_argument("--shared-build", type=Path, help=argparse.SUPPRESS)
@@ -127,13 +134,18 @@ def main():
     p.add_argument("--queries", type=Path, help="Clip prefixes or full queries with --judgments")
     p.add_argument("--judgments", type=Path, help="Complete pooled grades for the INT8 profile")
     args = p.parse_args()
+    args.cascade = args.live or args.demo
+    args.demo = args.demo or args.v3_demo
+    if (args.dialogue_index or args.dialogue_corpus or args.core_only or args.episodes) and not args.cascade:
+        p.error("V4 catalog options require --live or --demo")
     if args.port is None:
-        args.port = 7344 if args.demo else 7340
-    if args.demo:
+        args.port = 7344 if args.demo or args.live else 7340
+    if args.demo or args.live:
         if (args.output_dir or args.queries or args.judgments or args.fresh or args.fp32 or args.repeats != 1
                 or args.rerank or args.review_dir or args.shared_build or args.compare_articles):
-            p.error("Use --demo [--port 7344] to serve the V3 gallery without running an evaluation")
-        args.serve = args.media = args.third = True
+            p.error("Live search and demo flags cannot be combined with evaluation options")
+        args.serve = args.third = True
+        args.media = args.media or args.demo
     if args.compare_articles and not args.videos:
         p.error("--compare-articles requires --videos")
     if args.shared_build and (not args.fresh or not args.shared_build.is_dir() or

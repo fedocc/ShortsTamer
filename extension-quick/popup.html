@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ShortsTamer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:316px;padding:20px;font:14px/1.45 system-ui,sans-serif;background:radial-gradient(ellipse at 0 0,#452922,transparent 68%),#191618;color:#fff8f5}
+h1{font-size:19px;margin:0;display:flex;gap:10px;align-items:center;letter-spacing:-.55px}
+p{margin:14px 0;color:#ddd2ce}button{background:#ff9874;color:#22130f;display:block;width:100%;cursor:pointer;padding:11px;font:650 14px system-ui;border:none;border-radius:12px}
+button:disabled{opacity:.5}button[aria-pressed=true]{color:#ffb493;background:#ffffff0e}
+a{display:block;color:#ff9b78;text-align:center;margin-top:12px;text-decoration:none;padding:4px}
+a:hover{text-decoration:underline}
+label{display:flex;align-items:flex-start;gap:8px;margin:12px 0;color:#ddd2ce}
+input{accent-color:#ff9874;margin:4px 0 0}
+#database{font-size:13px;font-weight:550;margin:12px 0 0;color:#ffbeaa}
+#database[data-state="ready"]{color:#aedfb1}
+</style>
+</head>
+<body>
+<h1><img src="ticket48.png" width="32" height="32" alt="">ShortsTamer</h1>
+<p id="database" aria-live="polite">Проверяю локальную базу…</p>
+<p id="info" role="status">Проверяю разрешение…</p>
+<label><input type="checkbox" id="captions" disabled>Включать субтитры при поиске</label>
+<button type="button" disabled id="allow">Разрешить поиск</button>
+<a href="http://127.0.0.1:7344/" rel="noopener noreferrer" target="_blank">Поиск на компьютере ↗</a>
+<a href="https://www.youtube.com/shorts/" rel="noopener noreferrer" target="_blank">Открыть Shorts ↗</a>
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Качество поиска · ShortsTamer</title>
+  <link rel="stylesheet" href="/quality.css">
+  <script defer src="/quality.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">ShortsTamer <span>V4</span></a>
+    <nav><a href="/results">Архив V3</a><a href="/">К поиску ↗</a></nav>
+  </header>
+  <main>
+    <h1>Качество поиска</h1>
+    <div id="datasets" role="group" aria-label="Набор запросов">
+      <button value="speech" aria-pressed="true">Реплики</button>
+      <button value="community" aria-pressed="false">Вопросы пользователей</button>
+      <button value="elicited" aria-pressed="false">Пересказы по заданию</button>
+    </div>
+    <p id="context"></p>
+    <div id="metrics" role="group" aria-label="Метрика">
+      <button value="hit1" aria-pressed="true">Топ-1</button>
+      <button value="hit10" aria-pressed="false">Топ-10</button>
+      <button value="ndcg10" aria-pressed="false">nDCG@10</button>
+    </div>
+    <section id="chart" aria-live="polite"></section>
+    <p id="explain"></p>
+    <section id="recall">
+      <h2>Первый этап</h2>
+      <p id="pool"></p>
+    </section>
+    <details id="panel">
+      <summary>Что показало расширение на тех же репликах</summary>
+      <p id="titles"></p>
+      <p id="episodes"></p>
+    </details>
+    <footer><span id="source"></span><code>python3 -S run.py --audit-v4</code></footer>
+  </main>
+</body>
+</html>

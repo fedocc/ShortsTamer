@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "ShortsTamer · Что за фильм?",
+  "description": "Находит фильмы и сериалы по текущему YouTube Short. Один клик, до трёх вариантов. Обработка на этом компьютере.",
+  "version": "0.11.0",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "icons": {"16":"ticket16.png","32":"ticket32.png","48":"ticket48.png","128":"ticket128.png"},
+  "action": {"default_title":"ShortsTamer","default_popup":"popup.html"},
+  "background": {"service_worker":"background.js"},
+  "content_scripts": [{
+    "matches":["https://www.youtube.com/*","https://youtube.com/*","https://m.youtube.com/*"],
+    "js":["capture.js","description.js","titles.js","ranking.js","lookup.js","session.js","panel.js"],
+    "run_at":"document_idle"
+  }]
+}

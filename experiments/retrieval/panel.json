@@ -1,0 +1,32 @@
+{
+  "catalog": 223044,
+  "windows": 1694232,
+  "groups": {
+    "labelled": {
+      "n": 33,
+      "short": 20,
+      "more": 24,
+      "top3": 24,
+      "server": 24,
+      "refine": 23,
+      "extra": 7,
+      "improved": 4,
+      "lost": 0,
+      "confirmed": 11,
+      "wrongConfirmation": 0
+    },
+    "ambiguous": {
+      "n": 8,
+      "short": 0,
+      "more": 0,
+      "top3": 0,
+      "server": 0,
+      "refine": 8,
+      "extra": 5,
+      "improved": 0,
+      "lost": 0,
+      "confirmed": 0,
+      "wrongConfirmation": 0
+    }
+  }
+}

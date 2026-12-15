@@ -26,7 +26,7 @@ def ready(release, base=BASE, ranking="hybrid", *, movie_pictures=False):
 
 
 def demo_ready(meta):
-    return (meta.get("article_version") == 3 and meta.get("movie_count") == 42207 and
+    return (meta.get("article_version") in (3, 4) and meta.get("movie_count") == 42207 and
             meta.get("movie_pictures") and meta.get("reference_movies") == 26 and
             meta.get("video_examples") == ["a", "b"] and meta.get("local_clip") and
             meta.get("audio") and isinstance(meta.get("image_samples"), list) and
@@ -35,13 +35,16 @@ def demo_ready(meta):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--defense", action="store_true", help="Open the CMU film demo on port 7344")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--live", action="store_true", help="Open the V4 search on port 7344")
+    mode.add_argument("--defense", action="store_true", help="Open the full V4 gallery on port 7344")
     parser.add_argument("--no-browser", action="store_true", help="Only print the local URL")
     args = parser.parse_args()
-    if args.defense:
-        model = json.loads(Path("experiments/defense/third-model.json").read_text(encoding="utf-8"))
-        release, ranking = model["release_id"], model["selected"]
-        base, web, flags = "http://127.0.0.1:7344/", "", ["--demo"]
+    if args.defense or args.live:
+        release = json.loads(Path("experiments/defense/third-model.json").read_text(encoding="utf-8"))["release_id"]
+        ranking = "LambdaMART"
+        base, web = "http://127.0.0.1:7344/", ""
+        flags = ["--demo"] if args.defense else ["--live", "--media"]
     else:
         release = json.loads(Path("experiments/pilot-sources.json").read_text(encoding="utf-8"))["release_id"]
         base, web, flags, ranking = BASE, "lab", ["--pilot", "--serve", "--media"], "hybrid"

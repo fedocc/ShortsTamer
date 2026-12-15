@@ -232,6 +232,20 @@ def execute(args):
             from src.movie_media import prepare
             prepare()
             cmd += ["--movie-pictures", "models/clip", "--whisper", "models/whisper"]
+        if getattr(args, "cascade", False):
+            from .build_quick import build as build_extension
+            build_extension(Path("dist/ShortsTamer"))
+            if getattr(args, "episodes", False):
+                from .episode_index import prepare as prepare_episodes
+                prepare_episodes()
+            if getattr(args, "dialogue_corpus", None):
+                from .dialogue_index import prepare as prepare_dialogue
+                prepare_dialogue(args.dialogue_corpus)
+            cmd.append("--cascade")
+            if args.core_only:
+                cmd.append("--core-only")
+            if args.dialogue_index:
+                cmd += ["--dialogue-index", str(args.dialogue_index)]
         if getattr(args, "demo", False):
             cmd.append("--require-demo")
         subprocess.run(cmd, check=True)
