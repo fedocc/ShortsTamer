@@ -1,0 +1,32 @@
+/* Сохраняем крупные подписи осей, фильтры и размер выборки. */
+.slide .rubric > div:first-child,.slide .rubric:has(> div:last-child:empty),
+.slide:not(.back) .folio, .slide:not(#s18) footer.credit > span:first-child,
+.slide:not(#s18) footer.credit:not(:has(button)) {display:none!important}
+.slide .rubric{justify-content:flex-end}
+.slide .rubric > div:last-child{font-family:var(--on);letter-spacing:0;text-transform:none;font-weight:470;font-size:30px}
+#s6 .rubric,#s7 .rubric{justify-content:flex-start}
+#s6 .rubric > div:last-child,#s7 .rubric > div:last-child{color:var(--red);font-weight:620}
+#s3 .topcopy,#s4 .topcopy,#s8 .topcopy,#s9 .topcopy,#s10 .topcopy,#s11 .topcopy,#s12 .topcopy,#s14 .topcopy,#s15 .topcopy{top:146px}
+#s7 footer.credit,#s28 footer.credit{justify-content:flex-end}
+#s16{background:#0b0b0d;isolation:isolate}
+#s16 .demo-title{position:absolute;top:82px;left:100px;font:760 77px/1.1 var(--display);letter-spacing:-.05em;margin:0}
+#s16 .demo-title em{font-style:normal;color:var(--red)}
+#s16 .screen{position:absolute;left:100px;top:235px;width:1344px;height:756px;
+ display:block;object-fit:contain;object-position:center;background-color:#08080a;cursor:pointer}
+#s16 .repo-card{position:absolute;right:84px;top:413px;width:340px;display:flex;flex-direction:column;align-items:center;
+ text-decoration:none;color:var(--milk);gap:22px;font:510 31px/1.25 var(--on);letter-spacing:-.025em}
+#s16 .repo-card strong{font:650 46px/1.12 var(--on);letter-spacing:-.04em}
+#s16 .repo-card img{display:block;width:300px;height:300px;background-color:white}
+#s16 .repo-card:hover,#s16 .repo-card:focus-visible {color:var(--red)}
+#s16 .repo-card:focus-visible,#s16 .screen:focus-visible {outline:4px solid var(--red);outline-offset:10px}
+#s16 .screen.portrait{left:380px;top:50px;width:700px;height:980px;background:transparent}
+#s16:has(.portrait) .demo-title{left:1160px;top:140px;width:694px;font-size:68px}
+#s16:has(.portrait) .repo-card{top:450px;right:416px}
+@media (prefers-reduced-motion:no-preference) {
+ .active#s16 .repo-card{animation:enterText .55s .15s var(--ease) both}
+}
+#s16:has(.portrait) .repo-card {right:302px}
+#s18 .v3-table .topcopy{right:440px}
+#s18 .v3-table .topcopy h2{font-size:62px!important;display:inline-block}
+#s18 .v3-table .credit>span:first-child{display:none}
+#s14 .lead{font-size:34px}
