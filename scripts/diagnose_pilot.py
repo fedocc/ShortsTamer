@@ -50,7 +50,7 @@ def diagnose(report, search, dense, model):
 
 
 if __name__ == "__main__":
-    report = json.loads(Path("experiments/pilot-int8.json").read_text(encoding="utf-8"))
+    report = json.loads(Path("experiments/pilot/pilot-int8.json").read_text(encoding="utf-8"))
     cache = Path("artifacts/index-cache")
     with closing(sqlite3.connect(":memory:")) as db:
         search = open_search(Path("artifacts/plot-pilot"), db, KINDS, cache)

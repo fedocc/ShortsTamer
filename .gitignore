@@ -34,3 +34,11 @@ experiments/runs/
 
 # Local lecture captures and repeat runs
 /docs/references/course-requirements-*.png
+
+# Downloaded presentations and locally generated result pages
+/docs/presentation/ShortsTamer.html
+/docs/presentation/ShortsTamer-Notes.html
+/docs/presentation/ShortsTamer.pptx
+/quality.html
+/results.html
+/ShortsTamer-demo.html

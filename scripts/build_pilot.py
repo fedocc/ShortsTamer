@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 from .corpus_release import file_digest, read_rows
 from .download_models import obtain
-from .pilot_sources import build as collect, source_lock
+from .pilot_sources import LOCK_PATH, build as collect, source_lock
 
 SNAPSHOT = source_lock()
 PROFILE = SNAPSHOT["background"]
@@ -87,7 +87,7 @@ def verify_release(directory, manifest):
         raise ValueError("Truncated pilot corpus")
     if manifest["release_id"] == SNAPSHOT["release_id"] and (
             rows != SNAPSHOT["documents"] or content.hexdigest() != SNAPSHOT["plots_jsonl_sha256"]):
-        raise ValueError("Public pilot differs from experiments/pilot-sources.json")
+        raise ValueError(f"Public pilot differs from {LOCK_PATH}")
 
 
 def build(output, count=PROFILE["count"], input_dir=ROOT, background_file=PARQUET):

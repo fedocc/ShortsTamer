@@ -46,7 +46,11 @@ def main():
         base, web = "http://127.0.0.1:7344/", ""
         flags = ["--demo"] if args.defense else ["--live", "--media"]
     else:
-        release = json.loads(Path("experiments/pilot-sources.json").read_text(encoding="utf-8"))["release_id"]
+        if __package__:
+            from .pilot_sources import source_lock
+        else:
+            from pilot_sources import source_lock
+        release = source_lock()["release_id"]
         base, web, flags, ranking = BASE, "lab", ["--pilot", "--serve", "--media"], "hybrid"
 
     def available():

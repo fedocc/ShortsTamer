@@ -24,7 +24,7 @@ META = Path("data/manifests")
 EVAL = Path("data/evaluation")
 CC_WIKI = "Wikipedia contributors, CC BY-SA 4.0, plot section stripped of markup"
 CC_TV = "TVmaze, CC BY-SA 4.0, episode summary stripped of markup"
-LOCK_PATH = Path(__file__).resolve().parents[1] / "experiments" / "pilot-sources.json"
+LOCK_PATH = Path(__file__).resolve().parents[1] / "experiments" / "pilot" / "pilot-sources.json"
 
 
 def source_lock():
