@@ -46,18 +46,6 @@ function setupRecording(deck){
     const kind=/\.webm$/i.test(file.name)?'video/webm':/\.mov$/i.test(file.name)?'video/quicktime':'video/mp4';
     custom.textContent='data:'+kind+';base64,'+result.split(',')[1];
     if(!custom.textContent.endsWith(',')){
-      const shows=JSON.parse($('#show').textContent), item=shows.cuts[15];
-      item.cue='При поступлении новой реплики мы повторяем поиск по всей базе. Посмотрите, как меняются три варианта в панели.';
-      item.why='Команда записала демонстрацию заранее. Если попросят показать новый запрос, откройте живой поиск на запасном слайде П09.';
-      item.sources=['https://github.com/fedocc/ShortsTamer','docs/RETRIEVAL.md'];
-      const notes=new DOMParser().parseFromString(JSON.parse($('#presenter-template').textContent),'text/html');
-      const article=notes.querySelector('article[data-page="15"]');
-      article.querySelector('.cue').textContent=item.cue;
-      article.querySelector('details p').textContent=item.why;
-      article.querySelector('details ul').replaceChildren(...item.sources.map(t=>h('li',t)));
-      const encode=x=>JSON.stringify(x).replaceAll('<','\\u003c');
-      $('#presenter-template').textContent=encode('<!doctype html>\\n'+notes.documentElement.outerHTML);
-      $('#show').textContent=encode(shows);Object.assign(cuts[15],item);
       vid.src=custom.textContent;deck.syncFilm();toast('Ролик заменён. Shift+S сохранит копию презентации.');
     }
    }catch{toast('Браузер не открыл видео. Попробуйте MP4 с кодеком H.264.')}
